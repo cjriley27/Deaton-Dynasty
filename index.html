@@ -1159,83 +1159,100 @@
     font-weight: 600;
   }
 
-  /* 1. Headlines */
+  /* 1. Headlines — prospects-inspired crisp color accents (no muddy gradients) */
   #page-headlines > .headlines-grid > div > article.card {
-    border-top: 3px solid var(--accent-red);
-    background: linear-gradient(180deg, #fcf8f8 0%, #ffffff 72px);
+    border-top: 4px solid var(--accent-red);
+    background: #ffffff;
+  }
+  #page-headlines > .headlines-grid > div > article.card:nth-of-type(2) {
+    border-top-color: #0284c7;
   }
   #page-headlines .quick-links .quick-btn:first-child {
     background: #b91c1c;
+    color: #ffffff;
   }
   #page-headlines .quick-links .quick-btn:nth-child(2) {
-    background: #262930;
-    border: 1px solid rgba(212, 160, 23, 0.35);
-    color: #f3e8b4;
+    background: #1d212b;
+    border: 1px solid #f4c430;
+    color: #fde68a;
   }
   #page-headlines .quick-links .quick-btn:hover {
-    filter: brightness(1.06);
+    background: #0f766e;
+    border-color: #0f766e;
+    color: #ffffff;
   }
   #page-headlines > .headlines-grid > div > div.card {
-    border-top: 3px solid var(--accent-sky);
+    border-top: 4px solid #0d9488;
     background: #ffffff;
   }
   #page-headlines .wire-item {
     background: #ffffff;
-    border: 1px solid #e5e7eb;
-    border-left: 3px solid var(--accent-sky);
+    border: 1px solid var(--border-light);
+    border-left: 4px solid #0284c7;
     border-radius: 6px;
     padding: 11px 14px;
     margin-bottom: 10px;
     border-bottom-width: 1px;
   }
   #page-headlines .wire-item:nth-of-type(2) {
-    border-left-color: var(--accent-amber);
-    background: #fffdf7;
+    border-left-color: #d97706;
+    background: #ffffff;
   }
   #page-headlines .wire-item:nth-of-type(3) {
-    border-left-color: var(--accent-teal);
-    background: #f9fdfc;
+    border-left-color: #0d9488;
+    background: #ffffff;
+  }
+  #page-headlines .odds-box {
+    background: #ffffff !important;
+    border: 1px solid var(--border-light) !important;
+    border-left: 4px solid #0d9488 !important;
+    box-shadow: inset 4px 0 0 #0d9488;
   }
   #page-headlines .matchup-box {
-    background: linear-gradient(160deg, #16181d 0%, #222630 100%);
-    border: 1px solid rgba(212, 160, 23, 0.35);
-    box-shadow: 0 4px 14px rgba(17, 19, 24, 0.14);
+    background: #1d212b;
+    border: 1px solid #334155;
+    border-top: 4px solid #f4c430;
+    box-shadow: 0 2px 8px rgba(17, 24, 39, 0.12);
   }
   #page-headlines .team-block:first-child {
-    border: 1px solid rgba(204, 0, 0, 0.3);
+    border: 1px solid rgba(204, 0, 0, 0.45);
+    border-left: 4px solid #cc0000;
     background: rgba(204, 0, 0, 0.12);
   }
   #page-headlines .team-block:last-child {
-    border: 1px solid rgba(212, 160, 23, 0.3);
-    background: rgba(212, 160, 23, 0.1);
+    border: 1px solid rgba(2, 132, 199, 0.5);
+    border-left: 4px solid #38bdf8;
+    background: rgba(2, 132, 199, 0.12);
   }
   #page-headlines .stakes-bar {
-    background: rgba(255, 255, 255, 0.08);
-    border: 1px solid rgba(212, 160, 23, 0.35);
-    color: #fef3c7;
+    background: #111827;
+    border: 1px solid #f4c430;
+    color: #fde68a;
   }
   #page-headlines aside .card {
-    border-top: 3px solid var(--accent-gold);
+    border-top: 4px solid #d97706;
     background: #ffffff;
   }
   #page-headlines .playoff-list li {
     background: #ffffff;
-    border: 1px solid #eef0f4;
+    border: 1px solid var(--border-light);
+    border-left: 4px solid #cbd5e1;
     border-radius: 6px;
     padding: 8px 10px !important;
     margin-bottom: 7px;
   }
   #page-headlines .playoff-list li:nth-child(-n+2) {
-    border-left: 3px solid var(--accent-red);
+    border-left-color: var(--accent-red);
+    background: #ffffff;
   }
   #page-headlines .playoff-list li > strong {
-    color: #0f766e;
-    background: #f0fdfa;
-    padding: 2px 7px;
+    color: #075985;
+    background: #e0f2fe;
+    border: 1px solid #7dd3fc;
+    padding: 2px 8px;
     border-radius: 999px;
-    font-size: 0.8rem;
+    font-size: 0.78rem;
   }
-
   /* 2. League Wire (Reporters) — high-contrast solid banner for readability */
   #page-reporters .reporters-banner {
     background: #181a20;
@@ -1409,6 +1426,208 @@
     }
   }
 </style>
+
+<style id="prospects-page-css">
+  .prospects-toolbar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    align-items: center;
+    justify-content: space-between;
+    margin: 14px 0 16px;
+  }
+  .prospects-filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    align-items: center;
+  }
+  .prospects-filters input,
+  .prospects-filters select {
+    font-family: inherit;
+    font-size: 0.88rem;
+    padding: 8px 12px;
+    border: 1px solid var(--border-light);
+    border-radius: 6px;
+    background: #fff;
+    color: var(--text-main);
+  }
+  .prospects-filters input {
+    min-width: 220px;
+  }
+  .pos-pill {
+    display: inline-block;
+    font-size: 0.7rem;
+    font-weight: 800;
+    padding: 2px 7px;
+    border-radius: 4px;
+    text-transform: uppercase;
+  }
+  .pos-QB { background: #fee2e2; color: #991b1b; }
+  .pos-RB { background: #dcfce7; color: #166534; }
+  .pos-WR { background: #e0f2fe; color: #075985; }
+  .pos-TE { background: #fef3c7; color: #92400e; }
+  .bb-tag {
+    display: inline-block;
+    font-size: 0.75rem;
+    font-weight: 700;
+    padding: 2px 8px;
+    border-radius: 999px;
+    background: #f3f4f6;
+    color: #374151;
+    border: 1px solid var(--border-light);
+  }
+  #page-prospects > .card {
+    border-top: 3px solid var(--accent-teal);
+    background: #ffffff;
+  }
+  #page-prospects thead th {
+    background: #1d212b;
+    color: #f9fafb;
+    border-bottom-color: var(--accent-gold);
+  }
+</style>
+
+
+<style id="draft-subtabs-css">
+  .draft-subtabs { display: flex; gap: 8px; margin: 0 0 16px; flex-wrap: wrap; }
+  .draft-subbtn { background: #f4f5f7; color: var(--text-main); border: 1px solid var(--border-light); padding: 8px 16px; border-radius: 6px; font-family: inherit; font-size: 0.86rem; font-weight: 800; cursor: pointer; }
+  .draft-subbtn.active { background: var(--accent-red); color: #fff; border-color: var(--accent-red); }
+  .draft-subpanel { display: none; }
+  .draft-subpanel.active { display: block; animation: fadeIn 0.18s ease-in-out; }
+</style>
+
+
+<style id="bigboard-college-sort-css">
+  #prospects-table th[data-psort] {
+    cursor: pointer;
+    user-select: none;
+    transition: background-color 0.15s, color 0.15s;
+  }
+  #prospects-table th[data-psort]:hover {
+    background: #2b3140;
+    color: #fde68a;
+  }
+  #prospects-table th[data-psort].psort-asc,
+  #prospects-table th[data-psort].psort-desc {
+    background: #2b3140;
+    color: #f4c430;
+  }
+  #prospects-table .psort-ind::after {
+    content: " ↕";
+    font-size: 0.72rem;
+    opacity: 0.55;
+  }
+  #prospects-table th.psort-asc .psort-ind::after {
+    content: " ↑";
+    opacity: 1;
+  }
+  #prospects-table th.psort-desc .psort-ind::after {
+    content: " ↓";
+    opacity: 1;
+  }
+  #prospects-table tbody tr {
+    box-shadow: inset 4px 0 0 var(--row-college-pri, #d1d5db);
+    background-color: var(--row-college-tint, transparent);
+    transition: background-color 0.14s ease;
+  }
+  #prospects-table tbody tr:hover {
+    background-color: #fefce8 !important;
+  }
+  .college-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 3px 9px;
+    border-radius: 999px;
+    font-size: 0.78rem;
+    font-weight: 800;
+    line-height: 1.25;
+    background: var(--col-pri, #374151);
+    color: var(--col-fg, #ffffff);
+    border: 1.5px solid var(--col-sec, #9ca3af);
+    white-space: nowrap;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.08);
+  }
+  .college-pill::before {
+    content: "";
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: var(--col-sec, #f4c430);
+    flex-shrink: 0;
+  }
+  .prospects-sort-reset {
+    background: #f4f5f7;
+    color: var(--text-main);
+    border: 1px solid var(--border-light);
+    border-radius: 6px;
+    padding: 8px 11px;
+    font-size: 0.82rem;
+    font-weight: 700;
+    cursor: pointer;
+    white-space: nowrap;
+  }
+  .prospects-sort-reset:hover {
+    background: #e5e7eb;
+  }
+</style>
+
+
+<style id="mock-draft-tabs-css">
+  .mock-subtabs { display: flex; gap: 8px; margin: 12px 0 16px; flex-wrap: wrap; }
+  .mock-subbtn { background: #f4f5f7; color: var(--text-main); border: 1px solid var(--border-light); padding: 7px 14px; border-radius: 6px; font-family: inherit; font-size: 0.84rem; font-weight: 800; cursor: pointer; }
+  .mock-subbtn.active { background: var(--bg-header); color: #f4c430; border-color: var(--bg-header); }
+  .mock-subpanel { display: none; }
+  .mock-subpanel.active { display: block; animation: fadeIn 0.16s ease-in-out; }
+  .mock-byline-box { background: #f8f9fa; border: 1px solid var(--border-light); border-left: 4px solid var(--accent-gold); border-radius: 6px; padding: 12px 14px; margin-bottom: 14px; font-size: 0.9rem; }
+</style>
+
+
+<style id="mock-college-colors-css">
+  #draft-subpanel-mocks table[id^="mock-table-"] thead th {
+    background: #1d212b;
+    color: #f9fafb;
+    border-bottom-color: var(--accent-gold);
+  }
+  #draft-subpanel-mocks table[id^="mock-table-"] tbody tr {
+    box-shadow: inset 4px 0 0 var(--row-college-pri, #d1d5db);
+    background-color: var(--row-college-tint, transparent);
+    transition: background-color 0.14s ease;
+  }
+  #draft-subpanel-mocks table[id^="mock-table-"] tbody tr:hover {
+    background-color: #fefce8 !important;
+  }
+</style>
+
+<style id="important-dates-css">
+  #important-dates-card .playoff-list li {
+    display: flex !important;
+    justify-content: space-between !important;
+    align-items: baseline !important;
+    gap: 10px !important;
+    background: #ffffff;
+    border: 1px solid #eef0f4;
+    border-left: 3px solid #0284c7;
+    border-radius: 6px;
+    padding: 8px 10px !important;
+    margin-bottom: 7px;
+  }
+  #important-dates-card .playoff-list li:last-child {
+    margin-bottom: 0;
+  }
+  #important-dates-card .playoff-list li > span:last-child {
+    text-align: right;
+    color: var(--text-main);
+    font-weight: 600;
+  }
+  #important-dates-card .playoff-list li em {
+    font-style: normal;
+    color: var(--text-muted);
+    font-weight: 500;
+    font-size: 0.78rem;
+  }
+</style>
 </head>
 <body>
 
@@ -1435,6 +1654,7 @@
       <button class="nav-btn" data-target="reporters" onclick="showPage('reporters')">League Wire</button>
       <button class="nav-btn" data-target="franchises" onclick="showPage('franchises')">Franchises</button>
       <button class="nav-btn" data-target="standings" onclick="showPage('standings')">Standings</button>
+      <button class="nav-btn" data-target="draft" onclick="showPage('draft')">Draft</button>
       
       <button class="nav-btn" data-target="trades" onclick="showPage('trades')">Trade History</button>
       <button class="nav-btn" data-target="drafts" onclick="showPage('drafts')">Draft History</button>
@@ -1452,7 +1672,7 @@
           <article class="card">
             <span class="section-kicker">Championship Scouting Report</span>
             <h2>The Deaton is on the Line: Inside the Matchups, Mismatches &amp; Starting Decisions of Year 2's Finale</h2>
-            <div class="byline" style="display:flex;align-items:center;gap:9px;"><img src="data:image/jpeg;base64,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" alt="Tinsley Faadt" style="width:28px;height:28px;border-radius:50%;object-fit:cover;object-position:top center;border:1px solid var(--border-light);flex-shrink:0;" /><span>OXFORD, Miss. — Tinsley Faadt (@TinsleyFaadt_DD), Deaton Dynasty Beat | Week 17 Scouting Edition</span></div>
+            <div class="byline" style="display:flex;align-items:center;gap:9px;"><img src="data:image/jpeg;base64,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" alt="Tinsley Faadt" style="width:28px;height:28px;border-radius:50%;object-fit:cover;object-position:top center;border:1px solid var(--border-light);flex-shrink:0;" /><span>OXFORD, Miss. — <strong>Tinsley Faadt</strong> (<span style="color:var(--accent-red);font-weight:700;">@TinsleyFaadt_DD</span>), Deaton Dynasty Beat | Week 17 Scouting Edition</span></div>
             <div class="article-body">
               <p><strong>OXFORD, Miss. —</strong> Forget the seeding. Forget the regular-season ledger. When <strong>#3 The Ceej Reich (8–6, 138.41 proj. this week)</strong> and <strong>#5 Osama Bin Jefferson (7–7, 132.83 proj. this week)</strong> kick off Week 17 for the $275 pot, this isn't just a rematch—it's a collision of two completely different roster philosophies under the brightest lights in The Deaton Dynasty. Analytics give The Ceej Reich a slight edge, with a 54% chance to win.</p>
               <p><strong>The Ceej Reich — Matchups &amp; Path to Victory:</strong> The defending champs enter Sunday with a passing attack built to dictate the tempo of this title game. <strong>Jaxon Smith-Njigba</strong> (25.06 proj. at CAR), <strong>Malik Nabers</strong> (16.54 proj. vs. DAL), and <strong>Chris Olave</strong> (15.58 proj. at ATL) give Ceej the highest-ceiling WR/FLEX group on the board, while <strong>Chuba Hubbard</strong> (17.33 proj. vs. SEA) and <strong>Ashton Jeanty</strong> (15.52 proj. @ ARI) handle the backfield workload. With the way all those guys are playing right now and 4/5 of them having particularly easy matchups this week, Cullen may have a tough mountain to climb. <strong>Dak Prescott</strong> (20.89 proj. vs. NYG) gets a divisional matchup with plenty of scoring upside, though he’ll still need a big afternoon to keep pace with Joe Burrow on the other side. The <strong>Kansas City Chiefs DEF</strong> (8.31 proj. @ LAC) carries real week-to-week volatility, but after a great performance against the San Francisco 49ers last week they should handle the worst team in the league. The clearest edge for Ceej sits on the perimeter—Smith-Njigba’s volume against Carolina and Nabers’ PPR floor against Dallas. If the wideout trio hits its ceiling and the running backs match their projections, The Ceej Reich is in prime position to go back-to-back.</p>
@@ -1525,6 +1745,17 @@
               <li><span class="round-tag">Rd 1</span><span>#3 The Ceej Reich def. #6 Rucka Rampage</span><strong>143.98–139.84</strong></li>
               <li><span class="round-tag">Rd 1</span><span>#2 Pablo Pledgescobar def. #7 Deaton Memorial Hospital</span><strong>108.26–92.22</strong></li>
               <li><span class="round-tag">Rd 1</span><span>#1 UNCHAMMY def. #8 Maction Maulers</span><strong>166.58–110.50</strong></li>
+            </ul>
+          </div>
+
+          <div class="card" id="important-dates-card" style="border-top:4px solid #0284c7;background:#ffffff;">
+            <h3>Important Dates</h3>
+            <ul class="playoff-list" style="font-size:0.84rem;">
+              <li><span class="round-tag" style="min-width:auto;color:#0284c7;">Super Bowl LXI</span><span>Feb 14, 2027 <em>(End of 2026 League Year)</em></span></li>
+              <li><span class="round-tag" style="min-width:auto;color:#0284c7;">2027 League Meeting</span><span>Feb 2027 <em>(Begins 2027 League Year)</em></span></li>
+              <li><span class="round-tag" style="min-width:auto;color:#0284c7;">2027 NFL Draft</span><span>Apr 29 – May 1, 2027</span></li>
+              <li><span class="round-tag" style="min-width:auto;color:#0284c7;">2027 Rookie Draft</span><span>May 1 – May 8, 2027</span></li>
+              <li><span class="round-tag" style="min-width:auto;color:#0284c7;">2027 Week 1</span><span>Sep 2027 <em>(NFL Regular Season)</em></span></li>
             </ul>
           </div>
         </aside>
@@ -1826,6 +2057,426 @@
     </section>
 
     <!-- PAGE 3: FRANCHISES -->
+
+    <!-- PAGE 3B: 2027 ROOKIE DRAFT -->
+    <section id="page-draft" class="page-view">
+      <div class="draft-subtabs" role="tablist" aria-label="Draft views">
+        <button type="button" class="draft-subbtn active" data-draft-sub="board" onclick="showDraftSubTab('board')">Draft Board</button>
+        <button type="button" class="draft-subbtn" data-draft-sub="prospects" onclick="showDraftSubTab('prospects')">2027 Prospects</button>
+        <button type="button" class="draft-subbtn" data-draft-sub="mocks" onclick="showDraftSubTab('mocks')">Mock Draft</button>
+      </div>
+      <div id="draft-subpanel-board" class="draft-subpanel active">
+
+      <div class="card" style="border-top:3px solid var(--accent-gold);background:#ffffff;">
+        <span class="section-kicker">2027 Rookie Draft</span>
+        <h2>2027 Rookie Draft Order</h2>
+        <div class="byline">3 Rounds + 1 Compensatory Pick (3.13 &bull; Ceej, comp for Bucky) &bull; 37 Total Picks</div>
+
+        <div class="trade-stats">
+          <div class="stat-tile"><div class="stat-num">37</div><div class="stat-label">Total Picks</div></div>
+          <div class="stat-tile"><div class="stat-num">3 + 1</div><div class="stat-label">Rounds + Comp</div></div>
+          <div class="stat-tile"><div class="stat-num">31</div><div class="stat-label">Traded Picks</div></div>
+          <div class="stat-tile"><div class="stat-num">12</div><div class="stat-label">Franchises</div></div>
+        </div>
+
+        <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px;margin:10px 0 14px;">
+          <h3 style="margin:0;padding:0;border:none;">Full Draft Board</h3>
+          <div class="trade-filters" style="margin:0;">
+            <select id="draft2027-owner-filter" onchange="filterDraft2027()">
+              <option value="all">All Owners (37 picks)</option>
+            <option value="Preston">Preston — UNCHAMMY (5)</option>
+            <option value="Al">Al — Pablo Pledgescobar (4)</option>
+            <option value="Ceej">Ceej — The Ceej Reich (4)</option>
+            <option value="Cullen">Cullen — Osama Bin Jefferson (4)</option>
+            <option value="Greg">Greg — Hawkoclock (4)</option>
+            <option value="Phelan">Phelan — She Bledsoe I&#x27;m Good (4)</option>
+            <option value="CJ">CJ — The Riley Plantation (3)</option>
+            <option value="Grant">Grant — Maction Maulers (3)</option>
+            <option value="Rucka">Rucka — Rucka Rampage (3)</option>
+            <option value="Jake">Jake — Let Them Young Boys Eat (2)</option>
+            <option value="Kevin">Kevin — Deaton Memorial Hospital (1)</option>
+            <option value="Faysal">Faysal — UnKirkemsized Penix (0)</option>
+            </select>
+            <span id="draft2027-count-label" style="font-size:0.82rem;color:var(--text-muted);font-weight:700;">Showing 37 picks</span>
+          </div>
+        </div>
+
+        <div class="table-wrap">
+          <table class="draft-board-table" id="draft2027-table">
+            <thead>
+              <tr>
+                <th>Pick</th>
+                <th>Team (Owner)</th>
+                <th>Origin</th>
+                <th>Selection</th>
+              </tr>
+            </thead>
+            <tbody>
+                <tr class="draft-round-row"><td colspan="4">Round 1</td></tr>
+                <tr data-owner="Grant"><td class="draft-slot">1.01</td><td><strong>Maction Maulers</strong></td><td><span class="draft-badge traded">via She Bledsoe I&#x27;m Good</span></td><td class="draft-muted">TBD</td></tr>
+                <tr data-owner="Rucka"><td class="draft-slot">1.02</td><td><strong>Rucka Rampage</strong></td><td><span class="draft-badge traded">via Hawkoclock</span></td><td class="draft-muted">TBD</td></tr>
+                <tr data-owner="Rucka"><td class="draft-slot">1.03</td><td><strong>Rucka Rampage</strong></td><td><span class="draft-badge traded">via The Riley Plantation</span></td><td class="draft-muted">TBD</td></tr>
+                <tr data-owner="Rucka"><td class="draft-slot">1.04</td><td><strong>Rucka Rampage</strong></td><td><span class="draft-badge traded">via Let Them Young Boys Eat</span></td><td class="draft-muted">TBD</td></tr>
+                <tr data-owner="Ceej"><td class="draft-slot">1.05</td><td><strong>The Ceej Reich</strong></td><td><span class="draft-badge traded">via Maction Maulers</span></td><td class="draft-muted">TBD</td></tr>
+                <tr data-owner="Al"><td class="draft-slot">1.06</td><td><strong>Pablo Pledgescobar</strong></td><td><span class="draft-badge traded">via Deaton Memorial Hospital</span></td><td class="draft-muted">TBD</td></tr>
+                <tr data-owner="Grant"><td class="draft-slot">1.07</td><td><strong>Maction Maulers</strong></td><td><span class="draft-badge traded">via Rucka Rampage</span></td><td class="draft-muted">TBD</td></tr>
+                <tr data-owner="Jake"><td class="draft-slot">1.08</td><td><strong>Let Them Young Boys Eat</strong></td><td><span class="draft-badge traded">via Osama Bin Jefferson</span></td><td class="draft-muted">TBD</td></tr>
+                <tr data-owner="Phelan"><td class="draft-slot">1.09</td><td><strong>She Bledsoe I&#x27;m Good</strong></td><td><span class="draft-badge traded">via UnKirkemsized Penix</span></td><td class="draft-muted">TBD</td></tr>
+                <tr data-owner="Al"><td class="draft-slot">1.10</td><td><strong>Pablo Pledgescobar</strong></td><td><span class="draft-badge traded">via The Ceej Reich</span></td><td class="draft-muted">TBD</td></tr>
+                <tr data-owner="Kevin"><td class="draft-slot">1.11</td><td><strong>Deaton Memorial Hospital</strong></td><td><span class="draft-badge traded">via Pablo Pledgescobar</span></td><td class="draft-muted">TBD</td></tr>
+                <tr data-owner="Preston"><td class="draft-slot">1.12</td><td><strong>UNCHAMMY</strong></td><td><span class="draft-badge">Original</span></td><td class="draft-muted">TBD</td></tr>
+                <tr class="draft-round-row"><td colspan="4">Round 2</td></tr>
+                <tr data-owner="CJ"><td class="draft-slot">2.01</td><td><strong>The Riley Plantation</strong></td><td><span class="draft-badge traded">via She Bledsoe I&#x27;m Good</span></td><td class="draft-muted">TBD</td></tr>
+                <tr data-owner="Grant"><td class="draft-slot">2.02</td><td><strong>Maction Maulers</strong></td><td><span class="draft-badge traded">via Hawkoclock</span></td><td class="draft-muted">TBD</td></tr>
+                <tr data-owner="Jake"><td class="draft-slot">2.03</td><td><strong>Let Them Young Boys Eat</strong></td><td><span class="draft-badge traded">via The Riley Plantation</span></td><td class="draft-muted">TBD</td></tr>
+                <tr data-owner="Ceej"><td class="draft-slot">2.04</td><td><strong>The Ceej Reich</strong></td><td><span class="draft-badge traded">via Let Them Young Boys Eat</span></td><td class="draft-muted">TBD</td></tr>
+                <tr data-owner="Ceej"><td class="draft-slot">2.05</td><td><strong>The Ceej Reich</strong></td><td><span class="draft-badge traded">via Maction Maulers</span></td><td class="draft-muted">TBD</td></tr>
+                <tr data-owner="Al"><td class="draft-slot">2.06</td><td><strong>Pablo Pledgescobar</strong></td><td><span class="draft-badge traded">via Deaton Memorial Hospital</span></td><td class="draft-muted">TBD</td></tr>
+                <tr data-owner="Greg"><td class="draft-slot">2.07</td><td><strong>Hawkoclock</strong></td><td><span class="draft-badge traded">via Rucka Rampage</span></td><td class="draft-muted">TBD</td></tr>
+                <tr data-owner="Cullen"><td class="draft-slot">2.08</td><td><strong>Osama Bin Jefferson</strong></td><td><span class="draft-badge">Original</span></td><td class="draft-muted">TBD</td></tr>
+                <tr data-owner="Preston"><td class="draft-slot">2.09</td><td><strong>UNCHAMMY</strong></td><td><span class="draft-badge traded">via UnKirkemsized Penix</span></td><td class="draft-muted">TBD</td></tr>
+                <tr data-owner="Phelan"><td class="draft-slot">2.10</td><td><strong>She Bledsoe I&#x27;m Good</strong></td><td><span class="draft-badge traded">via The Ceej Reich</span></td><td class="draft-muted">TBD</td></tr>
+                <tr data-owner="Cullen"><td class="draft-slot">2.11</td><td><strong>Osama Bin Jefferson</strong></td><td><span class="draft-badge traded">via Pablo Pledgescobar</span></td><td class="draft-muted">TBD</td></tr>
+                <tr data-owner="Preston"><td class="draft-slot">2.12</td><td><strong>UNCHAMMY</strong></td><td><span class="draft-badge">Original</span></td><td class="draft-muted">TBD</td></tr>
+                <tr class="draft-round-row"><td colspan="4">Round 3 (+ Comp Pick)</td></tr>
+                <tr data-owner="Al"><td class="draft-slot">3.01</td><td><strong>Pablo Pledgescobar</strong></td><td><span class="draft-badge traded">via She Bledsoe I&#x27;m Good</span></td><td class="draft-muted">TBD</td></tr>
+                <tr data-owner="Greg"><td class="draft-slot">3.02</td><td><strong>Hawkoclock</strong></td><td><span class="draft-badge">Original</span></td><td class="draft-muted">TBD</td></tr>
+                <tr data-owner="Greg"><td class="draft-slot">3.03</td><td><strong>Hawkoclock</strong></td><td><span class="draft-badge traded">via The Riley Plantation</span></td><td class="draft-muted">TBD</td></tr>
+                <tr data-owner="CJ"><td class="draft-slot">3.04</td><td><strong>The Riley Plantation</strong></td><td><span class="draft-badge traded">via Let Them Young Boys Eat</span></td><td class="draft-muted">TBD</td></tr>
+                <tr data-owner="Cullen"><td class="draft-slot">3.05</td><td><strong>Osama Bin Jefferson</strong></td><td><span class="draft-badge traded">via Maction Maulers</span></td><td class="draft-muted">TBD</td></tr>
+                <tr data-owner="Cullen"><td class="draft-slot">3.06</td><td><strong>Osama Bin Jefferson</strong></td><td><span class="draft-badge traded">via Deaton Memorial Hospital</span></td><td class="draft-muted">TBD</td></tr>
+                <tr data-owner="Phelan"><td class="draft-slot">3.07</td><td><strong>She Bledsoe I&#x27;m Good</strong></td><td><span class="draft-badge traded">via Rucka Rampage</span></td><td class="draft-muted">TBD</td></tr>
+                <tr data-owner="Preston"><td class="draft-slot">3.08</td><td><strong>UNCHAMMY</strong></td><td><span class="draft-badge traded">via Osama Bin Jefferson</span></td><td class="draft-muted">TBD</td></tr>
+                <tr data-owner="Phelan"><td class="draft-slot">3.09</td><td><strong>She Bledsoe I&#x27;m Good</strong></td><td><span class="draft-badge traded">via UnKirkemsized Penix</span></td><td class="draft-muted">TBD</td></tr>
+                <tr data-owner="CJ"><td class="draft-slot">3.10</td><td><strong>The Riley Plantation</strong></td><td><span class="draft-badge traded">via The Ceej Reich</span></td><td class="draft-muted">TBD</td></tr>
+                <tr data-owner="Greg"><td class="draft-slot">3.11</td><td><strong>Hawkoclock</strong></td><td><span class="draft-badge traded">via Pablo Pledgescobar</span></td><td class="draft-muted">TBD</td></tr>
+                <tr data-owner="Preston"><td class="draft-slot">3.12</td><td><strong>UNCHAMMY</strong></td><td><span class="draft-badge">Original</span></td><td class="draft-muted">TBD</td></tr>
+                <tr data-owner="Ceej"><td class="draft-slot">3.13</td><td><strong>The Ceej Reich</strong></td><td><span class="draft-badge" style="background:#dcfce7;color:#166534;">Comp for Bucky</span></td><td class="draft-muted">TBD</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="card" style="border-top:3px solid var(--accent-amber);background:#ffffff;">
+        <span class="section-kicker">Draft Capital</span>
+        <h3>Total Picks Per Team</h3>
+        <div class="three-col">
+          <div class="sub-box" style="border-top:3px solid var(--accent-amber);"><h4>5 Picks</h4><ul style="list-style:none;padding-left:0;font-size:0.88rem;"><li><strong>Preston</strong> &mdash; UNCHAMMY</li></ul></div>
+          <div class="sub-box" style="border-top:3px solid var(--accent-amber);"><h4>4 Picks</h4><ul style="list-style:none;padding-left:0;font-size:0.88rem;"><li><strong>Al</strong> &mdash; Pablo Pledgescobar</li><li><strong>Cullen</strong> &mdash; Osama Bin Jefferson</li><li><strong>Greg</strong> &mdash; Hawkoclock</li><li><strong>Phelan</strong> &mdash; She Bledsoe I&#x27;m Good</li><li><strong>Ceej</strong> &mdash; The Ceej Reich</li></ul></div>
+          <div class="sub-box" style="border-top:3px solid var(--accent-amber);"><h4>3 Picks</h4><ul style="list-style:none;padding-left:0;font-size:0.88rem;"><li><strong>Rucka</strong> &mdash; Rucka Rampage</li><li><strong>Grant</strong> &mdash; Maction Maulers</li><li><strong>CJ</strong> &mdash; The Riley Plantation</li></ul></div>
+          <div class="sub-box" style="border-top:3px solid var(--accent-amber);"><h4>2 Picks</h4><ul style="list-style:none;padding-left:0;font-size:0.88rem;"><li><strong>Jake</strong> &mdash; Let Them Young Boys Eat</li></ul></div>
+          <div class="sub-box" style="border-top:3px solid var(--accent-amber);"><h4>1 Pick</h4><ul style="list-style:none;padding-left:0;font-size:0.88rem;"><li><strong>Kevin</strong> &mdash; Deaton Memorial Hospital</li></ul></div>
+          <div class="sub-box" style="border-top:3px solid var(--accent-amber);"><h4>0 Picks</h4><ul style="list-style:none;padding-left:0;font-size:0.88rem;"><li><strong>Faysal</strong> &mdash; UnKirkemsized Penix</li></ul></div>
+        </div>
+      </div>
+    
+      </div>
+
+      <div id="draft-subpanel-prospects" class="draft-subpanel">
+        <div class="card" style="border-top:3px solid var(--accent-gold);background:#ffffff;">
+          <span class="section-kicker">2027 Rookie Big Board</span>
+          <h2>2027 Dynasty Prospects</h2>
+          <div class="byline">102 Prospects Ranked &bull; Includes Consensus Big Board (BB) Rankings &bull; Source: 27 Prospects_2.txt</div>
+
+          <div class="trade-stats">
+            <div class="stat-tile"><div class="stat-num">102</div><div class="stat-label">Total Prospects</div></div>
+            <div class="stat-tile"><div class="stat-num">51</div><div class="stat-label">Running Backs</div></div>
+            <div class="stat-tile"><div class="stat-num">31</div><div class="stat-label">Wide Receivers</div></div>
+            <div class="stat-tile"><div class="stat-num">10</div><div class="stat-label">Quarterbacks</div></div>
+            <div class="stat-tile"><div class="stat-num">10</div><div class="stat-label">Tight Ends</div></div>
+          </div>
+
+          <div class="prospects-toolbar">
+            <h3 style="margin:0;padding:0;border:none;">Big Board</h3>
+            <div class="prospects-filters">
+              <input type="text" id="prospects-search" placeholder="Search player, school, or BB #..." oninput="filterProspects()" />
+              <select id="prospects-pos-filter" onchange="filterProspects()">
+                <option value="all">All Positions (102)</option>
+                <option value="QB">QB (10)</option>
+                <option value="RB">RB (51)</option>
+                <option value="WR">WR (31)</option>
+                <option value="TE">TE (10)</option>
+              </select>
+              <button type="button" class="prospects-sort-reset" onclick="resetProspectsSort()">Reset Sort</button>
+              <span id="prospects-count-label" style="font-size:0.82rem;color:var(--text-muted);font-weight:700;">Showing 102 prospects</span>
+            </div>
+          </div>
+
+          <div class="table-wrap">
+            <table id="prospects-table">
+              <thead>
+                <tr>
+                  <th data-psort="rank" data-ptype="num">Rank <span class="psort-ind"></span></th>
+                  <th>Prospect</th>
+                  <th>Pos</th>
+                  <th>School</th>
+                  <th data-psort="bb" data-ptype="num">Big Board <span class="psort-ind"></span></th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr data-pos="WR" data-search="jeremiah smith ohio state bb #2" data-rank="1" data-name="jeremiah smith" data-school="ohio state" data-bb="2" style="--row-college-tint:rgba(187,0,0,0.055);--row-college-pri:#BB0000;"><td><strong>#1</strong></td><td><strong>Jeremiah Smith</strong></td><td><span class="pos-pill pos-WR">WR</span></td><td><span class="college-pill" style="--col-pri:#BB0000;--col-sec:#666666;--col-fg:#ffffff;">Ohio State</span></td><td><span class="bb-tag">BB #2</span></td></tr>
+                <tr data-pos="WR" data-search="charlie becker indiana bb #9" data-rank="2" data-name="charlie becker" data-school="indiana" data-bb="9" style="--row-college-tint:rgba(153,0,0,0.055);--row-college-pri:#990000;"><td><strong>#2</strong></td><td><strong>Charlie Becker</strong></td><td><span class="pos-pill pos-WR">WR</span></td><td><span class="college-pill" style="--col-pri:#990000;--col-sec:#EEEDEB;--col-fg:#ffffff;">Indiana</span></td><td><span class="bb-tag">BB #9</span></td></tr>
+                <tr data-pos="RB" data-search="jadan baugh florida bb #26" data-rank="3" data-name="jadan baugh" data-school="florida" data-bb="26" style="--row-college-tint:rgba(0,33,165,0.055);--row-college-pri:#0021A5;"><td><strong>#3</strong></td><td><strong>Jadan Baugh</strong></td><td><span class="pos-pill pos-RB">RB</span></td><td><span class="college-pill" style="--col-pri:#0021A5;--col-sec:#FA4616;--col-fg:#ffffff;">Florida</span></td><td><span class="bb-tag">BB #26</span></td></tr>
+                <tr data-pos="WR" data-search="nick marsh indiana bb #19" data-rank="4" data-name="nick marsh" data-school="indiana" data-bb="19" style="--row-college-tint:rgba(153,0,0,0.055);--row-college-pri:#990000;"><td><strong>#4</strong></td><td><strong>Nick Marsh</strong></td><td><span class="pos-pill pos-WR">WR</span></td><td><span class="college-pill" style="--col-pri:#990000;--col-sec:#EEEDEB;--col-fg:#ffffff;">Indiana</span></td><td><span class="bb-tag">BB #19</span></td></tr>
+                <tr data-pos="WR" data-search="jackson harris lsu bb #23" data-rank="5" data-name="jackson harris" data-school="lsu" data-bb="23" style="--row-college-tint:rgba(70,29,124,0.055);--row-college-pri:#461D7C;"><td><strong>#5</strong></td><td><strong>Jackson Harris</strong></td><td><span class="pos-pill pos-WR">WR</span></td><td><span class="college-pill" style="--col-pri:#461D7C;--col-sec:#FDD023;--col-fg:#ffffff;">LSU</span></td><td><span class="bb-tag">BB #23</span></td></tr>
+                <tr data-pos="WR" data-search="reed harris arizona state bb #24" data-rank="6" data-name="reed harris" data-school="arizona state" data-bb="24" style="--row-college-tint:rgba(140,29,64,0.055);--row-college-pri:#8C1D40;"><td><strong>#6</strong></td><td><strong>Reed Harris</strong></td><td><span class="pos-pill pos-WR">WR</span></td><td><span class="college-pill" style="--col-pri:#8C1D40;--col-sec:#FFC627;--col-fg:#ffffff;">Arizona State</span></td><td><span class="bb-tag">BB #24</span></td></tr>
+                <tr data-pos="QB" data-search="drew mestemaker oklahoma state bb #1" data-rank="7" data-name="drew mestemaker" data-school="oklahoma state" data-bb="1" style="--row-college-tint:rgba(255,115,0,0.055);--row-college-pri:#FF7300;"><td><strong>#7</strong></td><td><strong>Drew Mestemaker</strong></td><td><span class="pos-pill pos-QB">QB</span></td><td><span class="college-pill" style="--col-pri:#FF7300;--col-sec:#000000;--col-fg:#ffffff;">Oklahoma State</span></td><td><span class="bb-tag">BB #1</span></td></tr>
+                <tr data-pos="RB" data-search="dylan riley boise state bb #76" data-rank="8" data-name="dylan riley" data-school="boise state" data-bb="76" style="--row-college-tint:rgba(0,51,160,0.055);--row-college-pri:#0033A0;"><td><strong>#8</strong></td><td><strong>Dylan Riley</strong></td><td><span class="pos-pill pos-RB">RB</span></td><td><span class="college-pill" style="--col-pri:#0033A0;--col-sec:#D64309;--col-fg:#ffffff;">Boise State</span></td><td><span class="bb-tag">BB #76</span></td></tr>
+                <tr data-pos="RB" data-search="kewan lacy mississippi bb #78" data-rank="9" data-name="kewan lacy" data-school="mississippi" data-bb="78" style="--row-college-tint:rgba(206,17,38,0.055);--row-college-pri:#CE1126;"><td><strong>#9</strong></td><td><strong>Kewan Lacy</strong></td><td><span class="pos-pill pos-RB">RB</span></td><td><span class="college-pill" style="--col-pri:#CE1126;--col-sec:#14213D;--col-fg:#ffffff;">Mississippi</span></td><td><span class="bb-tag">BB #78</span></td></tr>
+                <tr data-pos="RB" data-search="wayshawn parker utah bb #81" data-rank="10" data-name="wayshawn parker" data-school="utah" data-bb="81" style="--row-college-tint:rgba(204,0,0,0.055);--row-college-pri:#CC0000;"><td><strong>#10</strong></td><td><strong>Wayshawn Parker</strong></td><td><span class="pos-pill pos-RB">RB</span></td><td><span class="college-pill" style="--col-pri:#CC0000;--col-sec:#FFFFFF;--col-fg:#ffffff;">Utah</span></td><td><span class="bb-tag">BB #81</span></td></tr>
+                <tr data-pos="RB" data-search="lj martin byu bb #88" data-rank="11" data-name="lj martin" data-school="byu" data-bb="88" style="--row-college-tint:rgba(0,46,93,0.055);--row-college-pri:#002E5D;"><td><strong>#11</strong></td><td><strong>LJ Martin</strong></td><td><span class="pos-pill pos-RB">RB</span></td><td><span class="college-pill" style="--col-pri:#002E5D;--col-sec:#FFFFFF;--col-fg:#ffffff;">BYU</span></td><td><span class="bb-tag">BB #88</span></td></tr>
+                <tr data-pos="TE" data-search="trey'dez green lsu bb #28" data-rank="12" data-name="trey'dez green" data-school="lsu" data-bb="28" style="--row-college-tint:rgba(70,29,124,0.055);--row-college-pri:#461D7C;"><td><strong>#12</strong></td><td><strong>Trey'Dez Green</strong></td><td><span class="pos-pill pos-TE">TE</span></td><td><span class="college-pill" style="--col-pri:#461D7C;--col-sec:#FDD023;--col-fg:#ffffff;">LSU</span></td><td><span class="bb-tag">BB #28</span></td></tr>
+                <tr data-pos="WR" data-search="cam coleman texas bb #38" data-rank="13" data-name="cam coleman" data-school="texas" data-bb="38" style="--row-college-tint:rgba(191,87,0,0.055);--row-college-pri:#BF5700;"><td><strong>#13</strong></td><td><strong>Cam Coleman</strong></td><td><span class="pos-pill pos-WR">WR</span></td><td><span class="college-pill" style="--col-pri:#BF5700;--col-sec:#FFFFFF;--col-fg:#ffffff;">Texas</span></td><td><span class="bb-tag">BB #38</span></td></tr>
+                <tr data-pos="TE" data-search="jamari johnson oregon bb #34" data-rank="14" data-name="jamari johnson" data-school="oregon" data-bb="34" style="--row-college-tint:rgba(21,71,51,0.055);--row-college-pri:#154733;"><td><strong>#14</strong></td><td><strong>Jamari Johnson</strong></td><td><span class="pos-pill pos-TE">TE</span></td><td><span class="college-pill" style="--col-pri:#154733;--col-sec:#FEE123;--col-fg:#ffffff;">Oregon</span></td><td><span class="bb-tag">BB #34</span></td></tr>
+                <tr data-pos="WR" data-search="ryan coleman-williams alabama bb #41" data-rank="15" data-name="ryan coleman-williams" data-school="alabama" data-bb="41" style="--row-college-tint:rgba(158,27,50,0.055);--row-college-pri:#9E1B32;"><td><strong>#15</strong></td><td><strong>Ryan Coleman-Williams</strong></td><td><span class="pos-pill pos-WR">WR</span></td><td><span class="college-pill" style="--col-pri:#9E1B32;--col-sec:#FFFFFF;--col-fg:#ffffff;">Alabama</span></td><td><span class="bb-tag">BB #41</span></td></tr>
+                <tr data-pos="WR" data-search="kj duff rutgers bb #42" data-rank="16" data-name="kj duff" data-school="rutgers" data-bb="42" style="--row-college-tint:rgba(204,0,51,0.055);--row-college-pri:#CC0033;"><td><strong>#16</strong></td><td><strong>KJ Duff</strong></td><td><span class="pos-pill pos-WR">WR</span></td><td><span class="college-pill" style="--col-pri:#CC0033;--col-sec:#FFFFFF;--col-fg:#ffffff;">Rutgers</span></td><td><span class="bb-tag">BB #42</span></td></tr>
+                <tr data-pos="RB" data-search="nate frazier georgia bb #120" data-rank="17" data-name="nate frazier" data-school="georgia" data-bb="120" style="--row-college-tint:rgba(186,12,47,0.055);--row-college-pri:#BA0C2F;"><td><strong>#17</strong></td><td><strong>Nate Frazier</strong></td><td><span class="pos-pill pos-RB">RB</span></td><td><span class="college-pill" style="--col-pri:#BA0C2F;--col-sec:#000000;--col-fg:#ffffff;">Georgia</span></td><td><span class="bb-tag">BB #120</span></td></tr>
+                <tr data-pos="QB" data-search="cj carr notre dame bb #4" data-rank="18" data-name="cj carr" data-school="notre dame" data-bb="4" style="--row-college-tint:rgba(12,35,64,0.055);--row-college-pri:#0C2340;"><td><strong>#18</strong></td><td><strong>CJ Carr</strong></td><td><span class="pos-pill pos-QB">QB</span></td><td><span class="college-pill" style="--col-pri:#0C2340;--col-sec:#C99700;--col-fg:#ffffff;">Notre Dame</span></td><td><span class="bb-tag">BB #4</span></td></tr>
+                <tr data-pos="RB" data-search="isaac brown louisville bb #137" data-rank="19" data-name="isaac brown" data-school="louisville" data-bb="137" style="--row-college-tint:rgba(173,0,0,0.055);--row-college-pri:#AD0000;"><td><strong>#19</strong></td><td><strong>Isaac Brown</strong></td><td><span class="pos-pill pos-RB">RB</span></td><td><span class="college-pill" style="--col-pri:#AD0000;--col-sec:#000000;--col-fg:#ffffff;">Louisville</span></td><td><span class="bb-tag">BB #137</span></td></tr>
+                <tr data-pos="RB" data-search="desean bishop tennessee bb #139" data-rank="20" data-name="desean bishop" data-school="tennessee" data-bb="139" style="--row-college-tint:rgba(255,130,0,0.055);--row-college-pri:#FF8200;"><td><strong>#20</strong></td><td><strong>DeSean Bishop</strong></td><td><span class="pos-pill pos-RB">RB</span></td><td><span class="college-pill" style="--col-pri:#FF8200;--col-sec:#FFFFFF;--col-fg:#111827;">Tennessee</span></td><td><span class="bb-tag">BB #139</span></td></tr>
+                <tr data-pos="RB" data-search="ahmad hardy missouri bb #140" data-rank="21" data-name="ahmad hardy" data-school="missouri" data-bb="140" style="--row-college-tint:rgba(241,184,45,0.055);--row-college-pri:#F1B82D;"><td><strong>#21</strong></td><td><strong>Ahmad Hardy</strong></td><td><span class="pos-pill pos-RB">RB</span></td><td><span class="college-pill" style="--col-pri:#F1B82D;--col-sec:#000000;--col-fg:#111827;">Missouri</span></td><td><span class="bb-tag">BB #140</span></td></tr>
+                <tr data-pos="RB" data-search="hollywood smothers texas bb #158" data-rank="22" data-name="hollywood smothers" data-school="texas" data-bb="158" style="--row-college-tint:rgba(191,87,0,0.055);--row-college-pri:#BF5700;"><td><strong>#22</strong></td><td><strong>Hollywood Smothers</strong></td><td><span class="pos-pill pos-RB">RB</span></td><td><span class="college-pill" style="--col-pri:#BF5700;--col-sec:#FFFFFF;--col-fg:#ffffff;">Texas</span></td><td><span class="bb-tag">BB #158</span></td></tr>
+                <tr data-pos="TE" data-search="luke reynolds virginia tech bb #50" data-rank="23" data-name="luke reynolds" data-school="virginia tech" data-bb="50" style="--row-college-tint:rgba(99,0,49,0.055);--row-college-pri:#630031;"><td><strong>#23</strong></td><td><strong>Luke Reynolds</strong></td><td><span class="pos-pill pos-TE">TE</span></td><td><span class="college-pill" style="--col-pri:#630031;--col-sec:#CF4420;--col-fg:#ffffff;">Virginia Tech</span></td><td><span class="bb-tag">BB #50</span></td></tr>
+                <tr data-pos="RB" data-search="mark fletcher miami (fl) bb #169" data-rank="24" data-name="mark fletcher" data-school="miami (fl)" data-bb="169" style="--row-college-tint:rgba(244,115,33,0.055);--row-college-pri:#F47321;"><td><strong>#24</strong></td><td><strong>Mark Fletcher</strong></td><td><span class="pos-pill pos-RB">RB</span></td><td><span class="college-pill" style="--col-pri:#F47321;--col-sec:#005030;--col-fg:#ffffff;">Miami (FL)</span></td><td><span class="bb-tag">BB #169</span></td></tr>
+                <tr data-pos="RB" data-search="eli gillman montana bb #171" data-rank="25" data-name="eli gillman" data-school="montana" data-bb="171" style="--row-college-tint:rgba(92,10,36,0.055);--row-college-pri:#5C0A24;"><td><strong>#25</strong></td><td><strong>Eli Gillman</strong></td><td><span class="pos-pill pos-RB">RB</span></td><td><span class="college-pill" style="--col-pri:#5C0A24;--col-sec:#8A8D8F;--col-fg:#ffffff;">Montana</span></td><td><span class="bb-tag">BB #171</span></td></tr>
+                <tr data-pos="RB" data-search="raleek brown texas bb #172" data-rank="26" data-name="raleek brown" data-school="texas" data-bb="172" style="--row-college-tint:rgba(191,87,0,0.055);--row-college-pri:#BF5700;"><td><strong>#26</strong></td><td><strong>Raleek Brown</strong></td><td><span class="pos-pill pos-RB">RB</span></td><td><span class="college-pill" style="--col-pri:#BF5700;--col-sec:#FFFFFF;--col-fg:#ffffff;">Texas</span></td><td><span class="bb-tag">BB #172</span></td></tr>
+                <tr data-pos="RB" data-search="keyjuan brown louisville bb #177" data-rank="27" data-name="keyjuan brown" data-school="louisville" data-bb="177" style="--row-college-tint:rgba(173,0,0,0.055);--row-college-pri:#AD0000;"><td><strong>#27</strong></td><td><strong>Keyjuan Brown</strong></td><td><span class="pos-pill pos-RB">RB</span></td><td><span class="college-pill" style="--col-pri:#AD0000;--col-sec:#000000;--col-fg:#ffffff;">Louisville</span></td><td><span class="bb-tag">BB #177</span></td></tr>
+                <tr data-pos="WR" data-search="deuce alexander mississippi bb #64" data-rank="28" data-name="deuce alexander" data-school="mississippi" data-bb="64" style="--row-college-tint:rgba(206,17,38,0.055);--row-college-pri:#CE1126;"><td><strong>#28</strong></td><td><strong>Deuce Alexander</strong></td><td><span class="pos-pill pos-WR">WR</span></td><td><span class="college-pill" style="--col-pri:#CE1126;--col-sec:#14213D;--col-fg:#ffffff;">Mississippi</span></td><td><span class="bb-tag">BB #64</span></td></tr>
+                <tr data-pos="WR" data-search="ryan wingo texas bb #65" data-rank="29" data-name="ryan wingo" data-school="texas" data-bb="65" style="--row-college-tint:rgba(191,87,0,0.055);--row-college-pri:#BF5700;"><td><strong>#29</strong></td><td><strong>Ryan Wingo</strong></td><td><span class="pos-pill pos-WR">WR</span></td><td><span class="college-pill" style="--col-pri:#BF5700;--col-sec:#FFFFFF;--col-fg:#ffffff;">Texas</span></td><td><span class="bb-tag">BB #65</span></td></tr>
+                <tr data-pos="RB" data-search="turbo richard indiana bb #191" data-rank="30" data-name="turbo richard" data-school="indiana" data-bb="191" style="--row-college-tint:rgba(153,0,0,0.055);--row-college-pri:#990000;"><td><strong>#30</strong></td><td><strong>Turbo Richard</strong></td><td><span class="pos-pill pos-RB">RB</span></td><td><span class="college-pill" style="--col-pri:#990000;--col-sec:#EEEDEB;--col-fg:#ffffff;">Indiana</span></td><td><span class="bb-tag">BB #191</span></td></tr>
+                <tr data-pos="QB" data-search="austin simmons missouri bb #5" data-rank="31" data-name="austin simmons" data-school="missouri" data-bb="5" style="--row-college-tint:rgba(241,184,45,0.055);--row-college-pri:#F1B82D;"><td><strong>#31</strong></td><td><strong>Austin Simmons</strong></td><td><span class="pos-pill pos-QB">QB</span></td><td><span class="college-pill" style="--col-pri:#F1B82D;--col-sec:#000000;--col-fg:#111827;">Missouri</span></td><td><span class="bb-tag">BB #5</span></td></tr>
+                <tr data-pos="WR" data-search="wyatt young oklahoma state bb #70" data-rank="32" data-name="wyatt young" data-school="oklahoma state" data-bb="70" style="--row-college-tint:rgba(255,115,0,0.055);--row-college-pri:#FF7300;"><td><strong>#32</strong></td><td><strong>Wyatt Young</strong></td><td><span class="pos-pill pos-WR">WR</span></td><td><span class="college-pill" style="--col-pri:#FF7300;--col-sec:#000000;--col-fg:#ffffff;">Oklahoma State</span></td><td><span class="bb-tag">BB #70</span></td></tr>
+                <tr data-pos="WR" data-search="amare thomas houston bb #71" data-rank="33" data-name="amare thomas" data-school="houston" data-bb="71" style="--row-college-tint:rgba(200,16,46,0.055);--row-college-pri:#C8102E;"><td><strong>#33</strong></td><td><strong>Amare Thomas</strong></td><td><span class="pos-pill pos-WR">WR</span></td><td><span class="college-pill" style="--col-pri:#C8102E;--col-sec:#FFFFFF;--col-fg:#ffffff;">Houston</span></td><td><span class="bb-tag">BB #71</span></td></tr>
+                <tr data-pos="RB" data-search="jamal roberts missouri bb #206" data-rank="34" data-name="jamal roberts" data-school="missouri" data-bb="206" style="--row-college-tint:rgba(241,184,45,0.055);--row-college-pri:#F1B82D;"><td><strong>#34</strong></td><td><strong>Jamal Roberts</strong></td><td><span class="pos-pill pos-RB">RB</span></td><td><span class="college-pill" style="--col-pri:#F1B82D;--col-sec:#000000;--col-fg:#111827;">Missouri</span></td><td><span class="bb-tag">BB #206</span></td></tr>
+                <tr data-pos="RB" data-search="wayne knight ucla bb #221" data-rank="35" data-name="wayne knight" data-school="ucla" data-bb="221" style="--row-college-tint:rgba(45,104,196,0.055);--row-college-pri:#2D68C4;"><td><strong>#35</strong></td><td><strong>Wayne Knight</strong></td><td><span class="pos-pill pos-RB">RB</span></td><td><span class="college-pill" style="--col-pri:#2D68C4;--col-sec:#F2A900;--col-fg:#ffffff;">UCLA</span></td><td><span class="bb-tag">BB #221</span></td></tr>
+                <tr data-pos="RB" data-search="dwight phillips jr. georgia bb #224" data-rank="36" data-name="dwight phillips jr." data-school="georgia" data-bb="224" style="--row-college-tint:rgba(186,12,47,0.055);--row-college-pri:#BA0C2F;"><td><strong>#36</strong></td><td><strong>Dwight Phillips Jr.</strong></td><td><span class="pos-pill pos-RB">RB</span></td><td><span class="college-pill" style="--col-pri:#BA0C2F;--col-sec:#000000;--col-fg:#ffffff;">Georgia</span></td><td><span class="bb-tag">BB #224</span></td></tr>
+                <tr data-pos="RB" data-search="cam cook west virginia bb #226" data-rank="37" data-name="cam cook" data-school="west virginia" data-bb="226" style="--row-college-tint:rgba(0,40,85,0.055);--row-college-pri:#002855;"><td><strong>#37</strong></td><td><strong>Cam Cook</strong></td><td><span class="pos-pill pos-RB">RB</span></td><td><span class="college-pill" style="--col-pri:#002855;--col-sec:#EAAA00;--col-fg:#ffffff;">West Virginia</span></td><td><span class="bb-tag">BB #226</span></td></tr>
+                <tr data-pos="WR" data-search="junior sherrill vanderbilt bb #86" data-rank="38" data-name="junior sherrill" data-school="vanderbilt" data-bb="86" style="--row-college-tint:rgba(134,109,75,0.055);--row-college-pri:#866D4B;"><td><strong>#38</strong></td><td><strong>Junior Sherrill</strong></td><td><span class="pos-pill pos-WR">WR</span></td><td><span class="college-pill" style="--col-pri:#866D4B;--col-sec:#000000;--col-fg:#ffffff;">Vanderbilt</span></td><td><span class="bb-tag">BB #86</span></td></tr>
+                <tr data-pos="RB" data-search="justice haynes georgia tech bb #243" data-rank="39" data-name="justice haynes" data-school="georgia tech" data-bb="243" style="--row-college-tint:rgba(179,163,105,0.055);--row-college-pri:#B3A369;"><td><strong>#39</strong></td><td><strong>Justice Haynes</strong></td><td><span class="pos-pill pos-RB">RB</span></td><td><span class="college-pill" style="--col-pri:#B3A369;--col-sec:#003057;--col-fg:#111827;">Georgia Tech</span></td><td><span class="bb-tag">BB #243</span></td></tr>
+                <tr data-pos="RB" data-search="charles pierre jr. south dakota bb #247" data-rank="40" data-name="charles pierre jr." data-school="south dakota" data-bb="247" style="--row-college-tint:rgba(173,0,0,0.055);--row-college-pri:#AD0000;"><td><strong>#40</strong></td><td><strong>Charles Pierre Jr.</strong></td><td><span class="pos-pill pos-RB">RB</span></td><td><span class="college-pill" style="--col-pri:#AD0000;--col-sec:#FFFFFF;--col-fg:#ffffff;">South Dakota</span></td><td><span class="bb-tag">BB #247</span></td></tr>
+                <tr data-pos="RB" data-search="ja'kobi jackson ohio state bb #254" data-rank="41" data-name="ja'kobi jackson" data-school="ohio state" data-bb="254" style="--row-college-tint:rgba(187,0,0,0.055);--row-college-pri:#BB0000;"><td><strong>#41</strong></td><td><strong>Ja'Kobi Jackson</strong></td><td><span class="pos-pill pos-RB">RB</span></td><td><span class="college-pill" style="--col-pri:#BB0000;--col-sec:#666666;--col-fg:#ffffff;">Ohio State</span></td><td><span class="bb-tag">BB #254</span></td></tr>
+                <tr data-pos="QB" data-search="darian mensah miami (fl) bb #11" data-rank="42" data-name="darian mensah" data-school="miami (fl)" data-bb="11" style="--row-college-tint:rgba(244,115,33,0.055);--row-college-pri:#F47321;"><td><strong>#42</strong></td><td><strong>Darian Mensah</strong></td><td><span class="pos-pill pos-QB">QB</span></td><td><span class="college-pill" style="--col-pri:#F47321;--col-sec:#005030;--col-fg:#ffffff;">Miami (FL)</span></td><td><span class="bb-tag">BB #11</span></td></tr>
+                <tr data-pos="RB" data-search="jalen buckley western michigan bb #273" data-rank="43" data-name="jalen buckley" data-school="western michigan" data-bb="273" style="--row-college-tint:rgba(108,64,35,0.055);--row-college-pri:#6C4023;"><td><strong>#43</strong></td><td><strong>Jalen Buckley</strong></td><td><span class="pos-pill pos-RB">RB</span></td><td><span class="college-pill" style="--col-pri:#6C4023;--col-sec:#B58500;--col-fg:#ffffff;">Western Michigan</span></td><td><span class="bb-tag">BB #273</span></td></tr>
+                <tr data-pos="RB" data-search="lee beebe jr. indiana bb #274" data-rank="44" data-name="lee beebe jr." data-school="indiana" data-bb="274" style="--row-college-tint:rgba(153,0,0,0.055);--row-college-pri:#990000;"><td><strong>#44</strong></td><td><strong>Lee Beebe Jr.</strong></td><td><span class="pos-pill pos-RB">RB</span></td><td><span class="college-pill" style="--col-pri:#990000;--col-sec:#EEEDEB;--col-fg:#ffffff;">Indiana</span></td><td><span class="bb-tag">BB #274</span></td></tr>
+                <tr data-pos="WR" data-search="bryant wesco clemson bb #102" data-rank="45" data-name="bryant wesco" data-school="clemson" data-bb="102" style="--row-college-tint:rgba(245,102,0,0.055);--row-college-pri:#F56600;"><td><strong>#45</strong></td><td><strong>Bryant Wesco</strong></td><td><span class="pos-pill pos-WR">WR</span></td><td><span class="college-pill" style="--col-pri:#F56600;--col-sec:#522D80;--col-fg:#ffffff;">Clemson</span></td><td><span class="bb-tag">BB #102</span></td></tr>
+                <tr data-pos="RB" data-search="makhi hughes houston bb #295" data-rank="46" data-name="makhi hughes" data-school="houston" data-bb="295" style="--row-college-tint:rgba(200,16,46,0.055);--row-college-pri:#C8102E;"><td><strong>#46</strong></td><td><strong>Makhi Hughes</strong></td><td><span class="pos-pill pos-RB">RB</span></td><td><span class="college-pill" style="--col-pri:#C8102E;--col-sec:#FFFFFF;--col-fg:#ffffff;">Houston</span></td><td><span class="bb-tag">BB #295</span></td></tr>
+                <tr data-pos="WR" data-search="braden pegan utah bb #105" data-rank="47" data-name="braden pegan" data-school="utah" data-bb="105" style="--row-college-tint:rgba(204,0,0,0.055);--row-college-pri:#CC0000;"><td><strong>#47</strong></td><td><strong>Braden Pegan</strong></td><td><span class="pos-pill pos-WR">WR</span></td><td><span class="college-pill" style="--col-pri:#CC0000;--col-sec:#FFFFFF;--col-fg:#ffffff;">Utah</span></td><td><span class="bb-tag">BB #105</span></td></tr>
+                <tr data-pos="QB" data-search="arch manning texas bb #21" data-rank="48" data-name="arch manning" data-school="texas" data-bb="21" style="--row-college-tint:rgba(191,87,0,0.055);--row-college-pri:#BF5700;"><td><strong>#48</strong></td><td><strong>Arch Manning</strong></td><td><span class="pos-pill pos-QB">QB</span></td><td><span class="college-pill" style="--col-pri:#BF5700;--col-sec:#FFFFFF;--col-fg:#ffffff;">Texas</span></td><td><span class="bb-tag">BB #21</span></td></tr>
+                <tr data-pos="RB" data-search="lucky sutton san diego state bb #326" data-rank="49" data-name="lucky sutton" data-school="san diego state" data-bb="326" style="--row-college-tint:rgba(166,25,46,0.055);--row-college-pri:#A6192E;"><td><strong>#49</strong></td><td><strong>Lucky Sutton</strong></td><td><span class="pos-pill pos-RB">RB</span></td><td><span class="college-pill" style="--col-pri:#A6192E;--col-sec:#000000;--col-fg:#ffffff;">San Diego State</span></td><td><span class="bb-tag">BB #326</span></td></tr>
+                <tr data-pos="RB" data-search="joseph himon ii northwestern bb #329" data-rank="50" data-name="joseph himon ii" data-school="northwestern" data-bb="329" style="--row-college-tint:rgba(78,42,132,0.055);--row-college-pri:#4E2A84;"><td><strong>#50</strong></td><td><strong>Joseph Himon II</strong></td><td><span class="pos-pill pos-RB">RB</span></td><td><span class="college-pill" style="--col-pri:#4E2A84;--col-sec:#FFFFFF;--col-fg:#ffffff;">Northwestern</span></td><td><span class="bb-tag">BB #329</span></td></tr>
+                <tr data-pos="TE" data-search="jelani thurman north carolina bb #104" data-rank="51" data-name="jelani thurman" data-school="north carolina" data-bb="104" style="--row-college-tint:rgba(123,175,212,0.055);--row-college-pri:#7BAFD4;"><td><strong>#51</strong></td><td><strong>Jelani Thurman</strong></td><td><span class="pos-pill pos-TE">TE</span></td><td><span class="college-pill" style="--col-pri:#7BAFD4;--col-sec:#13294B;--col-fg:#111827;">North Carolina</span></td><td><span class="bb-tag">BB #104</span></td></tr>
+                <tr data-pos="WR" data-search="jordan faison notre dame bb #124" data-rank="52" data-name="jordan faison" data-school="notre dame" data-bb="124" style="--row-college-tint:rgba(12,35,64,0.055);--row-college-pri:#0C2340;"><td><strong>#52</strong></td><td><strong>Jordan Faison</strong></td><td><span class="pos-pill pos-WR">WR</span></td><td><span class="college-pill" style="--col-pri:#0C2340;--col-sec:#C99700;--col-fg:#ffffff;">Notre Dame</span></td><td><span class="bb-tag">BB #124</span></td></tr>
+                <tr data-pos="TE" data-search="andrew rappleyea penn state bb #109" data-rank="53" data-name="andrew rappleyea" data-school="penn state" data-bb="109" style="--row-college-tint:rgba(4,30,66,0.055);--row-college-pri:#041E42;"><td><strong>#53</strong></td><td><strong>Andrew Rappleyea</strong></td><td><span class="pos-pill pos-TE">TE</span></td><td><span class="college-pill" style="--col-pri:#041E42;--col-sec:#FFFFFF;--col-fg:#ffffff;">Penn State</span></td><td><span class="bb-tag">BB #109</span></td></tr>
+                <tr data-pos="RB" data-search="antwan raymond rutgers bb #363" data-rank="54" data-name="antwan raymond" data-school="rutgers" data-bb="363" style="--row-college-tint:rgba(204,0,51,0.055);--row-college-pri:#CC0033;"><td><strong>#54</strong></td><td><strong>Antwan Raymond</strong></td><td><span class="pos-pill pos-RB">RB</span></td><td><span class="college-pill" style="--col-pri:#CC0033;--col-sec:#FFFFFF;--col-fg:#ffffff;">Rutgers</span></td><td><span class="bb-tag">BB #363</span></td></tr>
+                <tr data-pos="RB" data-search="kam davis liberty bb #383" data-rank="55" data-name="kam davis" data-school="liberty" data-bb="383" style="--row-college-tint:rgba(0,45,98,0.055);--row-college-pri:#002D62;"><td><strong>#55</strong></td><td><strong>Kam Davis</strong></td><td><span class="pos-pill pos-RB">RB</span></td><td><span class="college-pill" style="--col-pri:#002D62;--col-sec:#C41230;--col-fg:#ffffff;">Liberty</span></td><td><span class="bb-tag">BB #383</span></td></tr>
+                <tr data-pos="QB" data-search="trinidad chambliss mississippi bb #39" data-rank="56" data-name="trinidad chambliss" data-school="mississippi" data-bb="39" style="--row-college-tint:rgba(206,17,38,0.055);--row-college-pri:#CE1126;"><td><strong>#56</strong></td><td><strong>Trinidad Chambliss</strong></td><td><span class="pos-pill pos-QB">QB</span></td><td><span class="college-pill" style="--col-pri:#CE1126;--col-sec:#14213D;--col-fg:#ffffff;">Mississippi</span></td><td><span class="bb-tag">BB #39</span></td></tr>
+                <tr data-pos="RB" data-search="james jones new mexico state bb #390" data-rank="57" data-name="james jones" data-school="new mexico state" data-bb="390" style="--row-college-tint:rgba(134,31,65,0.055);--row-college-pri:#861F41;"><td><strong>#57</strong></td><td><strong>James Jones</strong></td><td><span class="pos-pill pos-RB">RB</span></td><td><span class="college-pill" style="--col-pri:#861F41;--col-sec:#FFFFFF;--col-fg:#ffffff;">New Mexico State</span></td><td><span class="bb-tag">BB #390</span></td></tr>
+                <tr data-pos="WR" data-search="justin bowick oklahoma state bb #138" data-rank="58" data-name="justin bowick" data-school="oklahoma state" data-bb="138" style="--row-college-tint:rgba(255,115,0,0.055);--row-college-pri:#FF7300;"><td><strong>#58</strong></td><td><strong>Justin Bowick</strong></td><td><span class="pos-pill pos-WR">WR</span></td><td><span class="college-pill" style="--col-pri:#FF7300;--col-sec:#000000;--col-fg:#ffffff;">Oklahoma State</span></td><td><span class="bb-tag">BB #138</span></td></tr>
+                <tr data-pos="TE" data-search="terrance carter texas tech bb #121" data-rank="59" data-name="terrance carter" data-school="texas tech" data-bb="121" style="--row-college-tint:rgba(204,0,0,0.055);--row-college-pri:#CC0000;"><td><strong>#59</strong></td><td><strong>Terrance Carter</strong></td><td><span class="pos-pill pos-TE">TE</span></td><td><span class="college-pill" style="--col-pri:#CC0000;--col-sec:#000000;--col-fg:#ffffff;">Texas Tech</span></td><td><span class="bb-tag">BB #121</span></td></tr>
+                <tr data-pos="RB" data-search="waymond jordan usc bb #397" data-rank="60" data-name="waymond jordan" data-school="usc" data-bb="397" style="--row-college-tint:rgba(153,0,0,0.055);--row-college-pri:#990000;"><td><strong>#60</strong></td><td><strong>Waymond Jordan</strong></td><td><span class="pos-pill pos-RB">RB</span></td><td><span class="college-pill" style="--col-pri:#990000;--col-sec:#FFC72C;--col-fg:#ffffff;">USC</span></td><td><span class="bb-tag">BB #397</span></td></tr>
+                <tr data-pos="RB" data-search="kamari moulton iowa bb #409" data-rank="61" data-name="kamari moulton" data-school="iowa" data-bb="409" style="--row-college-tint:rgba(255,205,0,0.055);--row-college-pri:#FFCD00;"><td><strong>#61</strong></td><td><strong>Kamari Moulton</strong></td><td><span class="pos-pill pos-RB">RB</span></td><td><span class="college-pill" style="--col-pri:#FFCD00;--col-sec:#000000;--col-fg:#111827;">Iowa</span></td><td><span class="bb-tag">BB #409</span></td></tr>
+                <tr data-pos="TE" data-search="willie rodriguez kentucky bb #127" data-rank="62" data-name="willie rodriguez" data-school="kentucky" data-bb="127" style="--row-college-tint:rgba(0,51,160,0.055);--row-college-pri:#0033A0;"><td><strong>#62</strong></td><td><strong>Willie Rodriguez</strong></td><td><span class="pos-pill pos-TE">TE</span></td><td><span class="college-pill" style="--col-pri:#0033A0;--col-sec:#FFFFFF;--col-fg:#ffffff;">Kentucky</span></td><td><span class="bb-tag">BB #127</span></td></tr>
+                <tr data-pos="WR" data-search="cooper barkate miami (fl) bb #148" data-rank="63" data-name="cooper barkate" data-school="miami (fl)" data-bb="148" style="--row-college-tint:rgba(244,115,33,0.055);--row-college-pri:#F47321;"><td><strong>#63</strong></td><td><strong>Cooper Barkate</strong></td><td><span class="pos-pill pos-WR">WR</span></td><td><span class="college-pill" style="--col-pri:#F47321;--col-sec:#005030;--col-fg:#ffffff;">Miami (FL)</span></td><td><span class="bb-tag">BB #148</span></td></tr>
+                <tr data-pos="WR" data-search="tre richardson louisville bb #151" data-rank="64" data-name="tre richardson" data-school="louisville" data-bb="151" style="--row-college-tint:rgba(173,0,0,0.055);--row-college-pri:#AD0000;"><td><strong>#64</strong></td><td><strong>Tre Richardson</strong></td><td><span class="pos-pill pos-WR">WR</span></td><td><span class="college-pill" style="--col-pri:#AD0000;--col-sec:#000000;--col-fg:#ffffff;">Louisville</span></td><td><span class="bb-tag">BB #151</span></td></tr>
+                <tr data-pos="WR" data-search="chris marshall arkansas bb #155" data-rank="65" data-name="chris marshall" data-school="arkansas" data-bb="155" style="--row-college-tint:rgba(157,34,53,0.055);--row-college-pri:#9D2235;"><td><strong>#65</strong></td><td><strong>Chris Marshall</strong></td><td><span class="pos-pill pos-WR">WR</span></td><td><span class="college-pill" style="--col-pri:#9D2235;--col-sec:#FFFFFF;--col-fg:#ffffff;">Arkansas</span></td><td><span class="bb-tag">BB #155</span></td></tr>
+                <tr data-pos="RB" data-search="kedren young notre dame bb #447" data-rank="66" data-name="kedren young" data-school="notre dame" data-bb="447" style="--row-college-tint:rgba(12,35,64,0.055);--row-college-pri:#0C2340;"><td><strong>#66</strong></td><td><strong>Kedren Young</strong></td><td><span class="pos-pill pos-RB">RB</span></td><td><span class="college-pill" style="--col-pri:#0C2340;--col-sec:#C99700;--col-fg:#ffffff;">Notre Dame</span></td><td><span class="bb-tag">BB #447</span></td></tr>
+                <tr data-pos="RB" data-search="jordan marshall michigan bb #449" data-rank="67" data-name="jordan marshall" data-school="michigan" data-bb="449" style="--row-college-tint:rgba(0,39,76,0.055);--row-college-pri:#00274C;"><td><strong>#67</strong></td><td><strong>Jordan Marshall</strong></td><td><span class="pos-pill pos-RB">RB</span></td><td><span class="college-pill" style="--col-pri:#00274C;--col-sec:#FFCB05;--col-fg:#ffffff;">Michigan</span></td><td><span class="bb-tag">BB #449</span></td></tr>
+                <tr data-pos="WR" data-search="carlos hernandez wake forest bb #159" data-rank="68" data-name="carlos hernandez" data-school="wake forest" data-bb="159" style="--row-college-tint:rgba(158,126,56,0.055);--row-college-pri:#9E7E38;"><td><strong>#68</strong></td><td><strong>Carlos Hernandez</strong></td><td><span class="pos-pill pos-WR">WR</span></td><td><span class="college-pill" style="--col-pri:#9E7E38;--col-sec:#000000;--col-fg:#ffffff;">Wake Forest</span></td><td><span class="bb-tag">BB #159</span></td></tr>
+                <tr data-pos="WR" data-search="tj moore clemson bb #160" data-rank="69" data-name="tj moore" data-school="clemson" data-bb="160" style="--row-college-tint:rgba(245,102,0,0.055);--row-college-pri:#F56600;"><td><strong>#69</strong></td><td><strong>TJ Moore</strong></td><td><span class="pos-pill pos-WR">WR</span></td><td><span class="college-pill" style="--col-pri:#F56600;--col-sec:#522D80;--col-fg:#ffffff;">Clemson</span></td><td><span class="bb-tag">BB #160</span></td></tr>
+                <tr data-pos="QB" data-search="jayden maiava usc bb #90" data-rank="70" data-name="jayden maiava" data-school="usc" data-bb="90" style="--row-college-tint:rgba(153,0,0,0.055);--row-college-pri:#990000;"><td><strong>#70</strong></td><td><strong>Jayden Maiava</strong></td><td><span class="pos-pill pos-QB">QB</span></td><td><span class="college-pill" style="--col-pri:#990000;--col-sec:#FFC72C;--col-fg:#ffffff;">USC</span></td><td><span class="bb-tag">BB #90</span></td></tr>
+                <tr data-pos="WR" data-search="nyck harbor south carolina bb #161" data-rank="71" data-name="nyck harbor" data-school="south carolina" data-bb="161" style="--row-college-tint:rgba(115,0,0,0.055);--row-college-pri:#730000;"><td><strong>#71</strong></td><td><strong>Nyck Harbor</strong></td><td><span class="pos-pill pos-WR">WR</span></td><td><span class="college-pill" style="--col-pri:#730000;--col-sec:#000000;--col-fg:#ffffff;">South Carolina</span></td><td><span class="bb-tag">BB #161</span></td></tr>
+                <tr data-pos="WR" data-search="duce robinson florida state bb #163" data-rank="72" data-name="duce robinson" data-school="florida state" data-bb="163" style="--row-college-tint:rgba(120,47,64,0.055);--row-college-pri:#782F40;"><td><strong>#72</strong></td><td><strong>Duce Robinson</strong></td><td><span class="pos-pill pos-WR">WR</span></td><td><span class="college-pill" style="--col-pri:#782F40;--col-sec:#CEB888;--col-fg:#ffffff;">Florida State</span></td><td><span class="bb-tag">BB #163</span></td></tr>
+                <tr data-pos="RB" data-search="jerrick gibson purdue bb #468" data-rank="73" data-name="jerrick gibson" data-school="purdue" data-bb="468" style="--row-college-tint:rgba(206,184,136,0.055);--row-college-pri:#CEB888;"><td><strong>#73</strong></td><td><strong>Jerrick Gibson</strong></td><td><span class="pos-pill pos-RB">RB</span></td><td><span class="college-pill" style="--col-pri:#CEB888;--col-sec:#000000;--col-fg:#111827;">Purdue</span></td><td><span class="bb-tag">BB #468</span></td></tr>
+                <tr data-pos="RB" data-search="caden durham lsu bb #471" data-rank="74" data-name="caden durham" data-school="lsu" data-bb="471" style="--row-college-tint:rgba(70,29,124,0.055);--row-college-pri:#461D7C;"><td><strong>#74</strong></td><td><strong>Caden Durham</strong></td><td><span class="pos-pill pos-RB">RB</span></td><td><span class="college-pill" style="--col-pri:#461D7C;--col-sec:#FDD023;--col-fg:#ffffff;">LSU</span></td><td><span class="bb-tag">BB #471</span></td></tr>
+                <tr data-pos="WR" data-search="devin mccuin ohio state bb #170" data-rank="75" data-name="devin mccuin" data-school="ohio state" data-bb="170" style="--row-college-tint:rgba(187,0,0,0.055);--row-college-pri:#BB0000;"><td><strong>#75</strong></td><td><strong>Devin McCuin</strong></td><td><span class="pos-pill pos-WR">WR</span></td><td><span class="college-pill" style="--col-pri:#BB0000;--col-sec:#666666;--col-fg:#ffffff;">Ohio State</span></td><td><span class="bb-tag">BB #170</span></td></tr>
+                <tr data-pos="WR" data-search="collin dixon illinois bb #174" data-rank="76" data-name="collin dixon" data-school="illinois" data-bb="174" style="--row-college-tint:rgba(232,74,39,0.055);--row-college-pri:#E84A27;"><td><strong>#76</strong></td><td><strong>Collin Dixon</strong></td><td><span class="pos-pill pos-WR">WR</span></td><td><span class="college-pill" style="--col-pri:#E84A27;--col-sec:#13294B;--col-fg:#ffffff;">Illinois</span></td><td><span class="bb-tag">BB #174</span></td></tr>
+                <tr data-pos="RB" data-search="gabriel winowich rhode island bb #499" data-rank="77" data-name="gabriel winowich" data-school="rhode island" data-bb="499" style="--row-college-tint:rgba(0,83,159,0.055);--row-college-pri:#00539F;"><td><strong>#77</strong></td><td><strong>Gabriel Winowich</strong></td><td><span class="pos-pill pos-RB">RB</span></td><td><span class="college-pill" style="--col-pri:#00539F;--col-sec:#68ABE8;--col-fg:#ffffff;">Rhode Island</span></td><td><span class="bb-tag">BB #499</span></td></tr>
+                <tr data-pos="TE" data-search="lawson luckie georgia bb #153" data-rank="78" data-name="lawson luckie" data-school="georgia" data-bb="153" style="--row-college-tint:rgba(186,12,47,0.055);--row-college-pri:#BA0C2F;"><td><strong>#78</strong></td><td><strong>Lawson Luckie</strong></td><td><span class="pos-pill pos-TE">TE</span></td><td><span class="college-pill" style="--col-pri:#BA0C2F;--col-sec:#000000;--col-fg:#ffffff;">Georgia</span></td><td><span class="bb-tag">BB #153</span></td></tr>
+                <tr data-pos="RB" data-search="kd daniels wake forest bb #500" data-rank="79" data-name="kd daniels" data-school="wake forest" data-bb="500" style="--row-college-tint:rgba(158,126,56,0.055);--row-college-pri:#9E7E38;"><td><strong>#79</strong></td><td><strong>KD Daniels</strong></td><td><span class="pos-pill pos-RB">RB</span></td><td><span class="college-pill" style="--col-pri:#9E7E38;--col-sec:#000000;--col-fg:#ffffff;">Wake Forest</span></td><td><span class="bb-tag">BB #500</span></td></tr>
+                <tr data-pos="RB" data-search="corey smith toledo bb #504" data-rank="80" data-name="corey smith" data-school="toledo" data-bb="504" style="--row-college-tint:rgba(21,57,127,0.055);--row-college-pri:#15397F;"><td><strong>#80</strong></td><td><strong>Corey Smith</strong></td><td><span class="pos-pill pos-RB">RB</span></td><td><span class="college-pill" style="--col-pri:#15397F;--col-sec:#FFBE00;--col-fg:#ffffff;">Toledo</span></td><td><span class="bb-tag">BB #504</span></td></tr>
+                <tr data-pos="WR" data-search="eric singleton jr. florida bb #180" data-rank="81" data-name="eric singleton jr." data-school="florida" data-bb="180" style="--row-college-tint:rgba(0,33,165,0.055);--row-college-pri:#0021A5;"><td><strong>#81</strong></td><td><strong>Eric Singleton Jr.</strong></td><td><span class="pos-pill pos-WR">WR</span></td><td><span class="college-pill" style="--col-pri:#0021A5;--col-sec:#FA4616;--col-fg:#ffffff;">Florida</span></td><td><span class="bb-tag">BB #180</span></td></tr>
+                <tr data-pos="QB" data-search="brendan sorsby texas tech bb #92" data-rank="82" data-name="brendan sorsby" data-school="texas tech" data-bb="92" style="--row-college-tint:rgba(204,0,0,0.055);--row-college-pri:#CC0000;"><td><strong>#82</strong></td><td><strong>Brendan Sorsby</strong></td><td><span class="pos-pill pos-QB">QB</span></td><td><span class="college-pill" style="--col-pri:#CC0000;--col-sec:#000000;--col-fg:#ffffff;">Texas Tech</span></td><td><span class="bb-tag">BB #92</span></td></tr>
+                <tr data-pos="RB" data-search="jordan lyle miami (fl) bb #523" data-rank="83" data-name="jordan lyle" data-school="miami (fl)" data-bb="523" style="--row-college-tint:rgba(244,115,33,0.055);--row-college-pri:#F47321;"><td><strong>#83</strong></td><td><strong>Jordan Lyle</strong></td><td><span class="pos-pill pos-RB">RB</span></td><td><span class="college-pill" style="--col-pri:#F47321;--col-sec:#005030;--col-fg:#ffffff;">Miami (FL)</span></td><td><span class="bb-tag">BB #523</span></td></tr>
+                <tr data-pos="WR" data-search="isaiah sategna oklahoma bb #186" data-rank="84" data-name="isaiah sategna" data-school="oklahoma" data-bb="186" style="--row-college-tint:rgba(132,22,23,0.055);--row-college-pri:#841617;"><td><strong>#84</strong></td><td><strong>Isaiah Sategna</strong></td><td><span class="pos-pill pos-WR">WR</span></td><td><span class="college-pill" style="--col-pri:#841617;--col-sec:#FDF9D8;--col-fg:#ffffff;">Oklahoma</span></td><td><span class="bb-tag">BB #186</span></td></tr>
+                <tr data-pos="RB" data-search="aneyas williams notre dame bb #534" data-rank="85" data-name="aneyas williams" data-school="notre dame" data-bb="534" style="--row-college-tint:rgba(12,35,64,0.055);--row-college-pri:#0C2340;"><td><strong>#85</strong></td><td><strong>Aneyas Williams</strong></td><td><span class="pos-pill pos-RB">RB</span></td><td><span class="college-pill" style="--col-pri:#0C2340;--col-sec:#C99700;--col-fg:#ffffff;">Notre Dame</span></td><td><span class="bb-tag">BB #534</span></td></tr>
+                <tr data-pos="RB" data-search="jeremy payne tcu bb #552" data-rank="86" data-name="jeremy payne" data-school="tcu" data-bb="552" style="--row-college-tint:rgba(77,25,121,0.055);--row-college-pri:#4D1979;"><td><strong>#86</strong></td><td><strong>Jeremy Payne</strong></td><td><span class="pos-pill pos-RB">RB</span></td><td><span class="college-pill" style="--col-pri:#4D1979;--col-sec:#A3A9AC;--col-fg:#ffffff;">TCU</span></td><td><span class="bb-tag">BB #552</span></td></tr>
+                <tr data-pos="WR" data-search="anthony evans iii mississippi state bb #203" data-rank="87" data-name="anthony evans iii" data-school="mississippi state" data-bb="203" style="--row-college-tint:rgba(102,0,0,0.055);--row-college-pri:#660000;"><td><strong>#87</strong></td><td><strong>Anthony Evans III</strong></td><td><span class="pos-pill pos-WR">WR</span></td><td><span class="college-pill" style="--col-pri:#660000;--col-sec:#FFFFFF;--col-fg:#ffffff;">Mississippi State</span></td><td><span class="bb-tag">BB #203</span></td></tr>
+                <tr data-pos="WR" data-search="kenny johnson texas tech bb #205" data-rank="88" data-name="kenny johnson" data-school="texas tech" data-bb="205" style="--row-college-tint:rgba(204,0,0,0.055);--row-college-pri:#CC0000;"><td><strong>#88</strong></td><td><strong>Kenny Johnson</strong></td><td><span class="pos-pill pos-WR">WR</span></td><td><span class="college-pill" style="--col-pri:#CC0000;--col-sec:#000000;--col-fg:#ffffff;">Texas Tech</span></td><td><span class="bb-tag">BB #205</span></td></tr>
+                <tr data-pos="RB" data-search="dilin jones lsu bb #583" data-rank="89" data-name="dilin jones" data-school="lsu" data-bb="583" style="--row-college-tint:rgba(70,29,124,0.055);--row-college-pri:#461D7C;"><td><strong>#89</strong></td><td><strong>Dilin Jones</strong></td><td><span class="pos-pill pos-RB">RB</span></td><td><span class="college-pill" style="--col-pri:#461D7C;--col-sec:#FDD023;--col-fg:#ffffff;">LSU</span></td><td><span class="bb-tag">BB #583</span></td></tr>
+                <tr data-pos="QB" data-search="conner weigman houston bb #111" data-rank="90" data-name="conner weigman" data-school="houston" data-bb="111" style="--row-college-tint:rgba(200,16,46,0.055);--row-college-pri:#C8102E;"><td><strong>#90</strong></td><td><strong>Conner Weigman</strong></td><td><span class="pos-pill pos-QB">QB</span></td><td><span class="college-pill" style="--col-pri:#C8102E;--col-sec:#FFFFFF;--col-fg:#ffffff;">Houston</span></td><td><span class="bb-tag">BB #111</span></td></tr>
+                <tr data-pos="RB" data-search="james peoples penn state bb #586" data-rank="91" data-name="james peoples" data-school="penn state" data-bb="586" style="--row-college-tint:rgba(4,30,66,0.055);--row-college-pri:#041E42;"><td><strong>#91</strong></td><td><strong>James Peoples</strong></td><td><span class="pos-pill pos-RB">RB</span></td><td><span class="college-pill" style="--col-pri:#041E42;--col-sec:#FFFFFF;--col-fg:#ffffff;">Penn State</span></td><td><span class="bb-tag">BB #586</span></td></tr>
+                <tr data-pos="RB" data-search="jason brown arizona state bb #596" data-rank="92" data-name="jason brown" data-school="arizona state" data-bb="596" style="--row-college-tint:rgba(140,29,64,0.055);--row-college-pri:#8C1D40;"><td><strong>#92</strong></td><td><strong>Jason Brown</strong></td><td><span class="pos-pill pos-RB">RB</span></td><td><span class="college-pill" style="--col-pri:#8C1D40;--col-sec:#FFC627;--col-fg:#ffffff;">Arizona State</span></td><td><span class="bb-tag">BB #596</span></td></tr>
+                <tr data-pos="RB" data-search="taylor tatum michigan bb #604" data-rank="93" data-name="taylor tatum" data-school="michigan" data-bb="604" style="--row-college-tint:rgba(0,39,76,0.055);--row-college-pri:#00274C;"><td><strong>#93</strong></td><td><strong>Taylor Tatum</strong></td><td><span class="pos-pill pos-RB">RB</span></td><td><span class="college-pill" style="--col-pri:#00274C;--col-sec:#FFCB05;--col-fg:#ffffff;">Michigan</span></td><td><span class="bb-tag">BB #604</span></td></tr>
+                <tr data-pos="WR" data-search="chase sowell penn state bb #214" data-rank="94" data-name="chase sowell" data-school="penn state" data-bb="214" style="--row-college-tint:rgba(4,30,66,0.055);--row-college-pri:#041E42;"><td><strong>#94</strong></td><td><strong>Chase Sowell</strong></td><td><span class="pos-pill pos-WR">WR</span></td><td><span class="college-pill" style="--col-pri:#041E42;--col-sec:#FFFFFF;--col-fg:#ffffff;">Penn State</span></td><td><span class="bb-tag">BB #214</span></td></tr>
+                <tr data-pos="RB" data-search="kevin riley alabama bb #617" data-rank="95" data-name="kevin riley" data-school="alabama" data-bb="617" style="--row-college-tint:rgba(158,27,50,0.055);--row-college-pri:#9E1B32;"><td><strong>#95</strong></td><td><strong>Kevin Riley</strong></td><td><span class="pos-pill pos-RB">RB</span></td><td><span class="college-pill" style="--col-pri:#9E1B32;--col-sec:#FFFFFF;--col-fg:#ffffff;">Alabama</span></td><td><span class="bb-tag">BB #617</span></td></tr>
+                <tr data-pos="RB" data-search="quinton martin penn state bb #621" data-rank="96" data-name="quinton martin" data-school="penn state" data-bb="621" style="--row-college-tint:rgba(4,30,66,0.055);--row-college-pri:#041E42;"><td><strong>#96</strong></td><td><strong>Quinton Martin</strong></td><td><span class="pos-pill pos-RB">RB</span></td><td><span class="college-pill" style="--col-pri:#041E42;--col-sec:#FFFFFF;--col-fg:#ffffff;">Penn State</span></td><td><span class="bb-tag">BB #621</span></td></tr>
+                <tr data-pos="RB" data-search="jordan washington washington bb #623" data-rank="97" data-name="jordan washington" data-school="washington" data-bb="623" style="--row-college-tint:rgba(75,46,131,0.055);--row-college-pri:#4B2E83;"><td><strong>#97</strong></td><td><strong>Jordan Washington</strong></td><td><span class="pos-pill pos-RB">RB</span></td><td><span class="college-pill" style="--col-pri:#4B2E83;--col-sec:#B7A57A;--col-fg:#ffffff;">Washington</span></td><td><span class="bb-tag">BB #623</span></td></tr>
+                <tr data-pos="RB" data-search="christian clark south carolina bb #633" data-rank="98" data-name="christian clark" data-school="south carolina" data-bb="633" style="--row-college-tint:rgba(115,0,0,0.055);--row-college-pri:#730000;"><td><strong>#98</strong></td><td><strong>Christian Clark</strong></td><td><span class="pos-pill pos-RB">RB</span></td><td><span class="college-pill" style="--col-pri:#730000;--col-sec:#000000;--col-fg:#ffffff;">South Carolina</span></td><td><span class="bb-tag">BB #633</span></td></tr>
+                <tr data-pos="RB" data-search="adam mohammed california bb #634" data-rank="99" data-name="adam mohammed" data-school="california" data-bb="634" style="--row-college-tint:rgba(0,50,98,0.055);--row-college-pri:#003262;"><td><strong>#99</strong></td><td><strong>Adam Mohammed</strong></td><td><span class="pos-pill pos-RB">RB</span></td><td><span class="college-pill" style="--col-pri:#003262;--col-sec:#FDB515;--col-fg:#ffffff;">California</span></td><td><span class="bb-tag">BB #634</span></td></tr>
+                <tr data-pos="TE" data-search="peter clarke temple bb #196" data-rank="100" data-name="peter clarke" data-school="temple" data-bb="196" style="--row-college-tint:rgba(157,34,53,0.055);--row-college-pri:#9D2235;"><td><strong>#100</strong></td><td><strong>Peter Clarke</strong></td><td><span class="pos-pill pos-TE">TE</span></td><td><span class="college-pill" style="--col-pri:#9D2235;--col-sec:#FFFFFF;--col-fg:#ffffff;">Temple</span></td><td><span class="bb-tag">BB #196</span></td></tr>
+                <tr data-pos="TE" data-search="elija lofton miami (fl) bb #198" data-rank="101" data-name="elija lofton" data-school="miami (fl)" data-bb="198" style="--row-college-tint:rgba(244,115,33,0.055);--row-college-pri:#F47321;"><td><strong>#101</strong></td><td><strong>Elija Lofton</strong></td><td><span class="pos-pill pos-TE">TE</span></td><td><span class="college-pill" style="--col-pri:#F47321;--col-sec:#005030;--col-fg:#ffffff;">Miami (FL)</span></td><td><span class="bb-tag">BB #198</span></td></tr>
+                <tr data-pos="QB" data-search="gunner stockton georgia bb #152" data-rank="102" data-name="gunner stockton" data-school="georgia" data-bb="152" style="--row-college-tint:rgba(186,12,47,0.055);--row-college-pri:#BA0C2F;"><td><strong>#102</strong></td><td><strong>Gunner Stockton</strong></td><td><span class="pos-pill pos-QB">QB</span></td><td><span class="college-pill" style="--col-pri:#BA0C2F;--col-sec:#000000;--col-fg:#ffffff;">Georgia</span></td><td><span class="bb-tag">BB #152</span></td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+
+
+
+      <div id="draft-subpanel-mocks" class="draft-subpanel">
+        <div class="card" style="border-top:3px solid var(--accent-gold);background:#ffffff;">
+          <span class="section-kicker">2027 Beat Projections</span>
+          <h2>2027 3-Round Mock Drafts (+ Comp)</h2>
+          <div class="byline">Three reporter mock boards across all 37 projected 2027 picks &bull; Switch tabs to compare Kel Piper, Yield Fates, and Jete Spager</div>
+
+          <div class="mock-subtabs" role="tablist" aria-label="Mock draft reporters">
+            <button type="button" class="mock-subbtn active" data-msub="kel" onclick="showMockDraftTab('kel')">Kel Piper</button>
+            <button type="button" class="mock-subbtn" data-msub="yield" onclick="showMockDraftTab('yield')">Yield Fates</button>
+            <button type="button" class="mock-subbtn" data-msub="jete" onclick="showMockDraftTab('jete')">Jete Spager</button>
+          </div>
+
+          <div id="mock-panel-kel" class="mock-subpanel active">
+            <div class="mock-byline-box" style="display:flex;align-items:center;gap:10px;"><span class="report-avatar-fallback" aria-hidden="true">KP</span><strong>Kel Piper</strong><span class="report-handle">@KelPiper_DD</span></div>
+            <div class="table-wrap"><table class="draft-board-table" id="mock-table-kel"><thead><tr><th>Pick</th><th>Owner (Origin)</th><th>Projected Pick</th><th>School</th><th>Big Board</th></tr></thead><tbody>
+                  <tr class="draft-round-row"><td colspan="5">Round 1</td></tr>
+                  <tr style="--row-college-tint:rgba(187,0,0,0.055);--row-college-pri:#BB0000;"><td class="draft-slot">1.01</td><td><strong>Maction Maulers</strong> <span class="draft-muted">(via She Bledsoe I&amp;#x27;m Good)</span></td><td><span class="pos-pill pos-WR">WR</span> <strong>Jeremiah Smith</strong> <span class="draft-muted">(#1)</span></td><td><span class="college-pill" style="--col-pri:#BB0000;--col-sec:#666666;--col-fg:#ffffff;">Ohio State</span></td><td><span class="bb-tag">BB #2</span></td></tr>
+                  <tr style="--row-college-tint:rgba(0,33,165,0.055);--row-college-pri:#0021A5;"><td class="draft-slot">1.02</td><td><strong>Rucka Rampage</strong> <span class="draft-muted">(via Hawkoclock)</span></td><td><span class="pos-pill pos-RB">RB</span> <strong>Jadan Baugh</strong> <span class="draft-muted">(#3)</span></td><td><span class="college-pill" style="--col-pri:#0021A5;--col-sec:#FA4616;--col-fg:#ffffff;">Florida</span></td><td><span class="bb-tag">BB #26</span></td></tr>
+                  <tr style="--row-college-tint:rgba(153,0,0,0.055);--row-college-pri:#990000;"><td class="draft-slot">1.03</td><td><strong>Rucka Rampage</strong> <span class="draft-muted">(via The Riley Plantation)</span></td><td><span class="pos-pill pos-WR">WR</span> <strong>Charlie Becker</strong> <span class="draft-muted">(#2)</span></td><td><span class="college-pill" style="--col-pri:#990000;--col-sec:#EEEDEB;--col-fg:#ffffff;">Indiana</span></td><td><span class="bb-tag">BB #9</span></td></tr>
+                  <tr style="--row-college-tint:rgba(153,0,0,0.055);--row-college-pri:#990000;"><td class="draft-slot">1.04</td><td><strong>Rucka Rampage</strong> <span class="draft-muted">(via Let Them Young Boys Eat)</span></td><td><span class="pos-pill pos-WR">WR</span> <strong>Nick Marsh</strong> <span class="draft-muted">(#4)</span></td><td><span class="college-pill" style="--col-pri:#990000;--col-sec:#EEEDEB;--col-fg:#ffffff;">Indiana</span></td><td><span class="bb-tag">BB #19</span></td></tr>
+                  <tr style="--row-college-tint:rgba(70,29,124,0.055);--row-college-pri:#461D7C;"><td class="draft-slot">1.05</td><td><strong>The Ceej Reich</strong> <span class="draft-muted">(via Maction Maulers)</span></td><td><span class="pos-pill pos-WR">WR</span> <strong>Jackson Harris</strong> <span class="draft-muted">(#5)</span></td><td><span class="college-pill" style="--col-pri:#461D7C;--col-sec:#FDD023;--col-fg:#ffffff;">LSU</span></td><td><span class="bb-tag">BB #23</span></td></tr>
+                  <tr style="--row-college-tint:rgba(140,29,64,0.055);--row-college-pri:#8C1D40;"><td class="draft-slot">1.06</td><td><strong>Pablo Pledgescobar</strong> <span class="draft-muted">(via Deaton Memorial Hospital)</span></td><td><span class="pos-pill pos-WR">WR</span> <strong>Reed Harris</strong> <span class="draft-muted">(#6)</span></td><td><span class="college-pill" style="--col-pri:#8C1D40;--col-sec:#FFC627;--col-fg:#ffffff;">Arizona State</span></td><td><span class="bb-tag">BB #24</span></td></tr>
+                  <tr style="--row-college-tint:rgba(255,115,0,0.055);--row-college-pri:#FF7300;"><td class="draft-slot">1.07</td><td><strong>Maction Maulers</strong> <span class="draft-muted">(via Rucka Rampage)</span></td><td><span class="pos-pill pos-QB">QB</span> <strong>Drew Mestemaker</strong> <span class="draft-muted">(#7)</span></td><td><span class="college-pill" style="--col-pri:#FF7300;--col-sec:#000000;--col-fg:#ffffff;">Oklahoma State</span></td><td><span class="bb-tag">BB #1</span></td></tr>
+                  <tr style="--row-college-tint:rgba(206,17,38,0.055);--row-college-pri:#CE1126;"><td class="draft-slot">1.08</td><td><strong>Let Them Young Boys Eat</strong> <span class="draft-muted">(via Osama Bin Jefferson)</span></td><td><span class="pos-pill pos-RB">RB</span> <strong>Kewan Lacy</strong> <span class="draft-muted">(#9)</span></td><td><span class="college-pill" style="--col-pri:#CE1126;--col-sec:#14213D;--col-fg:#ffffff;">Mississippi</span></td><td><span class="bb-tag">BB #78</span></td></tr>
+                  <tr style="--row-college-tint:rgba(0,51,160,0.055);--row-college-pri:#0033A0;"><td class="draft-slot">1.09</td><td><strong>She Bledsoe I'm Good</strong> <span class="draft-muted">(via UnKirkemsized Penix)</span></td><td><span class="pos-pill pos-RB">RB</span> <strong>Dylan Riley</strong> <span class="draft-muted">(#8)</span></td><td><span class="college-pill" style="--col-pri:#0033A0;--col-sec:#D64309;--col-fg:#ffffff;">Boise State</span></td><td><span class="bb-tag">BB #76</span></td></tr>
+                  <tr style="--row-college-tint:rgba(191,87,0,0.055);--row-college-pri:#BF5700;"><td class="draft-slot">1.10</td><td><strong>Pablo Pledgescobar</strong> <span class="draft-muted">(via The Ceej Reich)</span></td><td><span class="pos-pill pos-WR">WR</span> <strong>Cam Coleman</strong> <span class="draft-muted">(#13)</span></td><td><span class="college-pill" style="--col-pri:#BF5700;--col-sec:#FFFFFF;--col-fg:#ffffff;">Texas</span></td><td><span class="bb-tag">BB #38</span></td></tr>
+                  <tr style="--row-college-tint:rgba(204,0,0,0.055);--row-college-pri:#CC0000;"><td class="draft-slot">1.11</td><td><strong>Deaton Memorial Hospital</strong> <span class="draft-muted">(via Pablo Pledgescobar)</span></td><td><span class="pos-pill pos-RB">RB</span> <strong>Wayshawn Parker</strong> <span class="draft-muted">(#10)</span></td><td><span class="college-pill" style="--col-pri:#CC0000;--col-sec:#FFFFFF;--col-fg:#ffffff;">Utah</span></td><td><span class="bb-tag">BB #81</span></td></tr>
+                  <tr style="--row-college-tint:rgba(0,46,93,0.055);--row-college-pri:#002E5D;"><td class="draft-slot">1.12</td><td><strong>UNCHAMMY</strong></td><td><span class="pos-pill pos-RB">RB</span> <strong>LJ Martin</strong> <span class="draft-muted">(#11)</span></td><td><span class="college-pill" style="--col-pri:#002E5D;--col-sec:#FFFFFF;--col-fg:#ffffff;">BYU</span></td><td><span class="bb-tag">BB #88</span></td></tr>
+                  <tr class="draft-round-row"><td colspan="5">Round 2</td></tr>
+                  <tr style="--row-college-tint:rgba(70,29,124,0.055);--row-college-pri:#461D7C;"><td class="draft-slot">2.01</td><td><strong>The Riley Plantation</strong> <span class="draft-muted">(via She Bledsoe I&amp;#x27;m Good)</span></td><td><span class="pos-pill pos-TE">TE</span> <strong>Trey&#x27;Dez Green</strong> <span class="draft-muted">(#12)</span></td><td><span class="college-pill" style="--col-pri:#461D7C;--col-sec:#FDD023;--col-fg:#ffffff;">LSU</span></td><td><span class="bb-tag">BB #28</span></td></tr>
+                  <tr style="--row-college-tint:rgba(21,71,51,0.055);--row-college-pri:#154733;"><td class="draft-slot">2.02</td><td><strong>Maction Maulers</strong> <span class="draft-muted">(via Hawkoclock)</span></td><td><span class="pos-pill pos-TE">TE</span> <strong>Jamari Johnson</strong> <span class="draft-muted">(#14)</span></td><td><span class="college-pill" style="--col-pri:#154733;--col-sec:#FEE123;--col-fg:#ffffff;">Oregon</span></td><td><span class="bb-tag">BB #34</span></td></tr>
+                  <tr style="--row-college-tint:rgba(158,27,50,0.055);--row-college-pri:#9E1B32;"><td class="draft-slot">2.03</td><td><strong>Let Them Young Boys Eat</strong> <span class="draft-muted">(via The Riley Plantation)</span></td><td><span class="pos-pill pos-WR">WR</span> <strong>Ryan Coleman-Williams</strong> <span class="draft-muted">(#15)</span></td><td><span class="college-pill" style="--col-pri:#9E1B32;--col-sec:#FFFFFF;--col-fg:#ffffff;">Alabama</span></td><td><span class="bb-tag">BB #41</span></td></tr>
+                  <tr style="--row-college-tint:rgba(204,0,51,0.055);--row-college-pri:#CC0033;"><td class="draft-slot">2.04</td><td><strong>The Ceej Reich</strong> <span class="draft-muted">(via Let Them Young Boys Eat)</span></td><td><span class="pos-pill pos-WR">WR</span> <strong>KJ Duff</strong> <span class="draft-muted">(#16)</span></td><td><span class="college-pill" style="--col-pri:#CC0033;--col-sec:#FFFFFF;--col-fg:#ffffff;">Rutgers</span></td><td><span class="bb-tag">BB #42</span></td></tr>
+                  <tr style="--row-college-tint:rgba(186,12,47,0.055);--row-college-pri:#BA0C2F;"><td class="draft-slot">2.05</td><td><strong>The Ceej Reich</strong> <span class="draft-muted">(via Maction Maulers)</span></td><td><span class="pos-pill pos-RB">RB</span> <strong>Nate Frazier</strong> <span class="draft-muted">(#17)</span></td><td><span class="college-pill" style="--col-pri:#BA0C2F;--col-sec:#000000;--col-fg:#ffffff;">Georgia</span></td><td><span class="bb-tag">BB #120</span></td></tr>
+                  <tr style="--row-college-tint:rgba(12,35,64,0.055);--row-college-pri:#0C2340;"><td class="draft-slot">2.06</td><td><strong>Pablo Pledgescobar</strong> <span class="draft-muted">(via Deaton Memorial Hospital)</span></td><td><span class="pos-pill pos-QB">QB</span> <strong>CJ Carr</strong> <span class="draft-muted">(#18)</span></td><td><span class="college-pill" style="--col-pri:#0C2340;--col-sec:#C99700;--col-fg:#ffffff;">Notre Dame</span></td><td><span class="bb-tag">BB #4</span></td></tr>
+                  <tr style="--row-college-tint:rgba(173,0,0,0.055);--row-college-pri:#AD0000;"><td class="draft-slot">2.07</td><td><strong>Hawkoclock</strong> <span class="draft-muted">(via Rucka Rampage)</span></td><td><span class="pos-pill pos-RB">RB</span> <strong>Isaac Brown</strong> <span class="draft-muted">(#19)</span></td><td><span class="college-pill" style="--col-pri:#AD0000;--col-sec:#000000;--col-fg:#ffffff;">Louisville</span></td><td><span class="bb-tag">BB #137</span></td></tr>
+                  <tr style="--row-college-tint:rgba(255,130,0,0.055);--row-college-pri:#FF8200;"><td class="draft-slot">2.08</td><td><strong>Osama Bin Jefferson</strong></td><td><span class="pos-pill pos-RB">RB</span> <strong>DeSean Bishop</strong> <span class="draft-muted">(#20)</span></td><td><span class="college-pill" style="--col-pri:#FF8200;--col-sec:#FFFFFF;--col-fg:#111827;">Tennessee</span></td><td><span class="bb-tag">BB #139</span></td></tr>
+                  <tr style="--row-college-tint:rgba(241,184,45,0.055);--row-college-pri:#F1B82D;"><td class="draft-slot">2.09</td><td><strong>UNCHAMMY</strong> <span class="draft-muted">(via UnKirkemsized Penix)</span></td><td><span class="pos-pill pos-RB">RB</span> <strong>Ahmad Hardy</strong> <span class="draft-muted">(#21)</span></td><td><span class="college-pill" style="--col-pri:#F1B82D;--col-sec:#000000;--col-fg:#111827;">Missouri</span></td><td><span class="bb-tag">BB #140</span></td></tr>
+                  <tr style="--row-college-tint:rgba(191,87,0,0.055);--row-college-pri:#BF5700;"><td class="draft-slot">2.10</td><td><strong>She Bledsoe I'm Good</strong> <span class="draft-muted">(via The Ceej Reich)</span></td><td><span class="pos-pill pos-RB">RB</span> <strong>Hollywood Smothers</strong> <span class="draft-muted">(#22)</span></td><td><span class="college-pill" style="--col-pri:#BF5700;--col-sec:#FFFFFF;--col-fg:#ffffff;">Texas</span></td><td><span class="bb-tag">BB #158</span></td></tr>
+                  <tr style="--row-college-tint:rgba(99,0,49,0.055);--row-college-pri:#630031;"><td class="draft-slot">2.11</td><td><strong>Osama Bin Jefferson</strong> <span class="draft-muted">(via Pablo Pledgescobar)</span></td><td><span class="pos-pill pos-TE">TE</span> <strong>Luke Reynolds</strong> <span class="draft-muted">(#23)</span></td><td><span class="college-pill" style="--col-pri:#630031;--col-sec:#CF4420;--col-fg:#ffffff;">Virginia Tech</span></td><td><span class="bb-tag">BB #50</span></td></tr>
+                  <tr style="--row-college-tint:rgba(244,115,33,0.055);--row-college-pri:#F47321;"><td class="draft-slot">2.12</td><td><strong>UNCHAMMY</strong></td><td><span class="pos-pill pos-RB">RB</span> <strong>Mark Fletcher</strong> <span class="draft-muted">(#24)</span></td><td><span class="college-pill" style="--col-pri:#F47321;--col-sec:#005030;--col-fg:#ffffff;">Miami (FL)</span></td><td><span class="bb-tag">BB #169</span></td></tr>
+                  <tr class="draft-round-row"><td colspan="5">Round 3 (+ Comp Pick)</td></tr>
+                  <tr style="--row-college-tint:rgba(92,10,36,0.055);--row-college-pri:#5C0A24;"><td class="draft-slot">3.01</td><td><strong>Pablo Pledgescobar</strong> <span class="draft-muted">(via She Bledsoe I&amp;#x27;m Good)</span></td><td><span class="pos-pill pos-RB">RB</span> <strong>Eli Gillman</strong> <span class="draft-muted">(#25)</span></td><td><span class="college-pill" style="--col-pri:#5C0A24;--col-sec:#8A8D8F;--col-fg:#ffffff;">Montana</span></td><td><span class="bb-tag">BB #171</span></td></tr>
+                  <tr style="--row-college-tint:rgba(191,87,0,0.055);--row-college-pri:#BF5700;"><td class="draft-slot">3.02</td><td><strong>Hawkoclock</strong></td><td><span class="pos-pill pos-RB">RB</span> <strong>Raleek Brown</strong> <span class="draft-muted">(#26)</span></td><td><span class="college-pill" style="--col-pri:#BF5700;--col-sec:#FFFFFF;--col-fg:#ffffff;">Texas</span></td><td><span class="bb-tag">BB #172</span></td></tr>
+                  <tr style="--row-college-tint:rgba(173,0,0,0.055);--row-college-pri:#AD0000;"><td class="draft-slot">3.03</td><td><strong>Hawkoclock</strong> <span class="draft-muted">(via The Riley Plantation)</span></td><td><span class="pos-pill pos-RB">RB</span> <strong>Keyjuan Brown</strong> <span class="draft-muted">(#27)</span></td><td><span class="college-pill" style="--col-pri:#AD0000;--col-sec:#000000;--col-fg:#ffffff;">Louisville</span></td><td><span class="bb-tag">BB #177</span></td></tr>
+                  <tr style="--row-college-tint:rgba(206,17,38,0.055);--row-college-pri:#CE1126;"><td class="draft-slot">3.04</td><td><strong>The Riley Plantation</strong> <span class="draft-muted">(via Let Them Young Boys Eat)</span></td><td><span class="pos-pill pos-WR">WR</span> <strong>Deuce Alexander</strong> <span class="draft-muted">(#28)</span></td><td><span class="college-pill" style="--col-pri:#CE1126;--col-sec:#14213D;--col-fg:#ffffff;">Mississippi</span></td><td><span class="bb-tag">BB #64</span></td></tr>
+                  <tr style="--row-college-tint:rgba(191,87,0,0.055);--row-college-pri:#BF5700;"><td class="draft-slot">3.05</td><td><strong>Osama Bin Jefferson</strong> <span class="draft-muted">(via Maction Maulers)</span></td><td><span class="pos-pill pos-WR">WR</span> <strong>Ryan Wingo</strong> <span class="draft-muted">(#29)</span></td><td><span class="college-pill" style="--col-pri:#BF5700;--col-sec:#FFFFFF;--col-fg:#ffffff;">Texas</span></td><td><span class="bb-tag">BB #65</span></td></tr>
+                  <tr style="--row-college-tint:rgba(153,0,0,0.055);--row-college-pri:#990000;"><td class="draft-slot">3.06</td><td><strong>Osama Bin Jefferson</strong> <span class="draft-muted">(via Deaton Memorial Hospital)</span></td><td><span class="pos-pill pos-RB">RB</span> <strong>Turbo Richard</strong> <span class="draft-muted">(#30)</span></td><td><span class="college-pill" style="--col-pri:#990000;--col-sec:#EEEDEB;--col-fg:#ffffff;">Indiana</span></td><td><span class="bb-tag">BB #191</span></td></tr>
+                  <tr style="--row-college-tint:rgba(241,184,45,0.055);--row-college-pri:#F1B82D;"><td class="draft-slot">3.07</td><td><strong>She Bledsoe I'm Good</strong> <span class="draft-muted">(via Rucka Rampage)</span></td><td><span class="pos-pill pos-QB">QB</span> <strong>Austin Simmons</strong> <span class="draft-muted">(#31)</span></td><td><span class="college-pill" style="--col-pri:#F1B82D;--col-sec:#000000;--col-fg:#111827;">Missouri</span></td><td><span class="bb-tag">BB #5</span></td></tr>
+                  <tr style="--row-college-tint:rgba(255,115,0,0.055);--row-college-pri:#FF7300;"><td class="draft-slot">3.08</td><td><strong>UNCHAMMY</strong> <span class="draft-muted">(via Osama Bin Jefferson)</span></td><td><span class="pos-pill pos-WR">WR</span> <strong>Wyatt Young</strong> <span class="draft-muted">(#32)</span></td><td><span class="college-pill" style="--col-pri:#FF7300;--col-sec:#000000;--col-fg:#ffffff;">Oklahoma State</span></td><td><span class="bb-tag">BB #70</span></td></tr>
+                  <tr style="--row-college-tint:rgba(200,16,46,0.055);--row-college-pri:#C8102E;"><td class="draft-slot">3.09</td><td><strong>She Bledsoe I'm Good</strong> <span class="draft-muted">(via UnKirkemsized Penix)</span></td><td><span class="pos-pill pos-WR">WR</span> <strong>Amare Thomas</strong> <span class="draft-muted">(#33)</span></td><td><span class="college-pill" style="--col-pri:#C8102E;--col-sec:#FFFFFF;--col-fg:#ffffff;">Houston</span></td><td><span class="bb-tag">BB #71</span></td></tr>
+                  <tr style="--row-college-tint:rgba(241,184,45,0.055);--row-college-pri:#F1B82D;"><td class="draft-slot">3.10</td><td><strong>The Riley Plantation</strong> <span class="draft-muted">(via The Ceej Reich)</span></td><td><span class="pos-pill pos-RB">RB</span> <strong>Jamal Roberts</strong> <span class="draft-muted">(#34)</span></td><td><span class="college-pill" style="--col-pri:#F1B82D;--col-sec:#000000;--col-fg:#111827;">Missouri</span></td><td><span class="bb-tag">BB #206</span></td></tr>
+                  <tr style="--row-college-tint:rgba(45,104,196,0.055);--row-college-pri:#2D68C4;"><td class="draft-slot">3.11</td><td><strong>Hawkoclock</strong> <span class="draft-muted">(via Pablo Pledgescobar)</span></td><td><span class="pos-pill pos-RB">RB</span> <strong>Wayne Knight</strong> <span class="draft-muted">(#35)</span></td><td><span class="college-pill" style="--col-pri:#2D68C4;--col-sec:#F2A900;--col-fg:#ffffff;">UCLA</span></td><td><span class="bb-tag">BB #221</span></td></tr>
+                  <tr style="--row-college-tint:rgba(186,12,47,0.055);--row-college-pri:#BA0C2F;"><td class="draft-slot">3.12</td><td><strong>UNCHAMMY</strong></td><td><span class="pos-pill pos-RB">RB</span> <strong>Dwight Phillips Jr.</strong> <span class="draft-muted">(#36)</span></td><td><span class="college-pill" style="--col-pri:#BA0C2F;--col-sec:#000000;--col-fg:#ffffff;">Georgia</span></td><td><span class="bb-tag">BB #224</span></td></tr>
+                  <tr style="--row-college-tint:rgba(244,115,33,0.055);--row-college-pri:#F47321;"><td class="draft-slot">3.13</td><td><strong>The Ceej Reich</strong></td><td><span class="pos-pill pos-QB">QB</span> <strong>Darian Mensah</strong> <span class="draft-muted">(#42)</span></td><td><span class="college-pill" style="--col-pri:#F47321;--col-sec:#005030;--col-fg:#ffffff;">Miami (FL)</span></td><td><span class="bb-tag">BB #11</span></td></tr>
+                </tbody></table></div>
+          </div>
+
+          <div id="mock-panel-yield" class="mock-subpanel">
+            <div class="mock-byline-box" style="display:flex;align-items:center;gap:10px;"><span class="report-avatar-fallback" aria-hidden="true">YF</span><strong>Yield Fates</strong><span class="report-handle">@YieldFates_DD</span></div>
+            <div class="table-wrap"><table class="draft-board-table" id="mock-table-yield"><thead><tr><th>Pick</th><th>Owner (Origin)</th><th>Projected Pick</th><th>School</th><th>Big Board</th></tr></thead><tbody>
+                  <tr class="draft-round-row"><td colspan="5">Round 1</td></tr>
+                  <tr style="--row-college-tint:rgba(0,33,165,0.055);--row-college-pri:#0021A5;"><td class="draft-slot">1.01</td><td><strong>Maction Maulers</strong> <span class="draft-muted">(via She Bledsoe I&amp;#x27;m Good)</span></td><td><span class="pos-pill pos-RB">RB</span> <strong>Jadan Baugh</strong> <span class="draft-muted">(#3)</span></td><td><span class="college-pill" style="--col-pri:#0021A5;--col-sec:#FA4616;--col-fg:#ffffff;">Florida</span></td><td><span class="bb-tag">BB #26</span></td></tr>
+                  <tr style="--row-college-tint:rgba(187,0,0,0.055);--row-college-pri:#BB0000;"><td class="draft-slot">1.02</td><td><strong>Rucka Rampage</strong> <span class="draft-muted">(via Hawkoclock)</span></td><td><span class="pos-pill pos-WR">WR</span> <strong>Jeremiah Smith</strong> <span class="draft-muted">(#1)</span></td><td><span class="college-pill" style="--col-pri:#BB0000;--col-sec:#666666;--col-fg:#ffffff;">Ohio State</span></td><td><span class="bb-tag">BB #2</span></td></tr>
+                  <tr style="--row-college-tint:rgba(206,17,38,0.055);--row-college-pri:#CE1126;"><td class="draft-slot">1.03</td><td><strong>Rucka Rampage</strong> <span class="draft-muted">(via The Riley Plantation)</span></td><td><span class="pos-pill pos-RB">RB</span> <strong>Kewan Lacy</strong> <span class="draft-muted">(#9)</span></td><td><span class="college-pill" style="--col-pri:#CE1126;--col-sec:#14213D;--col-fg:#ffffff;">Mississippi</span></td><td><span class="bb-tag">BB #78</span></td></tr>
+                  <tr style="--row-college-tint:rgba(0,51,160,0.055);--row-college-pri:#0033A0;"><td class="draft-slot">1.04</td><td><strong>Rucka Rampage</strong> <span class="draft-muted">(via Let Them Young Boys Eat)</span></td><td><span class="pos-pill pos-RB">RB</span> <strong>Dylan Riley</strong> <span class="draft-muted">(#8)</span></td><td><span class="college-pill" style="--col-pri:#0033A0;--col-sec:#D64309;--col-fg:#ffffff;">Boise State</span></td><td><span class="bb-tag">BB #76</span></td></tr>
+                  <tr style="--row-college-tint:rgba(204,0,0,0.055);--row-college-pri:#CC0000;"><td class="draft-slot">1.05</td><td><strong>The Ceej Reich</strong> <span class="draft-muted">(via Maction Maulers)</span></td><td><span class="pos-pill pos-RB">RB</span> <strong>Wayshawn Parker</strong> <span class="draft-muted">(#10)</span></td><td><span class="college-pill" style="--col-pri:#CC0000;--col-sec:#FFFFFF;--col-fg:#ffffff;">Utah</span></td><td><span class="bb-tag">BB #81</span></td></tr>
+                  <tr style="--row-college-tint:rgba(153,0,0,0.055);--row-college-pri:#990000;"><td class="draft-slot">1.06</td><td><strong>Pablo Pledgescobar</strong> <span class="draft-muted">(via Deaton Memorial Hospital)</span></td><td><span class="pos-pill pos-WR">WR</span> <strong>Charlie Becker</strong> <span class="draft-muted">(#2)</span></td><td><span class="college-pill" style="--col-pri:#990000;--col-sec:#EEEDEB;--col-fg:#ffffff;">Indiana</span></td><td><span class="bb-tag">BB #9</span></td></tr>
+                  <tr style="--row-college-tint:rgba(186,12,47,0.055);--row-college-pri:#BA0C2F;"><td class="draft-slot">1.07</td><td><strong>Maction Maulers</strong> <span class="draft-muted">(via Rucka Rampage)</span></td><td><span class="pos-pill pos-RB">RB</span> <strong>Nate Frazier</strong> <span class="draft-muted">(#17)</span></td><td><span class="college-pill" style="--col-pri:#BA0C2F;--col-sec:#000000;--col-fg:#ffffff;">Georgia</span></td><td><span class="bb-tag">BB #120</span></td></tr>
+                  <tr style="--row-college-tint:rgba(0,46,93,0.055);--row-college-pri:#002E5D;"><td class="draft-slot">1.08</td><td><strong>Let Them Young Boys Eat</strong> <span class="draft-muted">(via Osama Bin Jefferson)</span></td><td><span class="pos-pill pos-RB">RB</span> <strong>LJ Martin</strong> <span class="draft-muted">(#11)</span></td><td><span class="college-pill" style="--col-pri:#002E5D;--col-sec:#FFFFFF;--col-fg:#ffffff;">BYU</span></td><td><span class="bb-tag">BB #88</span></td></tr>
+                  <tr style="--row-college-tint:rgba(173,0,0,0.055);--row-college-pri:#AD0000;"><td class="draft-slot">1.09</td><td><strong>She Bledsoe I'm Good</strong> <span class="draft-muted">(via UnKirkemsized Penix)</span></td><td><span class="pos-pill pos-RB">RB</span> <strong>Isaac Brown</strong> <span class="draft-muted">(#19)</span></td><td><span class="college-pill" style="--col-pri:#AD0000;--col-sec:#000000;--col-fg:#ffffff;">Louisville</span></td><td><span class="bb-tag">BB #137</span></td></tr>
+                  <tr style="--row-college-tint:rgba(153,0,0,0.055);--row-college-pri:#990000;"><td class="draft-slot">1.10</td><td><strong>Pablo Pledgescobar</strong> <span class="draft-muted">(via The Ceej Reich)</span></td><td><span class="pos-pill pos-WR">WR</span> <strong>Nick Marsh</strong> <span class="draft-muted">(#4)</span></td><td><span class="college-pill" style="--col-pri:#990000;--col-sec:#EEEDEB;--col-fg:#ffffff;">Indiana</span></td><td><span class="bb-tag">BB #19</span></td></tr>
+                  <tr style="--row-college-tint:rgba(255,130,0,0.055);--row-college-pri:#FF8200;"><td class="draft-slot">1.11</td><td><strong>Deaton Memorial Hospital</strong> <span class="draft-muted">(via Pablo Pledgescobar)</span></td><td><span class="pos-pill pos-RB">RB</span> <strong>DeSean Bishop</strong> <span class="draft-muted">(#20)</span></td><td><span class="college-pill" style="--col-pri:#FF8200;--col-sec:#FFFFFF;--col-fg:#111827;">Tennessee</span></td><td><span class="bb-tag">BB #139</span></td></tr>
+                  <tr style="--row-college-tint:rgba(70,29,124,0.055);--row-college-pri:#461D7C;"><td class="draft-slot">1.12</td><td><strong>UNCHAMMY</strong></td><td><span class="pos-pill pos-WR">WR</span> <strong>Jackson Harris</strong> <span class="draft-muted">(#5)</span></td><td><span class="college-pill" style="--col-pri:#461D7C;--col-sec:#FDD023;--col-fg:#ffffff;">LSU</span></td><td><span class="bb-tag">BB #23</span></td></tr>
+                  <tr class="draft-round-row"><td colspan="5">Round 2</td></tr>
+                  <tr style="--row-college-tint:rgba(241,184,45,0.055);--row-college-pri:#F1B82D;"><td class="draft-slot">2.01</td><td><strong>The Riley Plantation</strong> <span class="draft-muted">(via She Bledsoe I&amp;#x27;m Good)</span></td><td><span class="pos-pill pos-RB">RB</span> <strong>Ahmad Hardy</strong> <span class="draft-muted">(#21)</span></td><td><span class="college-pill" style="--col-pri:#F1B82D;--col-sec:#000000;--col-fg:#111827;">Missouri</span></td><td><span class="bb-tag">BB #140</span></td></tr>
+                  <tr style="--row-college-tint:rgba(191,87,0,0.055);--row-college-pri:#BF5700;"><td class="draft-slot">2.02</td><td><strong>Maction Maulers</strong> <span class="draft-muted">(via Hawkoclock)</span></td><td><span class="pos-pill pos-RB">RB</span> <strong>Hollywood Smothers</strong> <span class="draft-muted">(#22)</span></td><td><span class="college-pill" style="--col-pri:#BF5700;--col-sec:#FFFFFF;--col-fg:#ffffff;">Texas</span></td><td><span class="bb-tag">BB #158</span></td></tr>
+                  <tr style="--row-college-tint:rgba(244,115,33,0.055);--row-college-pri:#F47321;"><td class="draft-slot">2.03</td><td><strong>Let Them Young Boys Eat</strong> <span class="draft-muted">(via The Riley Plantation)</span></td><td><span class="pos-pill pos-RB">RB</span> <strong>Mark Fletcher</strong> <span class="draft-muted">(#24)</span></td><td><span class="college-pill" style="--col-pri:#F47321;--col-sec:#005030;--col-fg:#ffffff;">Miami (FL)</span></td><td><span class="bb-tag">BB #169</span></td></tr>
+                  <tr style="--row-college-tint:rgba(140,29,64,0.055);--row-college-pri:#8C1D40;"><td class="draft-slot">2.04</td><td><strong>The Ceej Reich</strong> <span class="draft-muted">(via Let Them Young Boys Eat)</span></td><td><span class="pos-pill pos-WR">WR</span> <strong>Reed Harris</strong> <span class="draft-muted">(#6)</span></td><td><span class="college-pill" style="--col-pri:#8C1D40;--col-sec:#FFC627;--col-fg:#ffffff;">Arizona State</span></td><td><span class="bb-tag">BB #24</span></td></tr>
+                  <tr style="--row-college-tint:rgba(70,29,124,0.055);--row-college-pri:#461D7C;"><td class="draft-slot">2.05</td><td><strong>The Ceej Reich</strong> <span class="draft-muted">(via Maction Maulers)</span></td><td><span class="pos-pill pos-TE">TE</span> <strong>Trey&#x27;Dez Green</strong> <span class="draft-muted">(#12)</span></td><td><span class="college-pill" style="--col-pri:#461D7C;--col-sec:#FDD023;--col-fg:#ffffff;">LSU</span></td><td><span class="bb-tag">BB #28</span></td></tr>
+                  <tr style="--row-college-tint:rgba(191,87,0,0.055);--row-college-pri:#BF5700;"><td class="draft-slot">2.06</td><td><strong>Pablo Pledgescobar</strong> <span class="draft-muted">(via Deaton Memorial Hospital)</span></td><td><span class="pos-pill pos-WR">WR</span> <strong>Cam Coleman</strong> <span class="draft-muted">(#13)</span></td><td><span class="college-pill" style="--col-pri:#BF5700;--col-sec:#FFFFFF;--col-fg:#ffffff;">Texas</span></td><td><span class="bb-tag">BB #38</span></td></tr>
+                  <tr style="--row-college-tint:rgba(191,87,0,0.055);--row-college-pri:#BF5700;"><td class="draft-slot">2.07</td><td><strong>Hawkoclock</strong> <span class="draft-muted">(via Rucka Rampage)</span></td><td><span class="pos-pill pos-RB">RB</span> <strong>Raleek Brown</strong> <span class="draft-muted">(#26)</span></td><td><span class="college-pill" style="--col-pri:#BF5700;--col-sec:#FFFFFF;--col-fg:#ffffff;">Texas</span></td><td><span class="bb-tag">BB #172</span></td></tr>
+                  <tr style="--row-college-tint:rgba(92,10,36,0.055);--row-college-pri:#5C0A24;"><td class="draft-slot">2.08</td><td><strong>Osama Bin Jefferson</strong></td><td><span class="pos-pill pos-RB">RB</span> <strong>Eli Gillman</strong> <span class="draft-muted">(#25)</span></td><td><span class="college-pill" style="--col-pri:#5C0A24;--col-sec:#8A8D8F;--col-fg:#ffffff;">Montana</span></td><td><span class="bb-tag">BB #171</span></td></tr>
+                  <tr style="--row-college-tint:rgba(21,71,51,0.055);--row-college-pri:#154733;"><td class="draft-slot">2.09</td><td><strong>UNCHAMMY</strong> <span class="draft-muted">(via UnKirkemsized Penix)</span></td><td><span class="pos-pill pos-TE">TE</span> <strong>Jamari Johnson</strong> <span class="draft-muted">(#14)</span></td><td><span class="college-pill" style="--col-pri:#154733;--col-sec:#FEE123;--col-fg:#ffffff;">Oregon</span></td><td><span class="bb-tag">BB #34</span></td></tr>
+                  <tr style="--row-college-tint:rgba(158,27,50,0.055);--row-college-pri:#9E1B32;"><td class="draft-slot">2.10</td><td><strong>She Bledsoe I'm Good</strong> <span class="draft-muted">(via The Ceej Reich)</span></td><td><span class="pos-pill pos-WR">WR</span> <strong>Ryan Coleman-Williams</strong> <span class="draft-muted">(#15)</span></td><td><span class="college-pill" style="--col-pri:#9E1B32;--col-sec:#FFFFFF;--col-fg:#ffffff;">Alabama</span></td><td><span class="bb-tag">BB #41</span></td></tr>
+                  <tr style="--row-college-tint:rgba(173,0,0,0.055);--row-college-pri:#AD0000;"><td class="draft-slot">2.11</td><td><strong>Osama Bin Jefferson</strong> <span class="draft-muted">(via Pablo Pledgescobar)</span></td><td><span class="pos-pill pos-RB">RB</span> <strong>Keyjuan Brown</strong> <span class="draft-muted">(#27)</span></td><td><span class="college-pill" style="--col-pri:#AD0000;--col-sec:#000000;--col-fg:#ffffff;">Louisville</span></td><td><span class="bb-tag">BB #177</span></td></tr>
+                  <tr style="--row-college-tint:rgba(204,0,51,0.055);--row-college-pri:#CC0033;"><td class="draft-slot">2.12</td><td><strong>UNCHAMMY</strong></td><td><span class="pos-pill pos-WR">WR</span> <strong>KJ Duff</strong> <span class="draft-muted">(#16)</span></td><td><span class="college-pill" style="--col-pri:#CC0033;--col-sec:#FFFFFF;--col-fg:#ffffff;">Rutgers</span></td><td><span class="bb-tag">BB #42</span></td></tr>
+                  <tr class="draft-round-row"><td colspan="5">Round 3 (+ Comp Pick)</td></tr>
+                  <tr style="--row-college-tint:rgba(255,115,0,0.055);--row-college-pri:#FF7300;"><td class="draft-slot">3.01</td><td><strong>Pablo Pledgescobar</strong> <span class="draft-muted">(via She Bledsoe I&amp;#x27;m Good)</span></td><td><span class="pos-pill pos-QB">QB</span> <strong>Drew Mestemaker</strong> <span class="draft-muted">(#7)</span></td><td><span class="college-pill" style="--col-pri:#FF7300;--col-sec:#000000;--col-fg:#ffffff;">Oklahoma State</span></td><td><span class="bb-tag">BB #1</span></td></tr>
+                  <tr style="--row-college-tint:rgba(153,0,0,0.055);--row-college-pri:#990000;"><td class="draft-slot">3.02</td><td><strong>Hawkoclock</strong></td><td><span class="pos-pill pos-RB">RB</span> <strong>Turbo Richard</strong> <span class="draft-muted">(#30)</span></td><td><span class="college-pill" style="--col-pri:#990000;--col-sec:#EEEDEB;--col-fg:#ffffff;">Indiana</span></td><td><span class="bb-tag">BB #191</span></td></tr>
+                  <tr style="--row-college-tint:rgba(241,184,45,0.055);--row-college-pri:#F1B82D;"><td class="draft-slot">3.03</td><td><strong>Hawkoclock</strong> <span class="draft-muted">(via The Riley Plantation)</span></td><td><span class="pos-pill pos-RB">RB</span> <strong>Jamal Roberts</strong> <span class="draft-muted">(#34)</span></td><td><span class="college-pill" style="--col-pri:#F1B82D;--col-sec:#000000;--col-fg:#111827;">Missouri</span></td><td><span class="bb-tag">BB #206</span></td></tr>
+                  <tr style="--row-college-tint:rgba(45,104,196,0.055);--row-college-pri:#2D68C4;"><td class="draft-slot">3.04</td><td><strong>The Riley Plantation</strong> <span class="draft-muted">(via Let Them Young Boys Eat)</span></td><td><span class="pos-pill pos-RB">RB</span> <strong>Wayne Knight</strong> <span class="draft-muted">(#35)</span></td><td><span class="college-pill" style="--col-pri:#2D68C4;--col-sec:#F2A900;--col-fg:#ffffff;">UCLA</span></td><td><span class="bb-tag">BB #221</span></td></tr>
+                  <tr style="--row-college-tint:rgba(12,35,64,0.055);--row-college-pri:#0C2340;"><td class="draft-slot">3.05</td><td><strong>Osama Bin Jefferson</strong> <span class="draft-muted">(via Maction Maulers)</span></td><td><span class="pos-pill pos-QB">QB</span> <strong>CJ Carr</strong> <span class="draft-muted">(#18)</span></td><td><span class="college-pill" style="--col-pri:#0C2340;--col-sec:#C99700;--col-fg:#ffffff;">Notre Dame</span></td><td><span class="bb-tag">BB #4</span></td></tr>
+                  <tr style="--row-college-tint:rgba(186,12,47,0.055);--row-college-pri:#BA0C2F;"><td class="draft-slot">3.06</td><td><strong>Osama Bin Jefferson</strong> <span class="draft-muted">(via Deaton Memorial Hospital)</span></td><td><span class="pos-pill pos-RB">RB</span> <strong>Dwight Phillips Jr.</strong> <span class="draft-muted">(#36)</span></td><td><span class="college-pill" style="--col-pri:#BA0C2F;--col-sec:#000000;--col-fg:#ffffff;">Georgia</span></td><td><span class="bb-tag">BB #224</span></td></tr>
+                  <tr style="--row-college-tint:rgba(99,0,49,0.055);--row-college-pri:#630031;"><td class="draft-slot">3.07</td><td><strong>She Bledsoe I'm Good</strong> <span class="draft-muted">(via Rucka Rampage)</span></td><td><span class="pos-pill pos-TE">TE</span> <strong>Luke Reynolds</strong> <span class="draft-muted">(#23)</span></td><td><span class="college-pill" style="--col-pri:#630031;--col-sec:#CF4420;--col-fg:#ffffff;">Virginia Tech</span></td><td><span class="bb-tag">BB #50</span></td></tr>
+                  <tr style="--row-college-tint:rgba(0,40,85,0.055);--row-college-pri:#002855;"><td class="draft-slot">3.08</td><td><strong>UNCHAMMY</strong> <span class="draft-muted">(via Osama Bin Jefferson)</span></td><td><span class="pos-pill pos-RB">RB</span> <strong>Cam Cook</strong> <span class="draft-muted">(#37)</span></td><td><span class="college-pill" style="--col-pri:#002855;--col-sec:#EAAA00;--col-fg:#ffffff;">West Virginia</span></td><td><span class="bb-tag">BB #226</span></td></tr>
+                  <tr style="--row-college-tint:rgba(206,17,38,0.055);--row-college-pri:#CE1126;"><td class="draft-slot">3.09</td><td><strong>She Bledsoe I'm Good</strong> <span class="draft-muted">(via UnKirkemsized Penix)</span></td><td><span class="pos-pill pos-WR">WR</span> <strong>Deuce Alexander</strong> <span class="draft-muted">(#28)</span></td><td><span class="college-pill" style="--col-pri:#CE1126;--col-sec:#14213D;--col-fg:#ffffff;">Mississippi</span></td><td><span class="bb-tag">BB #64</span></td></tr>
+                  <tr style="--row-college-tint:rgba(191,87,0,0.055);--row-college-pri:#BF5700;"><td class="draft-slot">3.10</td><td><strong>The Riley Plantation</strong> <span class="draft-muted">(via The Ceej Reich)</span></td><td><span class="pos-pill pos-WR">WR</span> <strong>Ryan Wingo</strong> <span class="draft-muted">(#29)</span></td><td><span class="college-pill" style="--col-pri:#BF5700;--col-sec:#FFFFFF;--col-fg:#ffffff;">Texas</span></td><td><span class="bb-tag">BB #65</span></td></tr>
+                  <tr style="--row-college-tint:rgba(179,163,105,0.055);--row-college-pri:#B3A369;"><td class="draft-slot">3.11</td><td><strong>Hawkoclock</strong> <span class="draft-muted">(via Pablo Pledgescobar)</span></td><td><span class="pos-pill pos-RB">RB</span> <strong>Justice Haynes</strong> <span class="draft-muted">(#39)</span></td><td><span class="college-pill" style="--col-pri:#B3A369;--col-sec:#003057;--col-fg:#111827;">Georgia Tech</span></td><td><span class="bb-tag">BB #243</span></td></tr>
+                  <tr style="--row-college-tint:rgba(255,115,0,0.055);--row-college-pri:#FF7300;"><td class="draft-slot">3.12</td><td><strong>UNCHAMMY</strong></td><td><span class="pos-pill pos-WR">WR</span> <strong>Wyatt Young</strong> <span class="draft-muted">(#32)</span></td><td><span class="college-pill" style="--col-pri:#FF7300;--col-sec:#000000;--col-fg:#ffffff;">Oklahoma State</span></td><td><span class="bb-tag">BB #70</span></td></tr>
+                  <tr style="--row-college-tint:rgba(173,0,0,0.055);--row-college-pri:#AD0000;"><td class="draft-slot">3.13</td><td><strong>The Ceej Reich</strong></td><td><span class="pos-pill pos-RB">RB</span> <strong>Charles Pierre Jr.</strong> <span class="draft-muted">(#40)</span></td><td><span class="college-pill" style="--col-pri:#AD0000;--col-sec:#FFFFFF;--col-fg:#ffffff;">South Dakota</span></td><td><span class="bb-tag">BB #247</span></td></tr>
+                </tbody></table></div>
+          </div>
+
+          <div id="mock-panel-jete" class="mock-subpanel">
+            <div class="mock-byline-box" style="display:flex;align-items:center;gap:10px;"><span class="report-avatar-fallback" aria-hidden="true">JS</span><strong>Jete Spager</strong><span class="report-handle">@JeteSpager_DD</span></div>
+            <div class="table-wrap"><table class="draft-board-table" id="mock-table-jete"><thead><tr><th>Pick</th><th>Owner (Origin)</th><th>Projected Pick</th><th>School</th><th>Big Board</th></tr></thead><tbody>
+                  <tr class="draft-round-row"><td colspan="5">Round 1</td></tr>
+                  <tr style="--row-college-tint:rgba(187,0,0,0.055);--row-college-pri:#BB0000;"><td class="draft-slot">1.01</td><td><strong>Maction Maulers</strong> <span class="draft-muted">(via She Bledsoe I&amp;#x27;m Good)</span></td><td><span class="pos-pill pos-WR">WR</span> <strong>Jeremiah Smith</strong> <span class="draft-muted">(#1)</span></td><td><span class="college-pill" style="--col-pri:#BB0000;--col-sec:#666666;--col-fg:#ffffff;">Ohio State</span></td><td><span class="bb-tag">BB #2</span></td></tr>
+                  <tr style="--row-college-tint:rgba(255,115,0,0.055);--row-college-pri:#FF7300;"><td class="draft-slot">1.02</td><td><strong>Rucka Rampage</strong> <span class="draft-muted">(via Hawkoclock)</span></td><td><span class="pos-pill pos-QB">QB</span> <strong>Drew Mestemaker</strong> <span class="draft-muted">(#7)</span></td><td><span class="college-pill" style="--col-pri:#FF7300;--col-sec:#000000;--col-fg:#ffffff;">Oklahoma State</span></td><td><span class="bb-tag">BB #1</span></td></tr>
+                  <tr style="--row-college-tint:rgba(70,29,124,0.055);--row-college-pri:#461D7C;"><td class="draft-slot">1.03</td><td><strong>Rucka Rampage</strong> <span class="draft-muted">(via The Riley Plantation)</span></td><td><span class="pos-pill pos-TE">TE</span> <strong>Trey&#x27;Dez Green</strong> <span class="draft-muted">(#12)</span></td><td><span class="college-pill" style="--col-pri:#461D7C;--col-sec:#FDD023;--col-fg:#ffffff;">LSU</span></td><td><span class="bb-tag">BB #28</span></td></tr>
+                  <tr style="--row-college-tint:rgba(0,33,165,0.055);--row-college-pri:#0021A5;"><td class="draft-slot">1.04</td><td><strong>Rucka Rampage</strong> <span class="draft-muted">(via Let Them Young Boys Eat)</span></td><td><span class="pos-pill pos-RB">RB</span> <strong>Jadan Baugh</strong> <span class="draft-muted">(#3)</span></td><td><span class="college-pill" style="--col-pri:#0021A5;--col-sec:#FA4616;--col-fg:#ffffff;">Florida</span></td><td><span class="bb-tag">BB #26</span></td></tr>
+                  <tr style="--row-college-tint:rgba(12,35,64,0.055);--row-college-pri:#0C2340;"><td class="draft-slot">1.05</td><td><strong>The Ceej Reich</strong> <span class="draft-muted">(via Maction Maulers)</span></td><td><span class="pos-pill pos-QB">QB</span> <strong>CJ Carr</strong> <span class="draft-muted">(#18)</span></td><td><span class="college-pill" style="--col-pri:#0C2340;--col-sec:#C99700;--col-fg:#ffffff;">Notre Dame</span></td><td><span class="bb-tag">BB #4</span></td></tr>
+                  <tr style="--row-college-tint:rgba(191,87,0,0.055);--row-college-pri:#BF5700;"><td class="draft-slot">1.06</td><td><strong>Pablo Pledgescobar</strong> <span class="draft-muted">(via Deaton Memorial Hospital)</span></td><td><span class="pos-pill pos-WR">WR</span> <strong>Cam Coleman</strong> <span class="draft-muted">(#13)</span></td><td><span class="college-pill" style="--col-pri:#BF5700;--col-sec:#FFFFFF;--col-fg:#ffffff;">Texas</span></td><td><span class="bb-tag">BB #38</span></td></tr>
+                  <tr style="--row-college-tint:rgba(153,0,0,0.055);--row-college-pri:#990000;"><td class="draft-slot">1.07</td><td><strong>Maction Maulers</strong> <span class="draft-muted">(via Rucka Rampage)</span></td><td><span class="pos-pill pos-WR">WR</span> <strong>Charlie Becker</strong> <span class="draft-muted">(#2)</span></td><td><span class="college-pill" style="--col-pri:#990000;--col-sec:#EEEDEB;--col-fg:#ffffff;">Indiana</span></td><td><span class="bb-tag">BB #9</span></td></tr>
+                  <tr style="--row-college-tint:rgba(153,0,0,0.055);--row-college-pri:#990000;"><td class="draft-slot">1.08</td><td><strong>Let Them Young Boys Eat</strong> <span class="draft-muted">(via Osama Bin Jefferson)</span></td><td><span class="pos-pill pos-WR">WR</span> <strong>Nick Marsh</strong> <span class="draft-muted">(#4)</span></td><td><span class="college-pill" style="--col-pri:#990000;--col-sec:#EEEDEB;--col-fg:#ffffff;">Indiana</span></td><td><span class="bb-tag">BB #19</span></td></tr>
+                  <tr style="--row-college-tint:rgba(21,71,51,0.055);--row-college-pri:#154733;"><td class="draft-slot">1.09</td><td><strong>She Bledsoe I'm Good</strong> <span class="draft-muted">(via UnKirkemsized Penix)</span></td><td><span class="pos-pill pos-TE">TE</span> <strong>Jamari Johnson</strong> <span class="draft-muted">(#14)</span></td><td><span class="college-pill" style="--col-pri:#154733;--col-sec:#FEE123;--col-fg:#ffffff;">Oregon</span></td><td><span class="bb-tag">BB #34</span></td></tr>
+                  <tr style="--row-college-tint:rgba(241,184,45,0.055);--row-college-pri:#F1B82D;"><td class="draft-slot">1.10</td><td><strong>Pablo Pledgescobar</strong> <span class="draft-muted">(via The Ceej Reich)</span></td><td><span class="pos-pill pos-QB">QB</span> <strong>Austin Simmons</strong> <span class="draft-muted">(#31)</span></td><td><span class="college-pill" style="--col-pri:#F1B82D;--col-sec:#000000;--col-fg:#111827;">Missouri</span></td><td><span class="bb-tag">BB #5</span></td></tr>
+                  <tr style="--row-college-tint:rgba(70,29,124,0.055);--row-college-pri:#461D7C;"><td class="draft-slot">1.11</td><td><strong>Deaton Memorial Hospital</strong> <span class="draft-muted">(via Pablo Pledgescobar)</span></td><td><span class="pos-pill pos-WR">WR</span> <strong>Jackson Harris</strong> <span class="draft-muted">(#5)</span></td><td><span class="college-pill" style="--col-pri:#461D7C;--col-sec:#FDD023;--col-fg:#ffffff;">LSU</span></td><td><span class="bb-tag">BB #23</span></td></tr>
+                  <tr style="--row-college-tint:rgba(140,29,64,0.055);--row-college-pri:#8C1D40;"><td class="draft-slot">1.12</td><td><strong>UNCHAMMY</strong></td><td><span class="pos-pill pos-WR">WR</span> <strong>Reed Harris</strong> <span class="draft-muted">(#6)</span></td><td><span class="college-pill" style="--col-pri:#8C1D40;--col-sec:#FFC627;--col-fg:#ffffff;">Arizona State</span></td><td><span class="bb-tag">BB #24</span></td></tr>
+                  <tr class="draft-round-row"><td colspan="5">Round 2</td></tr>
+                  <tr style="--row-college-tint:rgba(244,115,33,0.055);--row-college-pri:#F47321;"><td class="draft-slot">2.01</td><td><strong>The Riley Plantation</strong> <span class="draft-muted">(via She Bledsoe I&amp;#x27;m Good)</span></td><td><span class="pos-pill pos-QB">QB</span> <strong>Darian Mensah</strong> <span class="draft-muted">(#42)</span></td><td><span class="college-pill" style="--col-pri:#F47321;--col-sec:#005030;--col-fg:#ffffff;">Miami (FL)</span></td><td><span class="bb-tag">BB #11</span></td></tr>
+                  <tr style="--row-college-tint:rgba(206,17,38,0.055);--row-college-pri:#CE1126;"><td class="draft-slot">2.02</td><td><strong>Maction Maulers</strong> <span class="draft-muted">(via Hawkoclock)</span></td><td><span class="pos-pill pos-RB">RB</span> <strong>Kewan Lacy</strong> <span class="draft-muted">(#9)</span></td><td><span class="college-pill" style="--col-pri:#CE1126;--col-sec:#14213D;--col-fg:#ffffff;">Mississippi</span></td><td><span class="bb-tag">BB #78</span></td></tr>
+                  <tr style="--row-college-tint:rgba(191,87,0,0.055);--row-college-pri:#BF5700;"><td class="draft-slot">2.03</td><td><strong>Let Them Young Boys Eat</strong> <span class="draft-muted">(via The Riley Plantation)</span></td><td><span class="pos-pill pos-QB">QB</span> <strong>Arch Manning</strong> <span class="draft-muted">(#48)</span></td><td><span class="college-pill" style="--col-pri:#BF5700;--col-sec:#FFFFFF;--col-fg:#ffffff;">Texas</span></td><td><span class="bb-tag">BB #21</span></td></tr>
+                  <tr style="--row-college-tint:rgba(0,51,160,0.055);--row-college-pri:#0033A0;"><td class="draft-slot">2.04</td><td><strong>The Ceej Reich</strong> <span class="draft-muted">(via Let Them Young Boys Eat)</span></td><td><span class="pos-pill pos-RB">RB</span> <strong>Dylan Riley</strong> <span class="draft-muted">(#8)</span></td><td><span class="college-pill" style="--col-pri:#0033A0;--col-sec:#D64309;--col-fg:#ffffff;">Boise State</span></td><td><span class="bb-tag">BB #76</span></td></tr>
+                  <tr style="--row-college-tint:rgba(158,27,50,0.055);--row-college-pri:#9E1B32;"><td class="draft-slot">2.05</td><td><strong>The Ceej Reich</strong> <span class="draft-muted">(via Maction Maulers)</span></td><td><span class="pos-pill pos-WR">WR</span> <strong>Ryan Coleman-Williams</strong> <span class="draft-muted">(#15)</span></td><td><span class="college-pill" style="--col-pri:#9E1B32;--col-sec:#FFFFFF;--col-fg:#ffffff;">Alabama</span></td><td><span class="bb-tag">BB #41</span></td></tr>
+                  <tr style="--row-college-tint:rgba(204,0,0,0.055);--row-college-pri:#CC0000;"><td class="draft-slot">2.06</td><td><strong>Pablo Pledgescobar</strong> <span class="draft-muted">(via Deaton Memorial Hospital)</span></td><td><span class="pos-pill pos-RB">RB</span> <strong>Wayshawn Parker</strong> <span class="draft-muted">(#10)</span></td><td><span class="college-pill" style="--col-pri:#CC0000;--col-sec:#FFFFFF;--col-fg:#ffffff;">Utah</span></td><td><span class="bb-tag">BB #81</span></td></tr>
+                  <tr style="--row-college-tint:rgba(204,0,51,0.055);--row-college-pri:#CC0033;"><td class="draft-slot">2.07</td><td><strong>Hawkoclock</strong> <span class="draft-muted">(via Rucka Rampage)</span></td><td><span class="pos-pill pos-WR">WR</span> <strong>KJ Duff</strong> <span class="draft-muted">(#16)</span></td><td><span class="college-pill" style="--col-pri:#CC0033;--col-sec:#FFFFFF;--col-fg:#ffffff;">Rutgers</span></td><td><span class="bb-tag">BB #42</span></td></tr>
+                  <tr style="--row-college-tint:rgba(99,0,49,0.055);--row-college-pri:#630031;"><td class="draft-slot">2.08</td><td><strong>Osama Bin Jefferson</strong></td><td><span class="pos-pill pos-TE">TE</span> <strong>Luke Reynolds</strong> <span class="draft-muted">(#23)</span></td><td><span class="college-pill" style="--col-pri:#630031;--col-sec:#CF4420;--col-fg:#ffffff;">Virginia Tech</span></td><td><span class="bb-tag">BB #50</span></td></tr>
+                  <tr style="--row-college-tint:rgba(0,46,93,0.055);--row-college-pri:#002E5D;"><td class="draft-slot">2.09</td><td><strong>UNCHAMMY</strong> <span class="draft-muted">(via UnKirkemsized Penix)</span></td><td><span class="pos-pill pos-RB">RB</span> <strong>LJ Martin</strong> <span class="draft-muted">(#11)</span></td><td><span class="college-pill" style="--col-pri:#002E5D;--col-sec:#FFFFFF;--col-fg:#ffffff;">BYU</span></td><td><span class="bb-tag">BB #88</span></td></tr>
+                  <tr style="--row-college-tint:rgba(206,17,38,0.055);--row-college-pri:#CE1126;"><td class="draft-slot">2.10</td><td><strong>She Bledsoe I'm Good</strong> <span class="draft-muted">(via The Ceej Reich)</span></td><td><span class="pos-pill pos-QB">QB</span> <strong>Trinidad Chambliss</strong> <span class="draft-muted">(#56)</span></td><td><span class="college-pill" style="--col-pri:#CE1126;--col-sec:#14213D;--col-fg:#ffffff;">Mississippi</span></td><td><span class="bb-tag">BB #39</span></td></tr>
+                  <tr style="--row-college-tint:rgba(173,0,0,0.055);--row-college-pri:#AD0000;"><td class="draft-slot">2.11</td><td><strong>Osama Bin Jefferson</strong> <span class="draft-muted">(via Pablo Pledgescobar)</span></td><td><span class="pos-pill pos-RB">RB</span> <strong>Isaac Brown</strong> <span class="draft-muted">(#19)</span></td><td><span class="college-pill" style="--col-pri:#AD0000;--col-sec:#000000;--col-fg:#ffffff;">Louisville</span></td><td><span class="bb-tag">BB #137</span></td></tr>
+                  <tr style="--row-college-tint:rgba(123,175,212,0.055);--row-college-pri:#7BAFD4;"><td class="draft-slot">2.12</td><td><strong>UNCHAMMY</strong></td><td><span class="pos-pill pos-TE">TE</span> <strong>Jelani Thurman</strong> <span class="draft-muted">(#51)</span></td><td><span class="college-pill" style="--col-pri:#7BAFD4;--col-sec:#13294B;--col-fg:#111827;">North Carolina</span></td><td><span class="bb-tag">BB #104</span></td></tr>
+                  <tr class="draft-round-row"><td colspan="5">Round 3 (+ Comp Pick)</td></tr>
+                  <tr style="--row-college-tint:rgba(255,130,0,0.055);--row-college-pri:#FF8200;"><td class="draft-slot">3.01</td><td><strong>Pablo Pledgescobar</strong> <span class="draft-muted">(via She Bledsoe I&amp;#x27;m Good)</span></td><td><span class="pos-pill pos-RB">RB</span> <strong>DeSean Bishop</strong> <span class="draft-muted">(#20)</span></td><td><span class="college-pill" style="--col-pri:#FF8200;--col-sec:#FFFFFF;--col-fg:#111827;">Tennessee</span></td><td><span class="bb-tag">BB #139</span></td></tr>
+                  <tr style="--row-college-tint:rgba(153,0,0,0.055);--row-college-pri:#990000;"><td class="draft-slot">3.02</td><td><strong>Hawkoclock</strong></td><td><span class="pos-pill pos-QB">QB</span> <strong>Jayden Maiava</strong> <span class="draft-muted">(#70)</span></td><td><span class="college-pill" style="--col-pri:#990000;--col-sec:#FFC72C;--col-fg:#ffffff;">USC</span></td><td><span class="bb-tag">BB #90</span></td></tr>
+                  <tr style="--row-college-tint:rgba(241,184,45,0.055);--row-college-pri:#F1B82D;"><td class="draft-slot">3.03</td><td><strong>Hawkoclock</strong> <span class="draft-muted">(via The Riley Plantation)</span></td><td><span class="pos-pill pos-RB">RB</span> <strong>Ahmad Hardy</strong> <span class="draft-muted">(#21)</span></td><td><span class="college-pill" style="--col-pri:#F1B82D;--col-sec:#000000;--col-fg:#111827;">Missouri</span></td><td><span class="bb-tag">BB #140</span></td></tr>
+                  <tr style="--row-college-tint:rgba(4,30,66,0.055);--row-college-pri:#041E42;"><td class="draft-slot">3.04</td><td><strong>The Riley Plantation</strong> <span class="draft-muted">(via Let Them Young Boys Eat)</span></td><td><span class="pos-pill pos-TE">TE</span> <strong>Andrew Rappleyea</strong> <span class="draft-muted">(#53)</span></td><td><span class="college-pill" style="--col-pri:#041E42;--col-sec:#FFFFFF;--col-fg:#ffffff;">Penn State</span></td><td><span class="bb-tag">BB #109</span></td></tr>
+                  <tr style="--row-college-tint:rgba(191,87,0,0.055);--row-college-pri:#BF5700;"><td class="draft-slot">3.05</td><td><strong>Osama Bin Jefferson</strong> <span class="draft-muted">(via Maction Maulers)</span></td><td><span class="pos-pill pos-RB">RB</span> <strong>Hollywood Smothers</strong> <span class="draft-muted">(#22)</span></td><td><span class="college-pill" style="--col-pri:#BF5700;--col-sec:#FFFFFF;--col-fg:#ffffff;">Texas</span></td><td><span class="bb-tag">BB #158</span></td></tr>
+                  <tr style="--row-college-tint:rgba(206,17,38,0.055);--row-college-pri:#CE1126;"><td class="draft-slot">3.06</td><td><strong>Osama Bin Jefferson</strong> <span class="draft-muted">(via Deaton Memorial Hospital)</span></td><td><span class="pos-pill pos-WR">WR</span> <strong>Deuce Alexander</strong> <span class="draft-muted">(#28)</span></td><td><span class="college-pill" style="--col-pri:#CE1126;--col-sec:#14213D;--col-fg:#ffffff;">Mississippi</span></td><td><span class="bb-tag">BB #64</span></td></tr>
+                  <tr style="--row-college-tint:rgba(244,115,33,0.055);--row-college-pri:#F47321;"><td class="draft-slot">3.07</td><td><strong>She Bledsoe I'm Good</strong> <span class="draft-muted">(via Rucka Rampage)</span></td><td><span class="pos-pill pos-RB">RB</span> <strong>Mark Fletcher</strong> <span class="draft-muted">(#24)</span></td><td><span class="college-pill" style="--col-pri:#F47321;--col-sec:#005030;--col-fg:#ffffff;">Miami (FL)</span></td><td><span class="bb-tag">BB #169</span></td></tr>
+                  <tr style="--row-college-tint:rgba(191,87,0,0.055);--row-college-pri:#BF5700;"><td class="draft-slot">3.08</td><td><strong>UNCHAMMY</strong> <span class="draft-muted">(via Osama Bin Jefferson)</span></td><td><span class="pos-pill pos-WR">WR</span> <strong>Ryan Wingo</strong> <span class="draft-muted">(#29)</span></td><td><span class="college-pill" style="--col-pri:#BF5700;--col-sec:#FFFFFF;--col-fg:#ffffff;">Texas</span></td><td><span class="bb-tag">BB #65</span></td></tr>
+                  <tr style="--row-college-tint:rgba(204,0,0,0.055);--row-college-pri:#CC0000;"><td class="draft-slot">3.09</td><td><strong>She Bledsoe I'm Good</strong> <span class="draft-muted">(via UnKirkemsized Penix)</span></td><td><span class="pos-pill pos-TE">TE</span> <strong>Terrance Carter</strong> <span class="draft-muted">(#59)</span></td><td><span class="college-pill" style="--col-pri:#CC0000;--col-sec:#000000;--col-fg:#ffffff;">Texas Tech</span></td><td><span class="bb-tag">BB #121</span></td></tr>
+                  <tr style="--row-college-tint:rgba(255,115,0,0.055);--row-college-pri:#FF7300;"><td class="draft-slot">3.10</td><td><strong>The Riley Plantation</strong> <span class="draft-muted">(via The Ceej Reich)</span></td><td><span class="pos-pill pos-WR">WR</span> <strong>Wyatt Young</strong> <span class="draft-muted">(#32)</span></td><td><span class="college-pill" style="--col-pri:#FF7300;--col-sec:#000000;--col-fg:#ffffff;">Oklahoma State</span></td><td><span class="bb-tag">BB #70</span></td></tr>
+                  <tr style="--row-college-tint:rgba(200,16,46,0.055);--row-college-pri:#C8102E;"><td class="draft-slot">3.11</td><td><strong>Hawkoclock</strong> <span class="draft-muted">(via Pablo Pledgescobar)</span></td><td><span class="pos-pill pos-WR">WR</span> <strong>Amare Thomas</strong> <span class="draft-muted">(#33)</span></td><td><span class="college-pill" style="--col-pri:#C8102E;--col-sec:#FFFFFF;--col-fg:#ffffff;">Houston</span></td><td><span class="bb-tag">BB #71</span></td></tr>
+                  <tr style="--row-college-tint:rgba(204,0,0,0.055);--row-college-pri:#CC0000;"><td class="draft-slot">3.12</td><td><strong>UNCHAMMY</strong></td><td><span class="pos-pill pos-QB">QB</span> <strong>Brendan Sorsby</strong> <span class="draft-muted">(#82)</span></td><td><span class="college-pill" style="--col-pri:#CC0000;--col-sec:#000000;--col-fg:#ffffff;">Texas Tech</span></td><td><span class="bb-tag">BB #92</span></td></tr>
+                  <tr style="--row-college-tint:rgba(186,12,47,0.055);--row-college-pri:#BA0C2F;"><td class="draft-slot">3.13</td><td><strong>The Ceej Reich</strong></td><td><span class="pos-pill pos-RB">RB</span> <strong>Nate Frazier</strong> <span class="draft-muted">(#17)</span></td><td><span class="college-pill" style="--col-pri:#BA0C2F;--col-sec:#000000;--col-fg:#ffffff;">Georgia</span></td><td><span class="bb-tag">BB #120</span></td></tr>
+                </tbody></table></div>
+          </div>
+        </div>
+      </div>
+
+    </section>
 
     <!-- PAGE 4: TRADE HISTORY -->
     <section id="page-trades" class="page-view">
@@ -2962,6 +3613,175 @@
     });
   });
 })();
+</script>
+
+
+<script id="draft2027-filter-js">
+  function filterDraft2027() {
+    var sel = document.getElementById('draft2027-owner-filter');
+    var label = document.getElementById('draft2027-count-label');
+    if (!sel) return;
+    var val = sel.value;
+    var rows = document.querySelectorAll('#draft2027-table tbody tr[data-owner]');
+    var shown = 0;
+    for (var i = 0; i < rows.length; i++) {
+      var match = (val === 'all' || rows[i].getAttribute('data-owner') === val);
+      rows[i].style.display = match ? '' : 'none';
+      if (match) shown++;
+    }
+    if (label) {
+      label.textContent = 'Showing ' + shown + ' pick' + (shown === 1 ? '' : 's');
+    }
+  }
+</script>
+
+
+<script id="prospects-filter-js">
+  
+  function showDraftSubTab(key) {
+    var btns = document.querySelectorAll('#page-draft .draft-subbtn');
+    for (var i = 0; i < btns.length; i++) {
+      if (btns[i].getAttribute('data-draft-sub') === key) btns[i].classList.add('active');
+      else btns[i].classList.remove('active');
+    }
+    var panels = document.querySelectorAll('#page-draft .draft-subpanel');
+    for (var j = 0; j < panels.length; j++) panels[j].classList.remove('active');
+    var target = document.getElementById('draft-subpanel-' + key);
+    if (target) target.classList.add('active');
+  }
+
+  function filterProspects() {
+    var qEl = document.getElementById('prospects-search');
+    var posEl = document.getElementById('prospects-pos-filter');
+    var lbl = document.getElementById('prospects-count-label');
+    if (!qEl || !posEl) return;
+    var q = qEl.value.trim().toLowerCase();
+    var pos = posEl.value;
+    var rows = document.querySelectorAll('#prospects-table tbody tr');
+    var shown = 0;
+    for (var i = 0; i < rows.length; i++) {
+      var rPos = rows[i].getAttribute('data-pos') || '';
+      var rSearch = (rows[i].getAttribute('data-search') || '').toLowerCase();
+      var match = (pos === 'all' || rPos === pos) && (!q || rSearch.indexOf(q) !== -1);
+      rows[i].style.display = match ? '' : 'none';
+      if (match) shown++;
+    }
+    if (lbl) {
+      lbl.textContent = 'Showing ' + shown + ' prospect' + (shown === 1 ? '' : 's');
+    }
+  }
+</script>
+
+
+<script id="bigboard-sort-js">
+(function() {
+  var currentKey = 'rank';
+  var currentDir = 'asc';
+
+  function sortProspectsBy(key, dir) {
+    var table = document.getElementById('prospects-table');
+    if (!table) return;
+    var tbody = table.querySelector('tbody');
+    var headers = table.querySelectorAll('th[data-psort]');
+    if (!tbody || !headers.length) return;
+
+    var activeTh = null;
+    var ptype = 'str';
+    for (var i = 0; i < headers.length; i++) {
+      if (headers[i].getAttribute('data-psort') === key) {
+        activeTh = headers[i];
+        ptype = headers[i].getAttribute('data-ptype') || 'str';
+        break;
+      }
+    }
+
+    if (!dir) {
+      if (currentKey === key) {
+        dir = (currentDir === 'asc') ? 'desc' : 'asc';
+      } else {
+        dir = 'asc';
+      }
+    }
+    currentKey = key;
+    currentDir = dir;
+
+    var rows = Array.prototype.slice.call(tbody.querySelectorAll('tr'));
+    rows.sort(function(a, b) {
+      var va = a.getAttribute('data-' + key) || '';
+      var vb = b.getAttribute('data-' + key) || '';
+      var cmp = 0;
+      if (ptype === 'num') {
+        cmp = (parseFloat(va) || 9999) - (parseFloat(vb) || 9999);
+      } else {
+        cmp = va.localeCompare(vb);
+      }
+      if (cmp === 0) {
+        cmp = (parseInt(a.getAttribute('data-rank'), 10) || 9999) - (parseInt(b.getAttribute('data-rank'), 10) || 9999);
+      }
+      return (dir === 'asc') ? cmp : -cmp;
+    });
+
+    for (var j = 0; j < rows.length; j++) {
+      tbody.appendChild(rows[j]);
+    }
+
+    for (var k = 0; k < headers.length; k++) {
+      headers[k].classList.remove('psort-asc', 'psort-desc');
+    }
+    if (activeTh) {
+      activeTh.classList.add(dir === 'asc' ? 'psort-asc' : 'psort-desc');
+    }
+  }
+
+  window.resetProspectsSort = function() {
+    sortProspectsBy('rank', 'asc');
+    filterProspects();
+  };
+
+  function init() {
+    var headers = document.querySelectorAll('#prospects-table th[data-psort]');
+    for (var i = 0; i < headers.length; i++) {
+      headers[i].addEventListener('click', function() {
+        var key = this.getAttribute('data-psort');
+        if (key) sortProspectsBy(key);
+      });
+    }
+    var rankTh = document.querySelector('#prospects-table th[data-psort="rank"]');
+    if (rankTh) rankTh.classList.add('psort-asc');
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', init);
+  } else {
+    init();
+  }
+})();
+</script>
+
+
+<script id="mock-draft-tabs-js">
+  if (typeof window.showDraftSubTab !== 'function') {
+    window.showDraftSubTab = function(key) {
+      var btns = document.querySelectorAll('#page-draft .draft-subbtn');
+      for (var i = 0; i < btns.length; i++) {
+        btns[i].classList.toggle('active', btns[i].getAttribute('data-draft-sub') === key);
+      }
+      var panels = document.querySelectorAll('#page-draft .draft-subpanel');
+      for (var j = 0; j < panels.length; j++) {
+        panels[j].classList.toggle('active', panels[j].id === 'draft-subpanel-' + key);
+      }
+    };
+  }
+  function showMockDraftTab(key) {
+    var btns = document.querySelectorAll('#draft-subpanel-mocks .mock-subbtn');
+    for (var i = 0; i < btns.length; i++) {
+      btns[i].classList.toggle('active', btns[i].getAttribute('data-msub') === key);
+    }
+    var panels = document.querySelectorAll('#draft-subpanel-mocks .mock-subpanel');
+    for (var j = 0; j < panels.length; j++) {
+      panels[j].classList.toggle('active', panels[j].id === 'mock-panel-' + key);
+    }
+  }
 </script>
 
 </body>
