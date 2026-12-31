@@ -727,6 +727,101 @@
   }
 </style>
 
+
+<style id="archive-2025-standings-sort-css">
+  .archive-2025-sort-bar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 6px;
+    margin: -6px 0 12px;
+  }
+  .archive-2025-sort-label {
+    font-size: 0.78rem;
+    font-weight: 700;
+    color: var(--text-muted);
+    margin-right: 2px;
+  }
+  .archive-2025-sort-btn {
+    background: #f4f5f7;
+    color: var(--text-main);
+    border: 1px solid var(--border-light);
+    border-radius: 5px;
+    padding: 5px 10px;
+    font-family: inherit;
+    font-size: 0.78rem;
+    font-weight: 800;
+    cursor: pointer;
+    transition: background-color 0.15s, color 0.15s, border-color 0.15s;
+  }
+  .archive-2025-sort-btn:hover {
+    background: #e5e7eb;
+  }
+  .archive-2025-sort-btn.active {
+    background: var(--accent-red);
+    color: #ffffff;
+    border-color: var(--accent-red);
+  }
+  #archive-2025-standings-playoffs th[data-sort] {
+    cursor: pointer;
+    user-select: none;
+    transition: background-color 0.15s, color 0.15s;
+  }
+  #archive-2025-standings-playoffs th[data-sort]:hover {
+    background: #e5e7eb;
+    color: var(--text-main);
+  }
+  #archive-2025-standings-playoffs th[data-sort].sort-desc {
+    background: #dfe3e8;
+    color: var(--accent-red);
+  }
+  #archive-2025-standings-playoffs .sort-ind::after {
+    content: " \2193";
+    font-size: 0.72rem;
+    opacity: 0.55;
+  }
+  #archive-2025-standings-playoffs th[data-sort].sort-desc .sort-ind::after {
+    opacity: 1;
+  }
+</style>
+
+
+<style id="standings-2026-sort-bar-css">
+  .standings-2026-sort-bar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 6px;
+    margin: -6px 0 12px;
+  }
+  .standings-2026-sort-label {
+    font-size: 0.78rem;
+    font-weight: 700;
+    color: var(--text-muted);
+    margin-right: 2px;
+  }
+  .standings-2026-sort-btn {
+    background: #f4f5f7;
+    color: var(--text-main);
+    border: 1px solid var(--border-light);
+    border-radius: 5px;
+    padding: 5px 10px;
+    font-family: inherit;
+    font-size: 0.78rem;
+    font-weight: 800;
+    cursor: pointer;
+    transition: background-color 0.15s, color 0.15s, border-color 0.15s;
+  }
+  .standings-2026-sort-btn:hover {
+    background: #e5e7eb;
+  }
+  .standings-2026-sort-btn.active {
+    background: var(--accent-red);
+    color: #ffffff;
+    border-color: var(--accent-red);
+  }
+</style>
+
 </head>
 <body>
 
@@ -858,6 +953,13 @@
         <span class="section-kicker">2026 Season • Weeks 1–14</span>
         <h2>2026 Final Regular-Season Standings (Weeks 1–14)</h2>
         <div class="byline">Top 8 qualify for the championship bracket • Bottom 4 enter the Toilet Bowl consolation bracket</div>
+        <div class="standings-2026-sort-bar" role="group" aria-label="Sort 2026 Final Regular-Season Standings">
+          <span class="standings-2026-sort-label">Sort:</span>
+          <button type="button" class="standings-2026-sort-btn" data-sort-key="seed">Seed</button>
+          <button type="button" class="standings-2026-sort-btn" data-sort-key="pf">PF</button>
+          <button type="button" class="standings-2026-sort-btn" data-sort-key="pa">PA</button>
+          <button type="button" class="standings-2026-sort-btn" data-sort-key="diff">Diff</button>
+        </div>
         <div class="table-wrap">
           <table>
             <thead>
@@ -869,7 +971,7 @@
                 <th data-sort="pf" data-type="num">PF <span class="sort-ind"></span></th>
                 <th data-sort="pa" data-type="num">PA <span class="sort-ind"></span></th>
                 <th data-sort="diff" data-type="num">Diff <span class="sort-ind"></span></th>
-                <th data-sort="status" data-type="str">Postseason Status <span class="sort-ind"></span></th>
+                <th>Postseason Status</th>
               </tr>
             </thead>
             <tbody>
@@ -1145,18 +1247,18 @@
 <tr><td class="draft-slot">1.11</td><td><span class="asset-tag tag-player">RB</span><strong>Kaleb Johnson</strong> (PIT)</td><td>Las Vegas Baconators</td><td><span class="draft-muted">Original</span></td></tr>
 <tr><td class="draft-slot">1.12</td><td><span class="asset-tag tag-player">RB</span><strong>Devin Neal</strong> (NO)</td><td>Hawkoclock</td><td><span class="draft-muted">Original</span></td></tr>
 <tr class="draft-round-row"><td colspan="4">Round 2</td></tr>
-<tr><td class="draft-slot">2.01</td><td><span class="asset-tag tag-player">WR</span><strong>Matthew Golden</strong> (GB)</td><td>UnKirkemsized Penix</td><td><span class="draft-muted">Original</span></td></tr>
-<tr><td class="draft-slot">2.02</td><td><span class="asset-tag tag-player">WR</span><strong>Tre Harris</strong> (LAC)</td><td>UNCHAMMY</td><td><span class="draft-muted">Original</span></td></tr>
-<tr><td class="draft-slot">2.03</td><td><span class="asset-tag tag-player">WR</span><strong>Luther Burden</strong> (CHI)</td><td>Pablo Pledgescobar</td><td><span class="draft-badge traded">Traded (via The Riley Plantation)</span></td></tr>
-<tr><td class="draft-slot">2.04</td><td><span class="asset-tag tag-player">TE</span><strong>Harold Fannin</strong> (CLE)</td><td>Rucka Rampage</td><td><span class="draft-muted">Original</span></td></tr>
-<tr><td class="draft-slot">2.05</td><td><span class="asset-tag tag-player">RB</span><strong>Jaydon Blue</strong> (DAL)</td><td>Let Them Young Boys Eat</td><td><span class="draft-muted">Original</span></td></tr>
-<tr><td class="draft-slot">2.06</td><td><span class="asset-tag tag-player">WR</span><strong>Jayden Higgins</strong> (HOU)</td><td>Maction Maulers</td><td><span class="draft-badge traded">Traded (via Pablo Pledgescobar)</span></td></tr>
-<tr><td class="draft-slot">2.07</td><td><span class="asset-tag tag-player">RB</span><strong>Cam Skattebo</strong> (NYG)</td><td>The Ceej Reich</td><td><span class="draft-muted">Original</span></td></tr>
-<tr><td class="draft-slot">2.08</td><td><span class="asset-tag tag-player">RB</span><strong>Ollie Gordon</strong> (MIA)</td><td>Deaton Memorial Hospital</td><td><span class="draft-muted">Original</span></td></tr>
-<tr><td class="draft-slot">2.09</td><td><span class="asset-tag tag-player">QB</span><strong>Jaxson Dart</strong> (NYG)</td><td>Osama Bin Jefferson</td><td><span class="draft-muted">Original</span></td></tr>
-<tr><td class="draft-slot">2.10</td><td><span class="asset-tag tag-player">QB</span><strong>Cam Ward</strong> (TEN)</td><td>Maction Maulers</td><td><span class="draft-muted">Original</span></td></tr>
-<tr><td class="draft-slot">2.11</td><td><span class="asset-tag tag-player">WR</span><strong>Elic Ayomanor</strong> (TEN)</td><td>Las Vegas Baconators</td><td><span class="draft-muted">Original</span></td></tr>
-<tr><td class="draft-slot">2.12</td><td><span class="asset-tag tag-player">QB</span><strong>Jalen Milroe</strong> (SEA)</td><td>Hawkoclock</td><td><span class="draft-muted">Original</span></td></tr>
+<tr><td class="draft-slot">2.01</td><td><span class="asset-tag tag-player">WR</span><strong>Matthew Golden</strong> (GB)</td><td>Hawkoclock</td><td><span class="draft-muted">Original</span></td></tr>
+<tr><td class="draft-slot">2.02</td><td><span class="asset-tag tag-player">WR</span><strong>Tre Harris</strong> (LAC)</td><td>Las Vegas Baconators</td><td><span class="draft-muted">Original</span></td></tr>
+<tr><td class="draft-slot">2.03</td><td><span class="asset-tag tag-player">WR</span><strong>Luther Burden</strong> (CHI)</td><td>Pablo Pledgescobar</td><td><span class="draft-badge traded">Traded (via Maction Maulers)</span></td></tr>
+<tr><td class="draft-slot">2.04</td><td><span class="asset-tag tag-player">TE</span><strong>Harold Fannin</strong> (CLE)</td><td>Osama Bin Jefferson</td><td><span class="draft-muted">Original</span></td></tr>
+<tr><td class="draft-slot">2.05</td><td><span class="asset-tag tag-player">RB</span><strong>Jaydon Blue</strong> (DAL)</td><td>Deaton Memorial Hospital</td><td><span class="draft-muted">Original</span></td></tr>
+<tr><td class="draft-slot">2.06</td><td><span class="asset-tag tag-player">WR</span><strong>Jayden Higgins</strong> (HOU)</td><td>Maction Maulers</td><td><span class="draft-badge traded">Traded (via The Ceej Reich)</span></td></tr>
+<tr><td class="draft-slot">2.07</td><td><span class="asset-tag tag-player">RB</span><strong>Cam Skattebo</strong> (NYG)</td><td>Pablo Pledgescobar</td><td><span class="draft-muted">Original</span></td></tr>
+<tr><td class="draft-slot">2.08</td><td><span class="asset-tag tag-player">RB</span><strong>Ollie Gordon</strong> (MIA)</td><td>Let Them Young Boys Eat</td><td><span class="draft-muted">Original</span></td></tr>
+<tr><td class="draft-slot">2.09</td><td><span class="asset-tag tag-player">QB</span><strong>Jaxson Dart</strong> (NYG)</td><td>Rucka Rampage</td><td><span class="draft-muted">Original</span></td></tr>
+<tr><td class="draft-slot">2.10</td><td><span class="asset-tag tag-player">QB</span><strong>Cam Ward</strong> (TEN)</td><td>The Riley Plantation</td><td><span class="draft-muted">Original</span></td></tr>
+<tr><td class="draft-slot">2.11</td><td><span class="asset-tag tag-player">WR</span><strong>Elic Ayomanor</strong> (TEN)</td><td>UNCHAMMY</td><td><span class="draft-muted">Original</span></td></tr>
+<tr><td class="draft-slot">2.12</td><td><span class="asset-tag tag-player">QB</span><strong>Jalen Milroe</strong> (SEA)</td><td>UnKirkemsized Penix</td><td><span class="draft-muted">Original</span></td></tr>
 <tr class="draft-round-row"><td colspan="4">Round 3</td></tr>
 <tr><td class="draft-slot">3.01</td><td><span class="asset-tag tag-player">RB</span><strong>Trevor Etienne</strong> (CAR)</td><td>UnKirkemsized Penix</td><td><span class="draft-muted">Original</span></td></tr>
 <tr><td class="draft-slot">3.02</td><td><span class="asset-tag tag-player">QB</span><strong>Shedeur Sanders</strong> (CLE)</td><td>UNCHAMMY</td><td><span class="draft-muted">Original</span></td></tr>
@@ -1173,7 +1275,7 @@
         </details>
 
         <details class="draft-dropdown">
-          <summary><span>2025 Startup Draft — Full Board (22 Rounds)</span><span class="draft-summary-meta">264 picks complete ▾</span></summary>
+          <summary><span>2025 Startup Draft — Full Board (22 Rounds, Snake)</span><span class="draft-summary-meta">264 picks complete ▾</span></summary>
           <div class="draft-board-wrap"><table class="draft-board-table"><thead><tr><th>Pick</th><th>Player Selected</th><th>Drafted By</th><th>Pick Status</th></tr></thead><tbody><tr class="draft-round-row"><td colspan="4">Round 1</td></tr>
 <tr><td class="draft-slot">1.01</td><td><span class="asset-tag tag-player">TE</span><strong>Brock Bowers</strong> (LV)</td><td>The Riley Plantation</td><td><span class="draft-muted">Original</span></td></tr>
 <tr><td class="draft-slot">1.02</td><td><span class="asset-tag tag-player">WR</span><strong>Ja&#x27;Marr Chase</strong> (CIN)</td><td>Rucka Rampage</td><td><span class="draft-muted">Original</span></td></tr>
@@ -1188,18 +1290,18 @@
 <tr><td class="draft-slot">1.11</td><td><span class="asset-tag tag-player">WR</span><strong>Amon-Ra St. Brown</strong> (DET)</td><td>Let Them Young Boys Eat</td><td><span class="draft-muted">Original</span></td></tr>
 <tr><td class="draft-slot">1.12</td><td><span class="asset-tag tag-player">QB</span><strong>Lamar Jackson</strong> (BAL)</td><td>UnKirkemsized Penix</td><td><span class="draft-muted">Original</span></td></tr>
 <tr class="draft-round-row"><td colspan="4">Round 2</td></tr>
-<tr><td class="draft-slot">2.01</td><td><span class="asset-tag tag-player">WR</span><strong>Drake London</strong> (ATL)</td><td>The Riley Plantation</td><td><span class="draft-muted">Original</span></td></tr>
-<tr><td class="draft-slot">2.02</td><td><span class="asset-tag tag-player">RB</span><strong>Saquon Barkley</strong> (PHI)</td><td>Rucka Rampage</td><td><span class="draft-muted">Original</span></td></tr>
-<tr><td class="draft-slot">2.03</td><td><span class="asset-tag tag-player">RB</span><strong>Bucky Irving</strong> (TB)</td><td>Osama Bin Jefferson</td><td><span class="draft-muted">Original</span></td></tr>
-<tr><td class="draft-slot">2.04</td><td><span class="asset-tag tag-player">WR</span><strong>Puka Nacua</strong> (LAR)</td><td>Hawkoclock</td><td><span class="draft-muted">Original</span></td></tr>
-<tr><td class="draft-slot">2.05</td><td><span class="asset-tag tag-player">RB</span><strong>De&#x27;Von Achane</strong> (MIA)</td><td>The Ceej Reich</td><td><span class="draft-muted">Original</span></td></tr>
-<tr><td class="draft-slot">2.06</td><td><span class="asset-tag tag-player">WR</span><strong>Brian Thomas</strong> (JAX)</td><td>UNCHAMMY</td><td><span class="draft-muted">Original</span></td></tr>
-<tr><td class="draft-slot">2.07</td><td><span class="asset-tag tag-player">QB</span><strong>Jalen Hurts</strong> (PHI)</td><td>Las Vegas Baconators</td><td><span class="draft-muted">Original</span></td></tr>
-<tr><td class="draft-slot">2.08</td><td><span class="asset-tag tag-player">WR</span><strong>Ladd McConkey</strong> (LAC)</td><td>Deaton Memorial Hospital</td><td><span class="draft-muted">Original</span></td></tr>
-<tr><td class="draft-slot">2.09</td><td><span class="asset-tag tag-player">TE</span><strong>Trey McBride</strong> (ARI)</td><td>Pablo Pledgescobar</td><td><span class="draft-muted">Original</span></td></tr>
-<tr><td class="draft-slot">2.10</td><td><span class="asset-tag tag-player">QB</span><strong>Joe Burrow</strong> (CIN)</td><td>Maction Maulers</td><td><span class="draft-muted">Original</span></td></tr>
-<tr><td class="draft-slot">2.11</td><td><span class="asset-tag tag-player">WR</span><strong>Marvin Harrison</strong> (ARI)</td><td>Let Them Young Boys Eat</td><td><span class="draft-muted">Original</span></td></tr>
-<tr><td class="draft-slot">2.12</td><td><span class="asset-tag tag-player">WR</span><strong>Nico Collins</strong> (HOU)</td><td>UnKirkemsized Penix</td><td><span class="draft-muted">Original</span></td></tr>
+<tr><td class="draft-slot">2.01</td><td><span class="asset-tag tag-player">WR</span><strong>Drake London</strong> (ATL)</td><td>UnKirkemsized Penix</td><td><span class="draft-muted">Original</span></td></tr>
+<tr><td class="draft-slot">2.02</td><td><span class="asset-tag tag-player">RB</span><strong>Saquon Barkley</strong> (PHI)</td><td>Let Them Young Boys Eat</td><td><span class="draft-muted">Original</span></td></tr>
+<tr><td class="draft-slot">2.03</td><td><span class="asset-tag tag-player">RB</span><strong>Bucky Irving</strong> (TB)</td><td>Maction Maulers</td><td><span class="draft-muted">Original</span></td></tr>
+<tr><td class="draft-slot">2.04</td><td><span class="asset-tag tag-player">WR</span><strong>Puka Nacua</strong> (LAR)</td><td>Pablo Pledgescobar</td><td><span class="draft-muted">Original</span></td></tr>
+<tr><td class="draft-slot">2.05</td><td><span class="asset-tag tag-player">RB</span><strong>De&#x27;Von Achane</strong> (MIA)</td><td>Deaton Memorial Hospital</td><td><span class="draft-muted">Original</span></td></tr>
+<tr><td class="draft-slot">2.06</td><td><span class="asset-tag tag-player">WR</span><strong>Brian Thomas</strong> (JAX)</td><td>Las Vegas Baconators</td><td><span class="draft-muted">Original</span></td></tr>
+<tr><td class="draft-slot">2.07</td><td><span class="asset-tag tag-player">QB</span><strong>Jalen Hurts</strong> (PHI)</td><td>UNCHAMMY</td><td><span class="draft-muted">Original</span></td></tr>
+<tr><td class="draft-slot">2.08</td><td><span class="asset-tag tag-player">WR</span><strong>Ladd McConkey</strong> (LAC)</td><td>The Ceej Reich</td><td><span class="draft-muted">Original</span></td></tr>
+<tr><td class="draft-slot">2.09</td><td><span class="asset-tag tag-player">TE</span><strong>Trey McBride</strong> (ARI)</td><td>Hawkoclock</td><td><span class="draft-muted">Original</span></td></tr>
+<tr><td class="draft-slot">2.10</td><td><span class="asset-tag tag-player">QB</span><strong>Joe Burrow</strong> (CIN)</td><td>Osama Bin Jefferson</td><td><span class="draft-muted">Original</span></td></tr>
+<tr><td class="draft-slot">2.11</td><td><span class="asset-tag tag-player">WR</span><strong>Marvin Harrison</strong> (ARI)</td><td>Rucka Rampage</td><td><span class="draft-muted">Original</span></td></tr>
+<tr><td class="draft-slot">2.12</td><td><span class="asset-tag tag-player">WR</span><strong>Nico Collins</strong> (HOU)</td><td>The Riley Plantation</td><td><span class="draft-muted">Original</span></td></tr>
 <tr class="draft-round-row"><td colspan="4">Round 3</td></tr>
 <tr><td class="draft-slot">3.01</td><td><span class="asset-tag tag-player">WR</span><strong>A.J. Brown</strong> (PHI)</td><td>The Riley Plantation</td><td><span class="draft-muted">Original</span></td></tr>
 <tr><td class="draft-slot">3.02</td><td><span class="asset-tag tag-player">WR</span><strong>Jaxon Smith-Njigba</strong> (SEA)</td><td>Rucka Rampage</td><td><span class="draft-muted">Original</span></td></tr>
@@ -1214,18 +1316,18 @@
 <tr><td class="draft-slot">3.11</td><td><span class="asset-tag tag-player">RB</span><strong>Breece Hall</strong> (NYJ)</td><td>Let Them Young Boys Eat</td><td><span class="draft-muted">Original</span></td></tr>
 <tr><td class="draft-slot">3.12</td><td><span class="asset-tag tag-player">RB</span><strong>Josh Jacobs</strong> (GB)</td><td>UnKirkemsized Penix</td><td><span class="draft-muted">Original</span></td></tr>
 <tr class="draft-round-row"><td colspan="4">Round 4</td></tr>
-<tr><td class="draft-slot">4.01</td><td><span class="asset-tag tag-player">WR</span><strong>Terry McLaurin</strong> (WAS)</td><td>The Riley Plantation</td><td><span class="draft-muted">Original</span></td></tr>
-<tr><td class="draft-slot">4.02</td><td><span class="asset-tag tag-player">WR</span><strong>Rome Odunze</strong> (CHI)</td><td>Rucka Rampage</td><td><span class="draft-muted">Original</span></td></tr>
-<tr><td class="draft-slot">4.03</td><td><span class="asset-tag tag-player">RB</span><strong>Chase Brown</strong> (CIN)</td><td>Osama Bin Jefferson</td><td><span class="draft-muted">Original</span></td></tr>
-<tr><td class="draft-slot">4.04</td><td><span class="asset-tag tag-player">WR</span><strong>Xavier Worthy</strong> (KC)</td><td>Hawkoclock</td><td><span class="draft-muted">Original</span></td></tr>
-<tr><td class="draft-slot">4.05</td><td><span class="asset-tag tag-player">RB</span><strong>Kenneth Walker</strong> (SEA)</td><td>The Ceej Reich</td><td><span class="draft-muted">Original</span></td></tr>
-<tr><td class="draft-slot">4.06</td><td><span class="asset-tag tag-player">RB</span><strong>Derrick Henry</strong> (BAL)</td><td>UNCHAMMY</td><td><span class="draft-muted">Original</span></td></tr>
-<tr><td class="draft-slot">4.07</td><td><span class="asset-tag tag-player">RB</span><strong>Joe Mixon</strong> (HOU)</td><td>Las Vegas Baconators</td><td><span class="draft-muted">Original</span></td></tr>
-<tr><td class="draft-slot">4.08</td><td><span class="asset-tag tag-player">QB</span><strong>Justin Herbert</strong> (LAC)</td><td>Deaton Memorial Hospital</td><td><span class="draft-muted">Original</span></td></tr>
-<tr><td class="draft-slot">4.09</td><td><span class="asset-tag tag-player">RB</span><strong>Alvin Kamara</strong> (NO)</td><td>Pablo Pledgescobar</td><td><span class="draft-muted">Original</span></td></tr>
-<tr><td class="draft-slot">4.10</td><td><span class="asset-tag tag-player">WR</span><strong>DeVonta Smith</strong> (PHI)</td><td>Maction Maulers</td><td><span class="draft-muted">Original</span></td></tr>
-<tr><td class="draft-slot">4.11</td><td><span class="asset-tag tag-player">WR</span><strong>Jordan Addison</strong> (MIN)</td><td>Let Them Young Boys Eat</td><td><span class="draft-muted">Original</span></td></tr>
-<tr><td class="draft-slot">4.12</td><td><span class="asset-tag tag-player">RB</span><strong>Christian McCaffrey</strong> (SF)</td><td>UnKirkemsized Penix</td><td><span class="draft-muted">Original</span></td></tr>
+<tr><td class="draft-slot">4.01</td><td><span class="asset-tag tag-player">WR</span><strong>Terry McLaurin</strong> (WAS)</td><td>UnKirkemsized Penix</td><td><span class="draft-muted">Original</span></td></tr>
+<tr><td class="draft-slot">4.02</td><td><span class="asset-tag tag-player">WR</span><strong>Rome Odunze</strong> (CHI)</td><td>Let Them Young Boys Eat</td><td><span class="draft-muted">Original</span></td></tr>
+<tr><td class="draft-slot">4.03</td><td><span class="asset-tag tag-player">RB</span><strong>Chase Brown</strong> (CIN)</td><td>Maction Maulers</td><td><span class="draft-muted">Original</span></td></tr>
+<tr><td class="draft-slot">4.04</td><td><span class="asset-tag tag-player">WR</span><strong>Xavier Worthy</strong> (KC)</td><td>Pablo Pledgescobar</td><td><span class="draft-muted">Original</span></td></tr>
+<tr><td class="draft-slot">4.05</td><td><span class="asset-tag tag-player">RB</span><strong>Kenneth Walker</strong> (SEA)</td><td>Deaton Memorial Hospital</td><td><span class="draft-muted">Original</span></td></tr>
+<tr><td class="draft-slot">4.06</td><td><span class="asset-tag tag-player">RB</span><strong>Derrick Henry</strong> (BAL)</td><td>Las Vegas Baconators</td><td><span class="draft-muted">Original</span></td></tr>
+<tr><td class="draft-slot">4.07</td><td><span class="asset-tag tag-player">RB</span><strong>Joe Mixon</strong> (HOU)</td><td>UNCHAMMY</td><td><span class="draft-muted">Original</span></td></tr>
+<tr><td class="draft-slot">4.08</td><td><span class="asset-tag tag-player">QB</span><strong>Justin Herbert</strong> (LAC)</td><td>The Ceej Reich</td><td><span class="draft-muted">Original</span></td></tr>
+<tr><td class="draft-slot">4.09</td><td><span class="asset-tag tag-player">RB</span><strong>Alvin Kamara</strong> (NO)</td><td>Hawkoclock</td><td><span class="draft-muted">Original</span></td></tr>
+<tr><td class="draft-slot">4.10</td><td><span class="asset-tag tag-player">WR</span><strong>DeVonta Smith</strong> (PHI)</td><td>Osama Bin Jefferson</td><td><span class="draft-muted">Original</span></td></tr>
+<tr><td class="draft-slot">4.11</td><td><span class="asset-tag tag-player">WR</span><strong>Jordan Addison</strong> (MIN)</td><td>Rucka Rampage</td><td><span class="draft-muted">Original</span></td></tr>
+<tr><td class="draft-slot">4.12</td><td><span class="asset-tag tag-player">RB</span><strong>Christian McCaffrey</strong> (SF)</td><td>The Riley Plantation</td><td><span class="draft-muted">Original</span></td></tr>
 <tr class="draft-round-row"><td colspan="4">Round 5</td></tr>
 <tr><td class="draft-slot">5.01</td><td><span class="asset-tag tag-player">WR</span><strong>Zay Flowers</strong> (BAL)</td><td>The Riley Plantation</td><td><span class="draft-muted">Original</span></td></tr>
 <tr><td class="draft-slot">5.02</td><td><span class="asset-tag tag-player">QB</span><strong>Caleb Williams</strong> (CHI)</td><td>Rucka Rampage</td><td><span class="draft-muted">Original</span></td></tr>
@@ -1240,18 +1342,18 @@
 <tr><td class="draft-slot">5.11</td><td><span class="asset-tag tag-player">TE</span><strong>T.J. Hockenson</strong> (MIN)</td><td>Let Them Young Boys Eat</td><td><span class="draft-muted">Original</span></td></tr>
 <tr><td class="draft-slot">5.12</td><td><span class="asset-tag tag-player">WR</span><strong>Chris Olave</strong> (NO)</td><td>UnKirkemsized Penix</td><td><span class="draft-muted">Original</span></td></tr>
 <tr class="draft-round-row"><td colspan="4">Round 6</td></tr>
-<tr><td class="draft-slot">6.01</td><td><span class="asset-tag tag-player">RB</span><strong>Tyrone Tracy</strong> (NYG)</td><td>The Riley Plantation</td><td><span class="draft-muted">Original</span></td></tr>
-<tr><td class="draft-slot">6.02</td><td><span class="asset-tag tag-player">QB</span><strong>Jordan Love</strong> (GB)</td><td>Rucka Rampage</td><td><span class="draft-muted">Original</span></td></tr>
-<tr><td class="draft-slot">6.03</td><td><span class="asset-tag tag-player">WR</span><strong>Jaylen Waddle</strong> (MIA)</td><td>Osama Bin Jefferson</td><td><span class="draft-muted">Original</span></td></tr>
-<tr><td class="draft-slot">6.04</td><td><span class="asset-tag tag-player">TE</span><strong>Dalton Kincaid</strong> (BUF)</td><td>Hawkoclock</td><td><span class="draft-muted">Original</span></td></tr>
-<tr><td class="draft-slot">6.05</td><td><span class="asset-tag tag-player">TE</span><strong>Tucker Kraft</strong> (GB)</td><td>The Ceej Reich</td><td><span class="draft-muted">Original</span></td></tr>
-<tr><td class="draft-slot">6.06</td><td><span class="asset-tag tag-player">WR</span><strong>Jayden Reed</strong> (GB)</td><td>UNCHAMMY</td><td><span class="draft-muted">Original</span></td></tr>
-<tr><td class="draft-slot">6.07</td><td><span class="asset-tag tag-player">WR</span><strong>Tyreek Hill</strong> (MIA)</td><td>Las Vegas Baconators</td><td><span class="draft-muted">Original</span></td></tr>
-<tr><td class="draft-slot">6.08</td><td><span class="asset-tag tag-player">WR</span><strong>George Pickens</strong> (PIT)</td><td>Deaton Memorial Hospital</td><td><span class="draft-muted">Original</span></td></tr>
-<tr><td class="draft-slot">6.09</td><td><span class="asset-tag tag-player">RB</span><strong>Travis Etienne</strong> (JAX)</td><td>Pablo Pledgescobar</td><td><span class="draft-muted">Original</span></td></tr>
-<tr><td class="draft-slot">6.10</td><td><span class="asset-tag tag-player">WR</span><strong>Jameson Williams</strong> (DET)</td><td>Maction Maulers</td><td><span class="draft-muted">Original</span></td></tr>
-<tr><td class="draft-slot">6.11</td><td><span class="asset-tag tag-player">QB</span><strong>Bo Nix</strong> (DEN)</td><td>Let Them Young Boys Eat</td><td><span class="draft-muted">Original</span></td></tr>
-<tr><td class="draft-slot">6.12</td><td><span class="asset-tag tag-player">QB</span><strong>Baker Mayfield</strong> (TB)</td><td>UnKirkemsized Penix</td><td><span class="draft-muted">Original</span></td></tr>
+<tr><td class="draft-slot">6.01</td><td><span class="asset-tag tag-player">RB</span><strong>Tyrone Tracy</strong> (NYG)</td><td>UnKirkemsized Penix</td><td><span class="draft-muted">Original</span></td></tr>
+<tr><td class="draft-slot">6.02</td><td><span class="asset-tag tag-player">QB</span><strong>Jordan Love</strong> (GB)</td><td>Let Them Young Boys Eat</td><td><span class="draft-muted">Original</span></td></tr>
+<tr><td class="draft-slot">6.03</td><td><span class="asset-tag tag-player">WR</span><strong>Jaylen Waddle</strong> (MIA)</td><td>Maction Maulers</td><td><span class="draft-muted">Original</span></td></tr>
+<tr><td class="draft-slot">6.04</td><td><span class="asset-tag tag-player">TE</span><strong>Dalton Kincaid</strong> (BUF)</td><td>Pablo Pledgescobar</td><td><span class="draft-muted">Original</span></td></tr>
+<tr><td class="draft-slot">6.05</td><td><span class="asset-tag tag-player">TE</span><strong>Tucker Kraft</strong> (GB)</td><td>Deaton Memorial Hospital</td><td><span class="draft-muted">Original</span></td></tr>
+<tr><td class="draft-slot">6.06</td><td><span class="asset-tag tag-player">WR</span><strong>Jayden Reed</strong> (GB)</td><td>Las Vegas Baconators</td><td><span class="draft-muted">Original</span></td></tr>
+<tr><td class="draft-slot">6.07</td><td><span class="asset-tag tag-player">WR</span><strong>Tyreek Hill</strong> (MIA)</td><td>UNCHAMMY</td><td><span class="draft-muted">Original</span></td></tr>
+<tr><td class="draft-slot">6.08</td><td><span class="asset-tag tag-player">WR</span><strong>George Pickens</strong> (PIT)</td><td>The Ceej Reich</td><td><span class="draft-muted">Original</span></td></tr>
+<tr><td class="draft-slot">6.09</td><td><span class="asset-tag tag-player">RB</span><strong>Travis Etienne</strong> (JAX)</td><td>Hawkoclock</td><td><span class="draft-muted">Original</span></td></tr>
+<tr><td class="draft-slot">6.10</td><td><span class="asset-tag tag-player">WR</span><strong>Jameson Williams</strong> (DET)</td><td>Osama Bin Jefferson</td><td><span class="draft-muted">Original</span></td></tr>
+<tr><td class="draft-slot">6.11</td><td><span class="asset-tag tag-player">QB</span><strong>Bo Nix</strong> (DEN)</td><td>Rucka Rampage</td><td><span class="draft-muted">Original</span></td></tr>
+<tr><td class="draft-slot">6.12</td><td><span class="asset-tag tag-player">QB</span><strong>Baker Mayfield</strong> (TB)</td><td>The Riley Plantation</td><td><span class="draft-muted">Original</span></td></tr>
 <tr class="draft-round-row"><td colspan="4">Round 7</td></tr>
 <tr><td class="draft-slot">7.01</td><td><span class="asset-tag tag-player">RB</span><strong>James Conner</strong> (ARI)</td><td>The Riley Plantation</td><td><span class="draft-muted">Original</span></td></tr>
 <tr><td class="draft-slot">7.02</td><td><span class="asset-tag tag-player">TE</span><strong>Mark Andrews</strong> (BAL)</td><td>Rucka Rampage</td><td><span class="draft-muted">Original</span></td></tr>
@@ -1266,18 +1368,18 @@
 <tr><td class="draft-slot">7.11</td><td><span class="asset-tag tag-player">WR</span><strong>Keon Coleman</strong> (BUF)</td><td>Let Them Young Boys Eat</td><td><span class="draft-muted">Original</span></td></tr>
 <tr><td class="draft-slot">7.12</td><td><span class="asset-tag tag-player">TE</span><strong>Isaiah Likely</strong> (BAL)</td><td>UnKirkemsized Penix</td><td><span class="draft-muted">Original</span></td></tr>
 <tr class="draft-round-row"><td colspan="4">Round 8</td></tr>
-<tr><td class="draft-slot">8.01</td><td><span class="asset-tag tag-player">WR</span><strong>Khalil Shakir</strong> (BUF)</td><td>The Riley Plantation</td><td><span class="draft-muted">Original</span></td></tr>
-<tr><td class="draft-slot">8.02</td><td><span class="asset-tag tag-player">RB</span><strong>Aaron Jones</strong> (MIN)</td><td>Rucka Rampage</td><td><span class="draft-muted">Original</span></td></tr>
-<tr><td class="draft-slot">8.03</td><td><span class="asset-tag tag-player">QB</span><strong>Justin Fields</strong> (NYJ)</td><td>Osama Bin Jefferson</td><td><span class="draft-muted">Original</span></td></tr>
-<tr><td class="draft-slot">8.04</td><td><span class="asset-tag tag-player">QB</span><strong>J.J. McCarthy</strong> (MIN)</td><td>Hawkoclock</td><td><span class="draft-muted">Original</span></td></tr>
-<tr><td class="draft-slot">8.05</td><td><span class="asset-tag tag-player">QB</span><strong>Sam Darnold</strong> (SEA)</td><td>The Ceej Reich</td><td><span class="draft-muted">Original</span></td></tr>
-<tr><td class="draft-slot">8.06</td><td><span class="asset-tag tag-player">WR</span><strong>Davante Adams</strong> (LAR)</td><td>UNCHAMMY</td><td><span class="draft-muted">Original</span></td></tr>
-<tr><td class="draft-slot">8.07</td><td><span class="asset-tag tag-player">RB</span><strong>D&#x27;Andre Swift</strong> (CHI)</td><td>Las Vegas Baconators</td><td><span class="draft-muted">Original</span></td></tr>
-<tr><td class="draft-slot">8.08</td><td><span class="asset-tag tag-player">TE</span><strong>Kyle Pitts</strong> (ATL)</td><td>Deaton Memorial Hospital</td><td><span class="draft-muted">Original</span></td></tr>
-<tr><td class="draft-slot">8.09</td><td><span class="asset-tag tag-player">WR</span><strong>Jakobi Meyers</strong> (LV)</td><td>Pablo Pledgescobar</td><td><span class="draft-muted">Original</span></td></tr>
-<tr><td class="draft-slot">8.10</td><td><span class="asset-tag tag-player">WR</span><strong>Jalen McMillan</strong> (TB)</td><td>Maction Maulers</td><td><span class="draft-muted">Original</span></td></tr>
-<tr><td class="draft-slot">8.11</td><td><span class="asset-tag tag-player">RB</span><strong>Brian Robinson</strong> (WAS)</td><td>Let Them Young Boys Eat</td><td><span class="draft-muted">Original</span></td></tr>
-<tr><td class="draft-slot">8.12</td><td><span class="asset-tag tag-player">WR</span><strong>Ricky Pearsall</strong> (SF)</td><td>UnKirkemsized Penix</td><td><span class="draft-muted">Original</span></td></tr>
+<tr><td class="draft-slot">8.01</td><td><span class="asset-tag tag-player">WR</span><strong>Khalil Shakir</strong> (BUF)</td><td>UnKirkemsized Penix</td><td><span class="draft-muted">Original</span></td></tr>
+<tr><td class="draft-slot">8.02</td><td><span class="asset-tag tag-player">RB</span><strong>Aaron Jones</strong> (MIN)</td><td>Let Them Young Boys Eat</td><td><span class="draft-muted">Original</span></td></tr>
+<tr><td class="draft-slot">8.03</td><td><span class="asset-tag tag-player">QB</span><strong>Justin Fields</strong> (NYJ)</td><td>Maction Maulers</td><td><span class="draft-muted">Original</span></td></tr>
+<tr><td class="draft-slot">8.04</td><td><span class="asset-tag tag-player">QB</span><strong>J.J. McCarthy</strong> (MIN)</td><td>Pablo Pledgescobar</td><td><span class="draft-muted">Original</span></td></tr>
+<tr><td class="draft-slot">8.05</td><td><span class="asset-tag tag-player">QB</span><strong>Sam Darnold</strong> (SEA)</td><td>Deaton Memorial Hospital</td><td><span class="draft-muted">Original</span></td></tr>
+<tr><td class="draft-slot">8.06</td><td><span class="asset-tag tag-player">WR</span><strong>Davante Adams</strong> (LAR)</td><td>Las Vegas Baconators</td><td><span class="draft-muted">Original</span></td></tr>
+<tr><td class="draft-slot">8.07</td><td><span class="asset-tag tag-player">RB</span><strong>D&#x27;Andre Swift</strong> (CHI)</td><td>UNCHAMMY</td><td><span class="draft-muted">Original</span></td></tr>
+<tr><td class="draft-slot">8.08</td><td><span class="asset-tag tag-player">TE</span><strong>Kyle Pitts</strong> (ATL)</td><td>The Ceej Reich</td><td><span class="draft-muted">Original</span></td></tr>
+<tr><td class="draft-slot">8.09</td><td><span class="asset-tag tag-player">WR</span><strong>Jakobi Meyers</strong> (LV)</td><td>Hawkoclock</td><td><span class="draft-muted">Original</span></td></tr>
+<tr><td class="draft-slot">8.10</td><td><span class="asset-tag tag-player">WR</span><strong>Jalen McMillan</strong> (TB)</td><td>Osama Bin Jefferson</td><td><span class="draft-muted">Original</span></td></tr>
+<tr><td class="draft-slot">8.11</td><td><span class="asset-tag tag-player">RB</span><strong>Brian Robinson</strong> (WAS)</td><td>Rucka Rampage</td><td><span class="draft-muted">Original</span></td></tr>
+<tr><td class="draft-slot">8.12</td><td><span class="asset-tag tag-player">WR</span><strong>Ricky Pearsall</strong> (SF)</td><td>The Riley Plantation</td><td><span class="draft-muted">Original</span></td></tr>
 <tr class="draft-round-row"><td colspan="4">Round 9</td></tr>
 <tr><td class="draft-slot">9.01</td><td><span class="asset-tag tag-player">WR</span><strong>Michael Pittman</strong> (IND)</td><td>The Riley Plantation</td><td><span class="draft-muted">Original</span></td></tr>
 <tr><td class="draft-slot">9.02</td><td><span class="asset-tag tag-player">RB</span><strong>Trey Benson</strong> (ARI)</td><td>Rucka Rampage</td><td><span class="draft-muted">Original</span></td></tr>
@@ -1292,18 +1394,18 @@
 <tr><td class="draft-slot">9.11</td><td><span class="asset-tag tag-player">WR</span><strong>Stefon Diggs</strong> (NE)</td><td>Let Them Young Boys Eat</td><td><span class="draft-muted">Original</span></td></tr>
 <tr><td class="draft-slot">9.12</td><td><span class="asset-tag tag-player">TE</span><strong>Pat Freiermuth</strong> (PIT)</td><td>UnKirkemsized Penix</td><td><span class="draft-muted">Original</span></td></tr>
 <tr class="draft-round-row"><td colspan="4">Round 10</td></tr>
-<tr><td class="draft-slot">10.01</td><td><span class="asset-tag tag-player">RB</span><strong>Tyjae Spears</strong> (TEN)</td><td>The Riley Plantation</td><td><span class="draft-muted">Original</span></td></tr>
-<tr><td class="draft-slot">10.02</td><td><span class="asset-tag tag-player">QB</span><strong>Bryce Young</strong> (CAR)</td><td>Rucka Rampage</td><td><span class="draft-muted">Original</span></td></tr>
-<tr><td class="draft-slot">10.03</td><td><span class="asset-tag tag-player">TE</span><strong>Evan Engram</strong> (DEN)</td><td>Osama Bin Jefferson</td><td><span class="draft-muted">Original</span></td></tr>
-<tr><td class="draft-slot">10.04</td><td><span class="asset-tag tag-player">TE</span><strong>Cade Otton</strong> (TB)</td><td>Hawkoclock</td><td><span class="draft-muted">Original</span></td></tr>
-<tr><td class="draft-slot">10.05</td><td><span class="asset-tag tag-player">TE</span><strong>Dallas Goedert</strong> (PHI)</td><td>The Ceej Reich</td><td><span class="draft-muted">Original</span></td></tr>
-<tr><td class="draft-slot">10.06</td><td><span class="asset-tag tag-player">QB</span><strong>Kyler Murray</strong> (ARI)</td><td>UNCHAMMY</td><td><span class="draft-muted">Original</span></td></tr>
-<tr><td class="draft-slot">10.07</td><td><span class="asset-tag tag-player">WR</span><strong>Deebo Samuel</strong> (WAS)</td><td>Las Vegas Baconators</td><td><span class="draft-muted">Original</span></td></tr>
-<tr><td class="draft-slot">10.08</td><td><span class="asset-tag tag-player">WR</span><strong>Xavier Legette</strong> (CAR)</td><td>Deaton Memorial Hospital</td><td><span class="draft-muted">Original</span></td></tr>
-<tr><td class="draft-slot">10.09</td><td><span class="asset-tag tag-player">WR</span><strong>Jauan Jennings</strong> (SF)</td><td>Pablo Pledgescobar</td><td><span class="draft-muted">Original</span></td></tr>
-<tr><td class="draft-slot">10.10</td><td><span class="asset-tag tag-player">WR</span><strong>Tank Dell</strong> (HOU)</td><td>Maction Maulers</td><td><span class="draft-muted">Original</span></td></tr>
-<tr><td class="draft-slot">10.11</td><td><span class="asset-tag tag-player">RB</span><strong>Jonathon Brooks</strong> (CAR)</td><td>Let Them Young Boys Eat</td><td><span class="draft-muted">Original</span></td></tr>
-<tr><td class="draft-slot">10.12</td><td><span class="asset-tag tag-player">QB</span><strong>Michael Penix</strong> (ATL)</td><td>UnKirkemsized Penix</td><td><span class="draft-muted">Original</span></td></tr>
+<tr><td class="draft-slot">10.01</td><td><span class="asset-tag tag-player">RB</span><strong>Tyjae Spears</strong> (TEN)</td><td>UnKirkemsized Penix</td><td><span class="draft-muted">Original</span></td></tr>
+<tr><td class="draft-slot">10.02</td><td><span class="asset-tag tag-player">QB</span><strong>Bryce Young</strong> (CAR)</td><td>Let Them Young Boys Eat</td><td><span class="draft-muted">Original</span></td></tr>
+<tr><td class="draft-slot">10.03</td><td><span class="asset-tag tag-player">TE</span><strong>Evan Engram</strong> (DEN)</td><td>Maction Maulers</td><td><span class="draft-muted">Original</span></td></tr>
+<tr><td class="draft-slot">10.04</td><td><span class="asset-tag tag-player">TE</span><strong>Cade Otton</strong> (TB)</td><td>Pablo Pledgescobar</td><td><span class="draft-muted">Original</span></td></tr>
+<tr><td class="draft-slot">10.05</td><td><span class="asset-tag tag-player">TE</span><strong>Dallas Goedert</strong> (PHI)</td><td>Deaton Memorial Hospital</td><td><span class="draft-muted">Original</span></td></tr>
+<tr><td class="draft-slot">10.06</td><td><span class="asset-tag tag-player">QB</span><strong>Kyler Murray</strong> (ARI)</td><td>Las Vegas Baconators</td><td><span class="draft-muted">Original</span></td></tr>
+<tr><td class="draft-slot">10.07</td><td><span class="asset-tag tag-player">WR</span><strong>Deebo Samuel</strong> (WAS)</td><td>UNCHAMMY</td><td><span class="draft-muted">Original</span></td></tr>
+<tr><td class="draft-slot">10.08</td><td><span class="asset-tag tag-player">WR</span><strong>Xavier Legette</strong> (CAR)</td><td>The Ceej Reich</td><td><span class="draft-muted">Original</span></td></tr>
+<tr><td class="draft-slot">10.09</td><td><span class="asset-tag tag-player">WR</span><strong>Jauan Jennings</strong> (SF)</td><td>Hawkoclock</td><td><span class="draft-muted">Original</span></td></tr>
+<tr><td class="draft-slot">10.10</td><td><span class="asset-tag tag-player">WR</span><strong>Tank Dell</strong> (HOU)</td><td>Osama Bin Jefferson</td><td><span class="draft-muted">Original</span></td></tr>
+<tr><td class="draft-slot">10.11</td><td><span class="asset-tag tag-player">RB</span><strong>Jonathon Brooks</strong> (CAR)</td><td>Rucka Rampage</td><td><span class="draft-muted">Original</span></td></tr>
+<tr><td class="draft-slot">10.12</td><td><span class="asset-tag tag-player">QB</span><strong>Michael Penix</strong> (ATL)</td><td>The Riley Plantation</td><td><span class="draft-muted">Original</span></td></tr>
 <tr class="draft-round-row"><td colspan="4">Round 11</td></tr>
 <tr><td class="draft-slot">11.01</td><td><span class="asset-tag tag-player">TE</span><strong>Jonnu Smith</strong> (MIA)</td><td>The Riley Plantation</td><td><span class="draft-muted">Original</span></td></tr>
 <tr><td class="draft-slot">11.02</td><td><span class="asset-tag tag-player">RB</span><strong>Rico Dowdle</strong> (CAR)</td><td>Rucka Rampage</td><td><span class="draft-muted">Original</span></td></tr>
@@ -1318,18 +1420,18 @@
 <tr><td class="draft-slot">11.11</td><td><span class="asset-tag tag-player">RB</span><strong>J.K. Dobbins</strong></td><td>Let Them Young Boys Eat</td><td><span class="draft-muted">Original</span></td></tr>
 <tr><td class="draft-slot">11.12</td><td><span class="asset-tag tag-player">K</span><strong>Will Reichard</strong> (MIN)</td><td>UnKirkemsized Penix</td><td><span class="draft-muted">Original</span></td></tr>
 <tr class="draft-round-row"><td colspan="4">Round 12</td></tr>
-<tr><td class="draft-slot">12.01</td><td><span class="asset-tag tag-player">WR</span><strong>Darnell Mooney</strong> (ATL)</td><td>The Riley Plantation</td><td><span class="draft-muted">Original</span></td></tr>
-<tr><td class="draft-slot">12.02</td><td><span class="asset-tag tag-player">WR</span><strong>Marvin Mims</strong> (DEN)</td><td>Rucka Rampage</td><td><span class="draft-muted">Original</span></td></tr>
-<tr><td class="draft-slot">12.03</td><td><span class="asset-tag tag-player">WR</span><strong>Jalen Coker</strong> (CAR)</td><td>Osama Bin Jefferson</td><td><span class="draft-muted">Original</span></td></tr>
-<tr><td class="draft-slot">12.04</td><td><span class="asset-tag tag-player">RB</span><strong>Jerome Ford</strong> (CLE)</td><td>Hawkoclock</td><td><span class="draft-muted">Original</span></td></tr>
-<tr><td class="draft-slot">12.05</td><td><span class="asset-tag tag-player">K</span><strong>Evan McPherson</strong> (CIN)</td><td>The Ceej Reich</td><td><span class="draft-muted">Original</span></td></tr>
-<tr><td class="draft-slot">12.06</td><td><span class="asset-tag tag-player">WR</span><strong>Quentin Johnston</strong> (LAC)</td><td>UNCHAMMY</td><td><span class="draft-muted">Original</span></td></tr>
-<tr><td class="draft-slot">12.07</td><td><span class="asset-tag tag-player">RB</span><strong>Blake Corum</strong> (LAR)</td><td>Las Vegas Baconators</td><td><span class="draft-muted">Original</span></td></tr>
-<tr><td class="draft-slot">12.08</td><td><span class="asset-tag tag-player">RB</span><strong>Braelon Allen</strong> (NYJ)</td><td>Deaton Memorial Hospital</td><td><span class="draft-muted">Original</span></td></tr>
-<tr><td class="draft-slot">12.09</td><td><span class="asset-tag tag-player">WR</span><strong>Christian Kirk</strong> (HOU)</td><td>Pablo Pledgescobar</td><td><span class="draft-muted">Original</span></td></tr>
-<tr><td class="draft-slot">12.10</td><td><span class="asset-tag tag-player">WR</span><strong>Adonai Mitchell</strong> (IND)</td><td>Maction Maulers</td><td><span class="draft-muted">Original</span></td></tr>
-<tr><td class="draft-slot">12.11</td><td><span class="asset-tag tag-player">K</span><strong>Harrison Butker</strong> (KC)</td><td>Let Them Young Boys Eat</td><td><span class="draft-muted">Original</span></td></tr>
-<tr><td class="draft-slot">12.12</td><td><span class="asset-tag tag-player">RB</span><strong>Jaylen Wright</strong> (MIA)</td><td>UnKirkemsized Penix</td><td><span class="draft-muted">Original</span></td></tr>
+<tr><td class="draft-slot">12.01</td><td><span class="asset-tag tag-player">WR</span><strong>Darnell Mooney</strong> (ATL)</td><td>UnKirkemsized Penix</td><td><span class="draft-muted">Original</span></td></tr>
+<tr><td class="draft-slot">12.02</td><td><span class="asset-tag tag-player">WR</span><strong>Marvin Mims</strong> (DEN)</td><td>Let Them Young Boys Eat</td><td><span class="draft-muted">Original</span></td></tr>
+<tr><td class="draft-slot">12.03</td><td><span class="asset-tag tag-player">WR</span><strong>Jalen Coker</strong> (CAR)</td><td>Maction Maulers</td><td><span class="draft-muted">Original</span></td></tr>
+<tr><td class="draft-slot">12.04</td><td><span class="asset-tag tag-player">RB</span><strong>Jerome Ford</strong> (CLE)</td><td>Pablo Pledgescobar</td><td><span class="draft-muted">Original</span></td></tr>
+<tr><td class="draft-slot">12.05</td><td><span class="asset-tag tag-player">K</span><strong>Evan McPherson</strong> (CIN)</td><td>Deaton Memorial Hospital</td><td><span class="draft-muted">Original</span></td></tr>
+<tr><td class="draft-slot">12.06</td><td><span class="asset-tag tag-player">WR</span><strong>Quentin Johnston</strong> (LAC)</td><td>Las Vegas Baconators</td><td><span class="draft-muted">Original</span></td></tr>
+<tr><td class="draft-slot">12.07</td><td><span class="asset-tag tag-player">RB</span><strong>Blake Corum</strong> (LAR)</td><td>UNCHAMMY</td><td><span class="draft-muted">Original</span></td></tr>
+<tr><td class="draft-slot">12.08</td><td><span class="asset-tag tag-player">RB</span><strong>Braelon Allen</strong> (NYJ)</td><td>The Ceej Reich</td><td><span class="draft-muted">Original</span></td></tr>
+<tr><td class="draft-slot">12.09</td><td><span class="asset-tag tag-player">WR</span><strong>Christian Kirk</strong> (HOU)</td><td>Hawkoclock</td><td><span class="draft-muted">Original</span></td></tr>
+<tr><td class="draft-slot">12.10</td><td><span class="asset-tag tag-player">WR</span><strong>Adonai Mitchell</strong> (IND)</td><td>Osama Bin Jefferson</td><td><span class="draft-muted">Original</span></td></tr>
+<tr><td class="draft-slot">12.11</td><td><span class="asset-tag tag-player">K</span><strong>Harrison Butker</strong> (KC)</td><td>Rucka Rampage</td><td><span class="draft-muted">Original</span></td></tr>
+<tr><td class="draft-slot">12.12</td><td><span class="asset-tag tag-player">RB</span><strong>Jaylen Wright</strong> (MIA)</td><td>The Riley Plantation</td><td><span class="draft-muted">Original</span></td></tr>
 <tr class="draft-round-row"><td colspan="4">Round 13</td></tr>
 <tr><td class="draft-slot">13.01</td><td><span class="asset-tag tag-player">WR</span><strong>Rashod Bateman</strong> (BAL)</td><td>The Riley Plantation</td><td><span class="draft-muted">Original</span></td></tr>
 <tr><td class="draft-slot">13.02</td><td><span class="asset-tag tag-player">TE</span><strong>Ben Sinnott</strong> (WAS)</td><td>Rucka Rampage</td><td><span class="draft-muted">Original</span></td></tr>
@@ -1344,18 +1446,18 @@
 <tr><td class="draft-slot">13.11</td><td><span class="asset-tag tag-player">TE</span><strong>Ja&#x27;Tavion Sanders</strong> (CAR)</td><td>Let Them Young Boys Eat</td><td><span class="draft-muted">Original</span></td></tr>
 <tr><td class="draft-slot">13.12</td><td><span class="asset-tag tag-player">QB</span><strong>Anthony Richardson</strong> (IND)</td><td>UnKirkemsized Penix</td><td><span class="draft-muted">Original</span></td></tr>
 <tr class="draft-round-row"><td colspan="4">Round 14</td></tr>
-<tr><td class="draft-slot">14.01</td><td><span class="asset-tag tag-player">RB</span><strong>Tyler Allgeier</strong> (ATL)</td><td>The Riley Plantation</td><td><span class="draft-muted">Original</span></td></tr>
-<tr><td class="draft-slot">14.02</td><td><span class="asset-tag tag-player">WR</span><strong>Amari Cooper</strong></td><td>Rucka Rampage</td><td><span class="draft-muted">Original</span></td></tr>
-<tr><td class="draft-slot">14.03</td><td><span class="asset-tag tag-player">QB</span><strong>Dak Prescott</strong> (DAL)</td><td>Osama Bin Jefferson</td><td><span class="draft-muted">Original</span></td></tr>
-<tr><td class="draft-slot">14.04</td><td><span class="asset-tag tag-player">WR</span><strong>Andrei Iosivas</strong> (CIN)</td><td>Hawkoclock</td><td><span class="draft-muted">Original</span></td></tr>
-<tr><td class="draft-slot">14.05</td><td><span class="asset-tag tag-player">RB</span><strong>MarShawn Lloyd</strong> (GB)</td><td>The Ceej Reich</td><td><span class="draft-muted">Original</span></td></tr>
-<tr><td class="draft-slot">14.06</td><td><span class="asset-tag tag-player">RB</span><strong>Isaac Guerendo</strong> (SF)</td><td>UNCHAMMY</td><td><span class="draft-muted">Original</span></td></tr>
-<tr><td class="draft-slot">14.07</td><td><span class="asset-tag tag-player">TE</span><strong>Theo Johnson</strong> (NYG)</td><td>Las Vegas Baconators</td><td><span class="draft-muted">Original</span></td></tr>
-<tr><td class="draft-slot">14.08</td><td><span class="asset-tag tag-player">WR</span><strong>Troy Franklin</strong> (DEN)</td><td>Deaton Memorial Hospital</td><td><span class="draft-muted">Original</span></td></tr>
-<tr><td class="draft-slot">14.09</td><td><span class="asset-tag tag-player">DEF</span><strong>Philadelphia Eagles</strong> (PHI)</td><td>Pablo Pledgescobar</td><td><span class="draft-muted">Original</span></td></tr>
-<tr><td class="draft-slot">14.10</td><td><span class="asset-tag tag-player">DEF</span><strong>Denver Broncos</strong> (DEN)</td><td>Maction Maulers</td><td><span class="draft-muted">Original</span></td></tr>
-<tr><td class="draft-slot">14.11</td><td><span class="asset-tag tag-player">DEF</span><strong>Pittsburgh Steelers</strong> (PIT)</td><td>Let Them Young Boys Eat</td><td><span class="draft-muted">Original</span></td></tr>
-<tr><td class="draft-slot">14.12</td><td><span class="asset-tag tag-player">RB</span><strong>Kendre Miller</strong> (NO)</td><td>UnKirkemsized Penix</td><td><span class="draft-muted">Original</span></td></tr>
+<tr><td class="draft-slot">14.01</td><td><span class="asset-tag tag-player">RB</span><strong>Tyler Allgeier</strong> (ATL)</td><td>UnKirkemsized Penix</td><td><span class="draft-muted">Original</span></td></tr>
+<tr><td class="draft-slot">14.02</td><td><span class="asset-tag tag-player">WR</span><strong>Amari Cooper</strong></td><td>Let Them Young Boys Eat</td><td><span class="draft-muted">Original</span></td></tr>
+<tr><td class="draft-slot">14.03</td><td><span class="asset-tag tag-player">QB</span><strong>Dak Prescott</strong> (DAL)</td><td>Maction Maulers</td><td><span class="draft-muted">Original</span></td></tr>
+<tr><td class="draft-slot">14.04</td><td><span class="asset-tag tag-player">WR</span><strong>Andrei Iosivas</strong> (CIN)</td><td>Pablo Pledgescobar</td><td><span class="draft-muted">Original</span></td></tr>
+<tr><td class="draft-slot">14.05</td><td><span class="asset-tag tag-player">RB</span><strong>MarShawn Lloyd</strong> (GB)</td><td>Deaton Memorial Hospital</td><td><span class="draft-muted">Original</span></td></tr>
+<tr><td class="draft-slot">14.06</td><td><span class="asset-tag tag-player">RB</span><strong>Isaac Guerendo</strong> (SF)</td><td>Las Vegas Baconators</td><td><span class="draft-muted">Original</span></td></tr>
+<tr><td class="draft-slot">14.07</td><td><span class="asset-tag tag-player">TE</span><strong>Theo Johnson</strong> (NYG)</td><td>UNCHAMMY</td><td><span class="draft-muted">Original</span></td></tr>
+<tr><td class="draft-slot">14.08</td><td><span class="asset-tag tag-player">WR</span><strong>Troy Franklin</strong> (DEN)</td><td>The Ceej Reich</td><td><span class="draft-muted">Original</span></td></tr>
+<tr><td class="draft-slot">14.09</td><td><span class="asset-tag tag-player">DEF</span><strong>Philadelphia Eagles</strong> (PHI)</td><td>Hawkoclock</td><td><span class="draft-muted">Original</span></td></tr>
+<tr><td class="draft-slot">14.10</td><td><span class="asset-tag tag-player">DEF</span><strong>Denver Broncos</strong> (DEN)</td><td>Osama Bin Jefferson</td><td><span class="draft-muted">Original</span></td></tr>
+<tr><td class="draft-slot">14.11</td><td><span class="asset-tag tag-player">DEF</span><strong>Pittsburgh Steelers</strong> (PIT)</td><td>Rucka Rampage</td><td><span class="draft-muted">Original</span></td></tr>
+<tr><td class="draft-slot">14.12</td><td><span class="asset-tag tag-player">RB</span><strong>Kendre Miller</strong> (NO)</td><td>The Riley Plantation</td><td><span class="draft-muted">Original</span></td></tr>
 <tr class="draft-round-row"><td colspan="4">Round 15</td></tr>
 <tr><td class="draft-slot">15.01</td><td><span class="asset-tag tag-player">RB</span><strong>Audric Estime</strong> (DEN)</td><td>The Riley Plantation</td><td><span class="draft-muted">Original</span></td></tr>
 <tr><td class="draft-slot">15.02</td><td><span class="asset-tag tag-player">DEF</span><strong>Washington Commanders</strong> (WAS)</td><td>Rucka Rampage</td><td><span class="draft-muted">Original</span></td></tr>
@@ -1370,18 +1472,18 @@
 <tr><td class="draft-slot">15.11</td><td><span class="asset-tag tag-player">RB</span><strong>Keaton Mitchell</strong> (BAL)</td><td>Let Them Young Boys Eat</td><td><span class="draft-muted">Original</span></td></tr>
 <tr><td class="draft-slot">15.12</td><td><span class="asset-tag tag-player">WR</span><strong>Keenan Allen</strong></td><td>UnKirkemsized Penix</td><td><span class="draft-muted">Original</span></td></tr>
 <tr class="draft-round-row"><td colspan="4">Round 16</td></tr>
-<tr><td class="draft-slot">16.01</td><td><span class="asset-tag tag-player">DEF</span><strong>San Francisco 49ers</strong> (SF)</td><td>The Riley Plantation</td><td><span class="draft-muted">Original</span></td></tr>
-<tr><td class="draft-slot">16.02</td><td><span class="asset-tag tag-player">RB</span><strong>Roschon Johnson</strong> (CHI)</td><td>Rucka Rampage</td><td><span class="draft-muted">Original</span></td></tr>
-<tr><td class="draft-slot">16.03</td><td><span class="asset-tag tag-player">WR</span><strong>Tre Tucker</strong> (LV)</td><td>Osama Bin Jefferson</td><td><span class="draft-muted">Original</span></td></tr>
-<tr><td class="draft-slot">16.04</td><td><span class="asset-tag tag-player">WR</span><strong>Christian Watson</strong> (GB)</td><td>Hawkoclock</td><td><span class="draft-muted">Original</span></td></tr>
-<tr><td class="draft-slot">16.05</td><td><span class="asset-tag tag-player">WR</span><strong>Dontayvion Wicks</strong> (GB)</td><td>The Ceej Reich</td><td><span class="draft-muted">Original</span></td></tr>
-<tr><td class="draft-slot">16.06</td><td><span class="asset-tag tag-player">RB</span><strong>Kimani Vidal</strong> (LAC)</td><td>UNCHAMMY</td><td><span class="draft-muted">Original</span></td></tr>
-<tr><td class="draft-slot">16.07</td><td><span class="asset-tag tag-player">WR</span><strong>DeMario Douglas</strong> (NE)</td><td>Las Vegas Baconators</td><td><span class="draft-muted">Original</span></td></tr>
-<tr><td class="draft-slot">16.08</td><td><span class="asset-tag tag-player">QB</span><strong>Trevor Lawrence</strong> (JAX)</td><td>Deaton Memorial Hospital</td><td><span class="draft-muted">Original</span></td></tr>
-<tr><td class="draft-slot">16.09</td><td><span class="asset-tag tag-player">RB</span><strong>Antonio Gibson</strong> (NE)</td><td>Pablo Pledgescobar</td><td><span class="draft-muted">Original</span></td></tr>
-<tr><td class="draft-slot">16.10</td><td><span class="asset-tag tag-player">QB</span><strong>Tom Brady</strong></td><td>Maction Maulers</td><td><span class="draft-muted">Original</span></td></tr>
-<tr><td class="draft-slot">16.11</td><td><span class="asset-tag tag-player">WR</span><strong>Michael Wilson</strong> (ARI)</td><td>Let Them Young Boys Eat</td><td><span class="draft-muted">Original</span></td></tr>
-<tr><td class="draft-slot">16.12</td><td><span class="asset-tag tag-player">RB</span><strong>Jaleel McLaughlin</strong> (DEN)</td><td>UnKirkemsized Penix</td><td><span class="draft-muted">Original</span></td></tr>
+<tr><td class="draft-slot">16.01</td><td><span class="asset-tag tag-player">DEF</span><strong>San Francisco 49ers</strong> (SF)</td><td>UnKirkemsized Penix</td><td><span class="draft-muted">Original</span></td></tr>
+<tr><td class="draft-slot">16.02</td><td><span class="asset-tag tag-player">RB</span><strong>Roschon Johnson</strong> (CHI)</td><td>Let Them Young Boys Eat</td><td><span class="draft-muted">Original</span></td></tr>
+<tr><td class="draft-slot">16.03</td><td><span class="asset-tag tag-player">WR</span><strong>Tre Tucker</strong> (LV)</td><td>Maction Maulers</td><td><span class="draft-muted">Original</span></td></tr>
+<tr><td class="draft-slot">16.04</td><td><span class="asset-tag tag-player">WR</span><strong>Christian Watson</strong> (GB)</td><td>Pablo Pledgescobar</td><td><span class="draft-muted">Original</span></td></tr>
+<tr><td class="draft-slot">16.05</td><td><span class="asset-tag tag-player">WR</span><strong>Dontayvion Wicks</strong> (GB)</td><td>Deaton Memorial Hospital</td><td><span class="draft-muted">Original</span></td></tr>
+<tr><td class="draft-slot">16.06</td><td><span class="asset-tag tag-player">RB</span><strong>Kimani Vidal</strong> (LAC)</td><td>Las Vegas Baconators</td><td><span class="draft-muted">Original</span></td></tr>
+<tr><td class="draft-slot">16.07</td><td><span class="asset-tag tag-player">WR</span><strong>DeMario Douglas</strong> (NE)</td><td>UNCHAMMY</td><td><span class="draft-muted">Original</span></td></tr>
+<tr><td class="draft-slot">16.08</td><td><span class="asset-tag tag-player">QB</span><strong>Trevor Lawrence</strong> (JAX)</td><td>The Ceej Reich</td><td><span class="draft-muted">Original</span></td></tr>
+<tr><td class="draft-slot">16.09</td><td><span class="asset-tag tag-player">RB</span><strong>Antonio Gibson</strong> (NE)</td><td>Hawkoclock</td><td><span class="draft-muted">Original</span></td></tr>
+<tr><td class="draft-slot">16.10</td><td><span class="asset-tag tag-player">QB</span><strong>Tom Brady</strong></td><td>Osama Bin Jefferson</td><td><span class="draft-muted">Original</span></td></tr>
+<tr><td class="draft-slot">16.11</td><td><span class="asset-tag tag-player">WR</span><strong>Michael Wilson</strong> (ARI)</td><td>Rucka Rampage</td><td><span class="draft-muted">Original</span></td></tr>
+<tr><td class="draft-slot">16.12</td><td><span class="asset-tag tag-player">RB</span><strong>Jaleel McLaughlin</strong> (DEN)</td><td>The Riley Plantation</td><td><span class="draft-muted">Original</span></td></tr>
 <tr class="draft-round-row"><td colspan="4">Round 17</td></tr>
 <tr><td class="draft-slot">17.01</td><td><span class="asset-tag tag-player">K</span><strong>Cairo Santos</strong> (CHI)</td><td>The Riley Plantation</td><td><span class="draft-muted">Original</span></td></tr>
 <tr><td class="draft-slot">17.02</td><td><span class="asset-tag tag-player">WR</span><strong>Roman Wilson</strong> (PIT)</td><td>Rucka Rampage</td><td><span class="draft-muted">Original</span></td></tr>
@@ -1396,18 +1498,18 @@
 <tr><td class="draft-slot">17.11</td><td><span class="asset-tag tag-player">K</span><strong>Justin Tucker</strong> (BAL)</td><td>Let Them Young Boys Eat</td><td><span class="draft-muted">Original</span></td></tr>
 <tr><td class="draft-slot">17.12</td><td><span class="asset-tag tag-player">WR</span><strong>Jordan Whittington</strong> (LAR)</td><td>UnKirkemsized Penix</td><td><span class="draft-muted">Original</span></td></tr>
 <tr class="draft-round-row"><td colspan="4">Round 18</td></tr>
-<tr><td class="draft-slot">18.01</td><td><span class="asset-tag tag-player">WR</span><strong>Julio Jones</strong></td><td>The Riley Plantation</td><td><span class="draft-muted">Original</span></td></tr>
-<tr><td class="draft-slot">18.02</td><td><span class="asset-tag tag-player">DEF</span><strong>Los Angeles Chargers</strong> (LAC)</td><td>Rucka Rampage</td><td><span class="draft-muted">Original</span></td></tr>
-<tr><td class="draft-slot">18.03</td><td><span class="asset-tag tag-player">WR</span><strong>Jalen Tolbert</strong> (DAL)</td><td>Osama Bin Jefferson</td><td><span class="draft-muted">Original</span></td></tr>
-<tr><td class="draft-slot">18.04</td><td><span class="asset-tag tag-player">TE</span><strong>Mike Gesicki</strong> (CIN)</td><td>Hawkoclock</td><td><span class="draft-muted">Original</span></td></tr>
-<tr><td class="draft-slot">18.05</td><td><span class="asset-tag tag-player">WR</span><strong>Malik Washington</strong> (MIA)</td><td>The Ceej Reich</td><td><span class="draft-muted">Original</span></td></tr>
-<tr><td class="draft-slot">18.06</td><td><span class="asset-tag tag-player">DEF</span><strong>Chicago Bears</strong> (CHI)</td><td>UNCHAMMY</td><td><span class="draft-muted">Original</span></td></tr>
-<tr><td class="draft-slot">18.07</td><td><span class="asset-tag tag-player">DEF</span><strong>Tampa Bay Buccaneers</strong> (TB)</td><td>Las Vegas Baconators</td><td><span class="draft-muted">Original</span></td></tr>
-<tr><td class="draft-slot">18.08</td><td><span class="asset-tag tag-player">DEF</span><strong>New York Jets</strong> (NYJ)</td><td>Deaton Memorial Hospital</td><td><span class="draft-muted">Original</span></td></tr>
-<tr><td class="draft-slot">18.09</td><td><span class="asset-tag tag-player">WR</span><strong>Joshua Palmer</strong> (BUF)</td><td>Pablo Pledgescobar</td><td><span class="draft-muted">Original</span></td></tr>
-<tr><td class="draft-slot">18.10</td><td><span class="asset-tag tag-player">RB</span><strong>Will Shipley</strong> (PHI)</td><td>Maction Maulers</td><td><span class="draft-muted">Original</span></td></tr>
-<tr><td class="draft-slot">18.11</td><td><span class="asset-tag tag-player">TE</span><strong>Luke Musgrave</strong> (GB)</td><td>Let Them Young Boys Eat</td><td><span class="draft-muted">Original</span></td></tr>
-<tr><td class="draft-slot">18.12</td><td><span class="asset-tag tag-player">DEF</span><strong>Miami Dolphins</strong> (MIA)</td><td>UnKirkemsized Penix</td><td><span class="draft-muted">Original</span></td></tr>
+<tr><td class="draft-slot">18.01</td><td><span class="asset-tag tag-player">WR</span><strong>Julio Jones</strong></td><td>UnKirkemsized Penix</td><td><span class="draft-muted">Original</span></td></tr>
+<tr><td class="draft-slot">18.02</td><td><span class="asset-tag tag-player">DEF</span><strong>Los Angeles Chargers</strong> (LAC)</td><td>Let Them Young Boys Eat</td><td><span class="draft-muted">Original</span></td></tr>
+<tr><td class="draft-slot">18.03</td><td><span class="asset-tag tag-player">WR</span><strong>Jalen Tolbert</strong> (DAL)</td><td>Maction Maulers</td><td><span class="draft-muted">Original</span></td></tr>
+<tr><td class="draft-slot">18.04</td><td><span class="asset-tag tag-player">TE</span><strong>Mike Gesicki</strong> (CIN)</td><td>Pablo Pledgescobar</td><td><span class="draft-muted">Original</span></td></tr>
+<tr><td class="draft-slot">18.05</td><td><span class="asset-tag tag-player">WR</span><strong>Malik Washington</strong> (MIA)</td><td>Deaton Memorial Hospital</td><td><span class="draft-muted">Original</span></td></tr>
+<tr><td class="draft-slot">18.06</td><td><span class="asset-tag tag-player">DEF</span><strong>Chicago Bears</strong> (CHI)</td><td>Las Vegas Baconators</td><td><span class="draft-muted">Original</span></td></tr>
+<tr><td class="draft-slot">18.07</td><td><span class="asset-tag tag-player">DEF</span><strong>Tampa Bay Buccaneers</strong> (TB)</td><td>UNCHAMMY</td><td><span class="draft-muted">Original</span></td></tr>
+<tr><td class="draft-slot">18.08</td><td><span class="asset-tag tag-player">DEF</span><strong>New York Jets</strong> (NYJ)</td><td>The Ceej Reich</td><td><span class="draft-muted">Original</span></td></tr>
+<tr><td class="draft-slot">18.09</td><td><span class="asset-tag tag-player">WR</span><strong>Joshua Palmer</strong> (BUF)</td><td>Hawkoclock</td><td><span class="draft-muted">Original</span></td></tr>
+<tr><td class="draft-slot">18.10</td><td><span class="asset-tag tag-player">RB</span><strong>Will Shipley</strong> (PHI)</td><td>Osama Bin Jefferson</td><td><span class="draft-muted">Original</span></td></tr>
+<tr><td class="draft-slot">18.11</td><td><span class="asset-tag tag-player">TE</span><strong>Luke Musgrave</strong> (GB)</td><td>Rucka Rampage</td><td><span class="draft-muted">Original</span></td></tr>
+<tr><td class="draft-slot">18.12</td><td><span class="asset-tag tag-player">DEF</span><strong>Miami Dolphins</strong> (MIA)</td><td>The Riley Plantation</td><td><span class="draft-muted">Original</span></td></tr>
 <tr class="draft-round-row"><td colspan="4">Round 19</td></tr>
 <tr><td class="draft-slot">19.01</td><td><span class="asset-tag tag-player">TE</span><strong>Chig Okonkwo</strong> (TEN)</td><td>The Riley Plantation</td><td><span class="draft-muted">Original</span></td></tr>
 <tr><td class="draft-slot">19.02</td><td><span class="asset-tag tag-player">WR</span><strong>Luke McCaffrey</strong> (WAS)</td><td>Rucka Rampage</td><td><span class="draft-muted">Original</span></td></tr>
@@ -1422,18 +1524,18 @@
 <tr><td class="draft-slot">19.11</td><td><span class="asset-tag tag-player">WR</span><strong>Alec Pierce</strong> (IND)</td><td>Let Them Young Boys Eat</td><td><span class="draft-muted">Original</span></td></tr>
 <tr><td class="draft-slot">19.12</td><td><span class="asset-tag tag-player">QB</span><strong>Matt Ryan</strong></td><td>UnKirkemsized Penix</td><td><span class="draft-muted">Original</span></td></tr>
 <tr class="draft-round-row"><td colspan="4">Round 20</td></tr>
-<tr><td class="draft-slot">20.01</td><td><span class="asset-tag tag-player">WR</span><strong>Adam Thielen</strong> (CAR)</td><td>The Riley Plantation</td><td><span class="draft-muted">Original</span></td></tr>
-<tr><td class="draft-slot">20.02</td><td><span class="asset-tag tag-player">WR</span><strong>Kayshon Boutte</strong> (NE)</td><td>Rucka Rampage</td><td><span class="draft-muted">Original</span></td></tr>
-<tr><td class="draft-slot">20.03</td><td><span class="asset-tag tag-player">WR</span><strong>Jermaine Burton</strong> (CIN)</td><td>Osama Bin Jefferson</td><td><span class="draft-muted">Original</span></td></tr>
-<tr><td class="draft-slot">20.04</td><td><span class="asset-tag tag-player">WR</span><strong>Dyami Brown</strong> (JAX)</td><td>Hawkoclock</td><td><span class="draft-muted">Original</span></td></tr>
-<tr><td class="draft-slot">20.05</td><td><span class="asset-tag tag-player">TE</span><strong>Michael Mayer</strong> (LV)</td><td>The Ceej Reich</td><td><span class="draft-muted">Original</span></td></tr>
-<tr><td class="draft-slot">20.06</td><td><span class="asset-tag tag-player">TE</span><strong>Noah Fant</strong> (SEA)</td><td>UNCHAMMY</td><td><span class="draft-muted">Original</span></td></tr>
-<tr><td class="draft-slot">20.07</td><td><span class="asset-tag tag-player">TE</span><strong>Tyler Higbee</strong> (LAR)</td><td>Las Vegas Baconators</td><td><span class="draft-muted">Original</span></td></tr>
-<tr><td class="draft-slot">20.08</td><td><span class="asset-tag tag-player">QB</span><strong>Matt Corral</strong></td><td>Deaton Memorial Hospital</td><td><span class="draft-muted">Original</span></td></tr>
-<tr><td class="draft-slot">20.09</td><td><span class="asset-tag tag-player">RB</span><strong>Justice Hill</strong> (BAL)</td><td>Pablo Pledgescobar</td><td><span class="draft-muted">Original</span></td></tr>
-<tr><td class="draft-slot">20.10</td><td><span class="asset-tag tag-player">WR</span><strong>Elijah Moore</strong></td><td>Maction Maulers</td><td><span class="draft-muted">Original</span></td></tr>
-<tr><td class="draft-slot">20.11</td><td><span class="asset-tag tag-player">QB</span><strong>Tua Tagovailoa</strong> (MIA)</td><td>Let Them Young Boys Eat</td><td><span class="draft-muted">Original</span></td></tr>
-<tr><td class="draft-slot">20.12</td><td><span class="asset-tag tag-player">WR</span><strong>Parker Washington</strong> (JAX)</td><td>UnKirkemsized Penix</td><td><span class="draft-muted">Original</span></td></tr>
+<tr><td class="draft-slot">20.01</td><td><span class="asset-tag tag-player">WR</span><strong>Adam Thielen</strong> (CAR)</td><td>UnKirkemsized Penix</td><td><span class="draft-muted">Original</span></td></tr>
+<tr><td class="draft-slot">20.02</td><td><span class="asset-tag tag-player">WR</span><strong>Kayshon Boutte</strong> (NE)</td><td>Let Them Young Boys Eat</td><td><span class="draft-muted">Original</span></td></tr>
+<tr><td class="draft-slot">20.03</td><td><span class="asset-tag tag-player">WR</span><strong>Jermaine Burton</strong> (CIN)</td><td>Maction Maulers</td><td><span class="draft-muted">Original</span></td></tr>
+<tr><td class="draft-slot">20.04</td><td><span class="asset-tag tag-player">WR</span><strong>Dyami Brown</strong> (JAX)</td><td>Pablo Pledgescobar</td><td><span class="draft-muted">Original</span></td></tr>
+<tr><td class="draft-slot">20.05</td><td><span class="asset-tag tag-player">TE</span><strong>Michael Mayer</strong> (LV)</td><td>Deaton Memorial Hospital</td><td><span class="draft-muted">Original</span></td></tr>
+<tr><td class="draft-slot">20.06</td><td><span class="asset-tag tag-player">TE</span><strong>Noah Fant</strong> (SEA)</td><td>Las Vegas Baconators</td><td><span class="draft-muted">Original</span></td></tr>
+<tr><td class="draft-slot">20.07</td><td><span class="asset-tag tag-player">TE</span><strong>Tyler Higbee</strong> (LAR)</td><td>UNCHAMMY</td><td><span class="draft-muted">Original</span></td></tr>
+<tr><td class="draft-slot">20.08</td><td><span class="asset-tag tag-player">QB</span><strong>Matt Corral</strong></td><td>The Ceej Reich</td><td><span class="draft-muted">Original</span></td></tr>
+<tr><td class="draft-slot">20.09</td><td><span class="asset-tag tag-player">RB</span><strong>Justice Hill</strong> (BAL)</td><td>Hawkoclock</td><td><span class="draft-muted">Original</span></td></tr>
+<tr><td class="draft-slot">20.10</td><td><span class="asset-tag tag-player">WR</span><strong>Elijah Moore</strong></td><td>Osama Bin Jefferson</td><td><span class="draft-muted">Original</span></td></tr>
+<tr><td class="draft-slot">20.11</td><td><span class="asset-tag tag-player">QB</span><strong>Tua Tagovailoa</strong> (MIA)</td><td>Rucka Rampage</td><td><span class="draft-muted">Original</span></td></tr>
+<tr><td class="draft-slot">20.12</td><td><span class="asset-tag tag-player">WR</span><strong>Parker Washington</strong> (JAX)</td><td>The Riley Plantation</td><td><span class="draft-muted">Original</span></td></tr>
 <tr class="draft-round-row"><td colspan="4">Round 21</td></tr>
 <tr><td class="draft-slot">21.01</td><td><span class="asset-tag tag-player">WR</span><strong>DeAndre Hopkins</strong> (BAL)</td><td>The Riley Plantation</td><td><span class="draft-muted">Original</span></td></tr>
 <tr><td class="draft-slot">21.02</td><td><span class="asset-tag tag-player">WR</span><strong>Gabe Davis</strong> (JAX)</td><td>Rucka Rampage</td><td><span class="draft-muted">Original</span></td></tr>
@@ -1448,18 +1550,18 @@
 <tr><td class="draft-slot">21.11</td><td><span class="asset-tag tag-player">TE</span><strong>Juwan Johnson</strong> (NO)</td><td>Let Them Young Boys Eat</td><td><span class="draft-muted">Original</span></td></tr>
 <tr><td class="draft-slot">21.12</td><td><span class="asset-tag tag-player">RB</span><strong>Dameon Pierce</strong> (HOU)</td><td>UnKirkemsized Penix</td><td><span class="draft-muted">Original</span></td></tr>
 <tr class="draft-round-row"><td colspan="4">Round 22</td></tr>
-<tr><td class="draft-slot">22.01</td><td><span class="asset-tag tag-player">RB</span><strong>Isaiah Davis</strong> (NYJ)</td><td>The Riley Plantation</td><td><span class="draft-muted">Original</span></td></tr>
-<tr><td class="draft-slot">22.02</td><td><span class="asset-tag tag-player">WR</span><strong>Jahan Dotson</strong> (PHI)</td><td>Rucka Rampage</td><td><span class="draft-muted">Original</span></td></tr>
-<tr><td class="draft-slot">22.03</td><td><span class="asset-tag tag-player">TE</span><strong>Tim Tebow</strong></td><td>Osama Bin Jefferson</td><td><span class="draft-muted">Original</span></td></tr>
-<tr><td class="draft-slot">22.04</td><td><span class="asset-tag tag-player">WR</span><strong>Laquon Treadwell</strong> (IND)</td><td>Hawkoclock</td><td><span class="draft-muted">Original</span></td></tr>
-<tr><td class="draft-slot">22.05</td><td><span class="asset-tag tag-player">WR</span><strong>Antonio Brown</strong></td><td>The Ceej Reich</td><td><span class="draft-muted">Original</span></td></tr>
-<tr><td class="draft-slot">22.06</td><td><span class="asset-tag tag-player">TE</span><strong>Cade Stover</strong> (HOU)</td><td>UNCHAMMY</td><td><span class="draft-muted">Original</span></td></tr>
-<tr><td class="draft-slot">22.07</td><td><span class="asset-tag tag-player">TE</span><strong>Albert Okwuegbunam</strong> (IND)</td><td>Las Vegas Baconators</td><td><span class="draft-muted">Original</span></td></tr>
-<tr><td class="draft-slot">22.08</td><td><span class="asset-tag tag-player">K</span><strong>Daniel Carlson</strong> (LV)</td><td>Deaton Memorial Hospital</td><td><span class="draft-muted">Original</span></td></tr>
-<tr><td class="draft-slot">22.09</td><td><span class="asset-tag tag-player">RB</span><strong>Myles Gaskin</strong></td><td>Pablo Pledgescobar</td><td><span class="draft-muted">Original</span></td></tr>
-<tr><td class="draft-slot">22.10</td><td><span class="asset-tag tag-player">QB</span><strong>Kyle Lauletta</strong></td><td>Maction Maulers</td><td><span class="draft-muted">Original</span></td></tr>
-<tr><td class="draft-slot">22.11</td><td><span class="asset-tag tag-player">WR</span><strong>Larry Fitzgerald</strong></td><td>Let Them Young Boys Eat</td><td><span class="draft-muted">Original</span></td></tr>
-<tr><td class="draft-slot">22.12</td><td><span class="asset-tag tag-player">WR</span><strong>John Metchie</strong> (HOU)</td><td>UnKirkemsized Penix</td><td><span class="draft-muted">Original</span></td></tr></tbody></table></div>
+<tr><td class="draft-slot">22.01</td><td><span class="asset-tag tag-player">RB</span><strong>Isaiah Davis</strong> (NYJ)</td><td>UnKirkemsized Penix</td><td><span class="draft-muted">Original</span></td></tr>
+<tr><td class="draft-slot">22.02</td><td><span class="asset-tag tag-player">WR</span><strong>Jahan Dotson</strong> (PHI)</td><td>Let Them Young Boys Eat</td><td><span class="draft-muted">Original</span></td></tr>
+<tr><td class="draft-slot">22.03</td><td><span class="asset-tag tag-player">TE</span><strong>Tim Tebow</strong></td><td>Maction Maulers</td><td><span class="draft-muted">Original</span></td></tr>
+<tr><td class="draft-slot">22.04</td><td><span class="asset-tag tag-player">WR</span><strong>Laquon Treadwell</strong> (IND)</td><td>Pablo Pledgescobar</td><td><span class="draft-muted">Original</span></td></tr>
+<tr><td class="draft-slot">22.05</td><td><span class="asset-tag tag-player">WR</span><strong>Antonio Brown</strong></td><td>Deaton Memorial Hospital</td><td><span class="draft-muted">Original</span></td></tr>
+<tr><td class="draft-slot">22.06</td><td><span class="asset-tag tag-player">TE</span><strong>Cade Stover</strong> (HOU)</td><td>Las Vegas Baconators</td><td><span class="draft-muted">Original</span></td></tr>
+<tr><td class="draft-slot">22.07</td><td><span class="asset-tag tag-player">TE</span><strong>Albert Okwuegbunam</strong> (IND)</td><td>UNCHAMMY</td><td><span class="draft-muted">Original</span></td></tr>
+<tr><td class="draft-slot">22.08</td><td><span class="asset-tag tag-player">K</span><strong>Daniel Carlson</strong> (LV)</td><td>The Ceej Reich</td><td><span class="draft-muted">Original</span></td></tr>
+<tr><td class="draft-slot">22.09</td><td><span class="asset-tag tag-player">RB</span><strong>Myles Gaskin</strong></td><td>Hawkoclock</td><td><span class="draft-muted">Original</span></td></tr>
+<tr><td class="draft-slot">22.10</td><td><span class="asset-tag tag-player">QB</span><strong>Kyle Lauletta</strong></td><td>Osama Bin Jefferson</td><td><span class="draft-muted">Original</span></td></tr>
+<tr><td class="draft-slot">22.11</td><td><span class="asset-tag tag-player">WR</span><strong>Larry Fitzgerald</strong></td><td>Rucka Rampage</td><td><span class="draft-muted">Original</span></td></tr>
+<tr><td class="draft-slot">22.12</td><td><span class="asset-tag tag-player">WR</span><strong>John Metchie</strong> (HOU)</td><td>The Riley Plantation</td><td><span class="draft-muted">Original</span></td></tr></tbody></table></div>
         </details>
       </div>
     </section>
@@ -1544,33 +1646,40 @@
               <span class="section-kicker">2025 Season &bull; Weeks 1&ndash;14</span>
               <h2>2025 Final Regular-Season Standings (Weeks 1&ndash;14)</h2>
               <div class="byline">Top 8 qualify for the championship bracket &bull; Bottom 4 enter the Toilet Bowl bracket</div>
+              <div class="archive-2025-sort-bar" role="group" aria-label="Sort 2025 Final Regular-Season Standings highest to lowest">
+                <span class="archive-2025-sort-label">Sort (High &rarr; Low):</span>
+                <button type="button" class="archive-2025-sort-btn" data-sort-key="seed">Seed</button>
+                <button type="button" class="archive-2025-sort-btn" data-sort-key="pf">PF</button>
+                <button type="button" class="archive-2025-sort-btn" data-sort-key="pa">PA</button>
+                <button type="button" class="archive-2025-sort-btn" data-sort-key="diff">Diff</button>
+              </div>
               <div class="table-wrap">
                 <table>
                   <thead>
                     <tr>
-                      <th>Seed</th>
+                      <th data-sort="seed" data-type="num" title="Click to sort by Seed (highest to lowest)">Seed <span class="sort-ind"></span></th>
                       <th>Franchise</th>
                       <th>Manager</th>
                       <th>W&ndash;L</th>
-                      <th>PF</th>
-                      <th>PA</th>
-                      <th>Diff</th>
+                      <th data-sort="pf" data-type="num" title="Click to sort by PF (highest to lowest)">PF <span class="sort-ind"></span></th>
+                      <th data-sort="pa" data-type="num" title="Click to sort by PA (highest to lowest)">PA <span class="sort-ind"></span></th>
+                      <th data-sort="diff" data-type="num" title="Click to sort by Diff (highest to lowest)">Diff <span class="sort-ind"></span></th>
                       <th>Postseason Status</th>
                     </tr>
                   </thead>
                   <tbody>
-                    <tr><td><strong>1</strong></td><td><strong>The Ballocaust</strong></td><td>Al Kanavy</td><td>9&ndash;5</td><td>1,880.24</td><td>1,549.78</td><td>+330.46</td><td><span class="status-pill status-qf">Quarterfinals</span></td></tr>
-                    <tr><td><strong>2</strong></td><td><strong>UNCHAMMY</strong></td><td>Preston Hammons</td><td>8&ndash;6</td><td>1,781.52</td><td>1,695.42</td><td>+86.10</td><td><span class="status-pill status-qf">Quarterfinals</span></td></tr>
-                    <tr><td><strong>3</strong></td><td><strong>The Ceej Reich</strong></td><td>CJ Smith</td><td>8&ndash;6</td><td>1,755.54</td><td>1,676.36</td><td>+79.18</td><td><span class="status-pill status-champ">Champion</span></td></tr>
-                    <tr><td><strong>4</strong></td><td><strong>Rucka Rampage</strong></td><td>Jack Rucka</td><td>8&ndash;6</td><td>1,631.08</td><td>1,572.82</td><td>+58.26</td><td><span class="status-pill status-semi">Semifinals</span></td></tr>
-                    <tr><td><strong>5</strong></td><td><strong>UnKirkemsized Penix</strong></td><td>Faysal Qassab</td><td>8&ndash;6</td><td>1,433.56</td><td>1,569.96</td><td>&minus;136.40</td><td><span class="status-pill status-qf">Quarterfinals</span></td></tr>
-                    <tr><td><strong>6</strong></td><td><strong>Maction Maulers</strong></td><td>Grant Johnson</td><td>7&ndash;7</td><td>1,631.62</td><td>1,630.40</td><td>+1.22</td><td><span class="status-pill status-qf">Quarterfinals</span></td></tr>
-                    <tr><td><strong>7</strong></td><td><strong>Blinker Industries</strong></td><td>Jake Rotterman</td><td>7&ndash;7</td><td>1,598.30</td><td>1,515.50</td><td>+82.80</td><td><span class="status-pill status-semi">Semifinals</span></td></tr>
-                    <tr><td><strong>8</strong></td><td><strong>Osama Bin Jefferson</strong></td><td>Cullen Malbone</td><td>7&ndash;7</td><td>1,500.06</td><td>1,592.28</td><td>&minus;92.22</td><td><span class="status-pill status-runnerup">Runner-Up</span></td></tr>
-                    <tr><td><strong>9</strong></td><td><strong>Ole Miss</strong></td><td>Greg Vallejos</td><td>6&ndash;8</td><td>1,561.16</td><td>1,682.16</td><td>&minus;121.00</td><td><span class="status-pill status-toilet">Toilet Bowl</span></td></tr>
-                    <tr><td><strong>10</strong></td><td><strong>The Riley Plantation</strong></td><td>CJ Riley</td><td>6&ndash;8</td><td>1,506.42</td><td>1,586.16</td><td>&minus;79.74</td><td><span class="status-pill status-toilet">Toilet Bowl</span></td></tr>
-                    <tr><td><strong>11</strong></td><td><strong>We Are Daniel Jones</strong></td><td>Kevin Wirtz</td><td>5&ndash;9</td><td>1,496.88</td><td>1,618.66</td><td>&minus;121.78</td><td><span class="status-pill status-toilet">Toilet Bowl</span></td></tr>
-                    <tr><td><strong>12</strong></td><td><strong>Las Vegas Baconators</strong></td><td>Davis Behler</td><td>5&ndash;9</td><td>1,401.84</td><td>1,488.72</td><td>&minus;86.88</td><td><span class="status-pill status-punish">Last Place</span></td></tr>
+                    <tr data-seed="1" data-pf="1880.24" data-pa="1549.78" data-diff="330.46"><td><strong>1</strong></td><td><strong>The Ballocaust</strong></td><td>Al Kanavy</td><td>9&ndash;5</td><td>1,880.24</td><td>1,549.78</td><td>+330.46</td><td><span class="status-pill status-qf">Quarterfinals</span></td></tr>
+                    <tr data-seed="2" data-pf="1781.52" data-pa="1695.42" data-diff="86.10"><td><strong>2</strong></td><td><strong>UNCHAMMY</strong></td><td>Preston Hammons</td><td>8&ndash;6</td><td>1,781.52</td><td>1,695.42</td><td>+86.10</td><td><span class="status-pill status-qf">Quarterfinals</span></td></tr>
+                    <tr data-seed="3" data-pf="1755.54" data-pa="1676.36" data-diff="79.18"><td><strong>3</strong></td><td><strong>The Ceej Reich</strong></td><td>CJ Smith</td><td>8&ndash;6</td><td>1,755.54</td><td>1,676.36</td><td>+79.18</td><td><span class="status-pill status-champ">Champion</span></td></tr>
+                    <tr data-seed="4" data-pf="1631.08" data-pa="1572.82" data-diff="58.26"><td><strong>4</strong></td><td><strong>Rucka Rampage</strong></td><td>Jack Rucka</td><td>8&ndash;6</td><td>1,631.08</td><td>1,572.82</td><td>+58.26</td><td><span class="status-pill status-semi">Semifinals</span></td></tr>
+                    <tr data-seed="5" data-pf="1433.56" data-pa="1569.96" data-diff="-136.40"><td><strong>5</strong></td><td><strong>UnKirkemsized Penix</strong></td><td>Faysal Qassab</td><td>8&ndash;6</td><td>1,433.56</td><td>1,569.96</td><td>&minus;136.40</td><td><span class="status-pill status-qf">Quarterfinals</span></td></tr>
+                    <tr data-seed="6" data-pf="1631.62" data-pa="1630.40" data-diff="1.22"><td><strong>6</strong></td><td><strong>Maction Maulers</strong></td><td>Grant Johnson</td><td>7&ndash;7</td><td>1,631.62</td><td>1,630.40</td><td>+1.22</td><td><span class="status-pill status-qf">Quarterfinals</span></td></tr>
+                    <tr data-seed="7" data-pf="1598.30" data-pa="1515.50" data-diff="82.80"><td><strong>7</strong></td><td><strong>Blinker Industries</strong></td><td>Jake Rotterman</td><td>7&ndash;7</td><td>1,598.30</td><td>1,515.50</td><td>+82.80</td><td><span class="status-pill status-semi">Semifinals</span></td></tr>
+                    <tr data-seed="8" data-pf="1500.06" data-pa="1592.28" data-diff="-92.22"><td><strong>8</strong></td><td><strong>Osama Bin Jefferson</strong></td><td>Cullen Malbone</td><td>7&ndash;7</td><td>1,500.06</td><td>1,592.28</td><td>&minus;92.22</td><td><span class="status-pill status-runnerup">Runner-Up</span></td></tr>
+                    <tr data-seed="9" data-pf="1561.16" data-pa="1682.16" data-diff="-121.00"><td><strong>9</strong></td><td><strong>Ole Miss</strong></td><td>Greg Vallejos</td><td>6&ndash;8</td><td>1,561.16</td><td>1,682.16</td><td>&minus;121.00</td><td><span class="status-pill status-toilet">Toilet Bowl</span></td></tr>
+                    <tr data-seed="10" data-pf="1506.42" data-pa="1586.16" data-diff="-79.74"><td><strong>10</strong></td><td><strong>The Riley Plantation</strong></td><td>CJ Riley</td><td>6&ndash;8</td><td>1,506.42</td><td>1,586.16</td><td>&minus;79.74</td><td><span class="status-pill status-toilet">Toilet Bowl</span></td></tr>
+                    <tr data-seed="11" data-pf="1496.88" data-pa="1618.66" data-diff="-121.78"><td><strong>11</strong></td><td><strong>We Are Daniel Jones</strong></td><td>Kevin Wirtz</td><td>5&ndash;9</td><td>1,496.88</td><td>1,618.66</td><td>&minus;121.78</td><td><span class="status-pill status-toilet">Toilet Bowl</span></td></tr>
+                    <tr data-seed="12" data-pf="1401.84" data-pa="1488.72" data-diff="-86.88"><td><strong>12</strong></td><td><strong>Las Vegas Baconators</strong></td><td>Davis Behler</td><td>5&ndash;9</td><td>1,401.84</td><td>1,488.72</td><td>&minus;86.88</td><td><span class="status-pill status-punish">Last Place</span></td></tr>
                   </tbody>
                 </table>
               </div>
@@ -1885,6 +1994,104 @@
   }
 
   requestAnimationFrame(step);
+})();
+</script>
+
+
+<script id="archive-2025-standings-sort-js">
+(function() {
+  function initArchive2025StandingsSort() {
+    var panel = document.getElementById('archive-2025-standings-playoffs');
+    if (!panel) return;
+    var table = panel.querySelector('table');
+    if (!table) return;
+    var tbody = table.querySelector('tbody');
+    if (!tbody) return;
+
+    var headers = table.querySelectorAll('th[data-sort]');
+    var btns = panel.querySelectorAll('.archive-2025-sort-btn[data-sort-key]');
+
+    function sortHighToLow(key) {
+      var rows = Array.prototype.slice.call(tbody.querySelectorAll('tr'));
+      rows.sort(function(a, b) {
+        var va = parseFloat(a.getAttribute('data-' + key) || '0');
+        var vb = parseFloat(b.getAttribute('data-' + key) || '0');
+        if (isNaN(va)) va = 0;
+        if (isNaN(vb)) vb = 0;
+        if (vb !== va) return vb - va;
+        var sa = parseInt(a.getAttribute('data-seed') || '0', 10);
+        var sb = parseInt(b.getAttribute('data-seed') || '0', 10);
+        return sa - sb;
+      });
+      rows.forEach(function(r) { tbody.appendChild(r); });
+
+      headers.forEach(function(h) {
+        h.classList.toggle('sort-desc', h.getAttribute('data-sort') === key);
+      });
+      btns.forEach(function(b) {
+        b.classList.toggle('active', b.getAttribute('data-sort-key') === key);
+      });
+    }
+
+    headers.forEach(function(th) {
+      th.addEventListener('click', function() {
+        var key = th.getAttribute('data-sort');
+        if (key) sortHighToLow(key);
+      });
+    });
+
+    btns.forEach(function(btn) {
+      btn.addEventListener('click', function() {
+        var key = btn.getAttribute('data-sort-key');
+        if (key) sortHighToLow(key);
+      });
+    });
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', initArchive2025StandingsSort);
+  } else {
+    initArchive2025StandingsSort();
+  }
+})();
+</script>
+
+
+<script id="standings-2026-sort-bar-js">
+(function() {
+  function init2026StandingsButtons() {
+    var sec = document.getElementById('page-standings');
+    if (!sec) return;
+    var btns = sec.querySelectorAll('.standings-2026-sort-btn[data-sort-key]');
+    if (!btns.length) return;
+    btns.forEach(function(btn) {
+      btn.addEventListener('click', function() {
+        var key = btn.getAttribute('data-sort-key');
+        var th = sec.querySelector('thead th[data-sort="' + key + '"]');
+        if (th) {
+          th.click();
+          var isAsc = th.classList.contains('sort-asc');
+          var isDesc = th.classList.contains('sort-desc');
+          btns.forEach(function(b) {
+            b.classList.remove('active');
+            var baseLabel = b.getAttribute('data-base-label') || b.textContent.replace(/\s*[↑↓]$/, '');
+            b.setAttribute('data-base-label', baseLabel);
+            b.textContent = baseLabel;
+          });
+          if (isAsc || isDesc) {
+            btn.classList.add('active');
+            var baseLabel = btn.getAttribute('data-base-label') || btn.textContent;
+            btn.textContent = baseLabel + (isAsc ? ' ↑' : ' ↓');
+          }
+        }
+      });
+    });
+  }
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', init2026StandingsButtons);
+  } else {
+    init2026StandingsButtons();
+  }
 })();
 </script>
 
