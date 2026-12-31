@@ -765,22 +765,29 @@
   #archive-2025-standings-playoffs th[data-sort] {
     cursor: pointer;
     user-select: none;
+    position: relative;
     transition: background-color 0.15s, color 0.15s;
   }
   #archive-2025-standings-playoffs th[data-sort]:hover {
     background: #e5e7eb;
     color: var(--text-main);
   }
+  #archive-2025-standings-playoffs th[data-sort].sort-asc,
   #archive-2025-standings-playoffs th[data-sort].sort-desc {
     background: #dfe3e8;
     color: var(--accent-red);
   }
   #archive-2025-standings-playoffs .sort-ind::after {
-    content: " \2193";
+    content: " ↕";
     font-size: 0.72rem;
-    opacity: 0.55;
+    opacity: 0.45;
   }
-  #archive-2025-standings-playoffs th[data-sort].sort-desc .sort-ind::after {
+  #archive-2025-standings-playoffs th.sort-asc .sort-ind::after {
+    content: " ↑";
+    opacity: 1;
+  }
+  #archive-2025-standings-playoffs th.sort-desc .sort-ind::after {
+    content: " ↓";
     opacity: 1;
   }
 </style>
@@ -2692,39 +2699,85 @@
     var headers = table.querySelectorAll('th[data-sort]');
     var btns = panel.querySelectorAll('.archive-2025-sort-btn[data-sort-key]');
 
-    function sortHighToLow(key) {
+    var currentKey = null;
+    var currentDir = 'desc';
+
+    function resetBtnLabels() {
+      btns.forEach(function(b) {
+        b.classList.remove('active');
+        var baseLabel = b.getAttribute('data-base-label');
+        if (!baseLabel) {
+          baseLabel = b.textContent.replace(/\s*[↑↓↕]$/, '').trim();
+          b.setAttribute('data-base-label', baseLabel);
+        }
+        b.textContent = baseLabel;
+      });
+    }
+
+    function applySort(key, thEl) {
+      var type = (thEl && thEl.getAttribute('data-type')) || 'num';
+      if (currentKey === key) {
+        currentDir = (currentDir === 'desc') ? 'asc' : 'desc';
+      } else {
+        currentKey = key;
+        currentDir = (key === 'seed') ? 'asc' : 'desc';
+      }
+
       var rows = Array.prototype.slice.call(tbody.querySelectorAll('tr'));
       rows.sort(function(a, b) {
-        var va = parseFloat(a.getAttribute('data-' + key) || '0');
-        var vb = parseFloat(b.getAttribute('data-' + key) || '0');
-        if (isNaN(va)) va = 0;
-        if (isNaN(vb)) vb = 0;
-        if (vb !== va) return vb - va;
-        var sa = parseInt(a.getAttribute('data-seed') || '0', 10);
-        var sb = parseInt(b.getAttribute('data-seed') || '0', 10);
-        return sa - sb;
+        var va = a.getAttribute('data-' + key) || '';
+        var vb = b.getAttribute('data-' + key) || '';
+        var cmp = 0;
+        if (type === 'str') {
+          cmp = va.localeCompare(vb);
+        } else {
+          var na = parseFloat(va);
+          var nb = parseFloat(vb);
+          if (isNaN(na)) na = 0;
+          if (isNaN(nb)) nb = 0;
+          cmp = na - nb;
+        }
+        if (cmp === 0) {
+          var sa = parseInt(a.getAttribute('data-seed') || '0', 10);
+          var sb = parseInt(b.getAttribute('data-seed') || '0', 10);
+          cmp = sa - sb;
+        }
+        return (currentDir === 'asc') ? cmp : -cmp;
       });
       rows.forEach(function(r) { tbody.appendChild(r); });
 
       headers.forEach(function(h) {
-        h.classList.toggle('sort-desc', h.getAttribute('data-sort') === key);
+        h.classList.remove('sort-asc', 'sort-desc');
+        if (h.getAttribute('data-sort') === key) {
+          h.classList.add(currentDir === 'asc' ? 'sort-asc' : 'sort-desc');
+        }
       });
+
+      resetBtnLabels();
       btns.forEach(function(b) {
-        b.classList.toggle('active', b.getAttribute('data-sort-key') === key);
+        if (b.getAttribute('data-sort-key') === key) {
+          b.classList.add('active');
+          var baseLabel = b.getAttribute('data-base-label') || b.textContent;
+          b.textContent = baseLabel + (currentDir === 'asc' ? ' ↑' : ' ↓');
+        }
       });
     }
 
     headers.forEach(function(th) {
       th.addEventListener('click', function() {
         var key = th.getAttribute('data-sort');
-        if (key) sortHighToLow(key);
+        if (key) applySort(key, th);
       });
     });
 
     btns.forEach(function(btn) {
+      var baseLabel = btn.getAttribute('data-base-label') || btn.textContent.replace(/\s*[↑↓↕]$/, '').trim();
+      btn.setAttribute('data-base-label', baseLabel);
       btn.addEventListener('click', function() {
         var key = btn.getAttribute('data-sort-key');
-        if (key) sortHighToLow(key);
+        if (!key) return;
+        var th = table.querySelector('thead th[data-sort="' + key + '"]');
+        applySort(key, th);
       });
     });
   }
